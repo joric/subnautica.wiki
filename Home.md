@@ -17,5 +17,5 @@ All scripts are included, see scripts directory and js directory.
 
 ## References
 
-* https://github.com/joric/supraworld/wiki/ Supraworld Interactive Map
-* https://github.com/joric/stalker/wiki/ Stalker 2 Interactive Map
+* https://github.com/joric/supraworld/wiki/ Supraworld Interactive Map wiki
+* https://github.com/joric/stalker/wiki/ Stalker 2 Interactive Map wiki

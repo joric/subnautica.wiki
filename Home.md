@@ -5,7 +5,7 @@ Welcome to the subnautica wiki!
 
 Under construction. See https://github.com/joric/supraworld/wiki/ for now.
 
-## Scripts
+## Development
 
 All scripts are included, see scripts directory and js directory.
 

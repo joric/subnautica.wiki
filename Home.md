@@ -32,6 +32,10 @@ You can try ue4ss LineTraceMod (F3 to get object name). Sadly, no debug console 
 
 Still, `toggledebugcamera` prints "this command is disabled in the build". It works in code but camera appears locked. My SupraTools debug camera mod still can teleport you to cursor but you can't fly or steer in debug mode. Noclip mods don't work for some reason too, `PlayerController.Pawn:SetActorEnableCollision(false)` doesn't seem to affect player collisions.
 
+Working console commands:
+
+* `slomo 2` - speeds the game up 2x
+
 ## Notable Items
 
 * Search for EssentialZip3 to find the tadpole base key.

@@ -3,8 +3,6 @@ Welcome to the subnautica wiki!
 * Live demo: https://joric.github.io/subnautica/
 * Source code: https://github.com/joric/subnautica/
 
-Under construction. See https://github.com/joric/supraworld/wiki/ for now.
-
 ## Development
 
 All scripts are included, see scripts directory and js directory.
@@ -16,3 +14,7 @@ All scripts are included, see scripts directory and js directory.
 ## Notable Items
 
 * Search for EssentialZip3 to find the tadpole base key.
+
+## References
+
+* https://github.com/joric/supraworld/wiki/ a bigger map

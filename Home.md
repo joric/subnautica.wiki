@@ -1,4 +1,4 @@
-Welcome to the subnautica wiki!
+Welcome to the subnautica wiki! Also see my [Stalker 2](https://github.com/joric/stalker/wiki/) and [Supraworld](https://github.com/joric/supraworld/wiki/) wikis.
 
 Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be identical (map data is the same).
 
@@ -17,7 +17,3 @@ All scripts are included, see scripts directory and js directory.
 
 * Search for EssentialZip3 to find the tadpole base key.
 
-## References
-
-* https://github.com/joric/supraworld/wiki/ Supraworld Interactive Map wiki
-* https://github.com/joric/stalker/wiki/ Stalker 2 Interactive Map wiki

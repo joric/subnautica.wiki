@@ -34,7 +34,7 @@ Still, `toggledebugcamera` prints "this command is disabled in the build". It wo
 
 Working console commands:
 
-* `slomo 2` - speeds the game up 2x
+* `slomo 4` - speeds the game up 4x, `slomo 1` sets speed back to normal.
 
 ## Notable Items
 

@@ -17,4 +17,5 @@ All scripts are included, see scripts directory and js directory.
 
 ## References
 
-* https://github.com/joric/supraworld/wiki/ a bigger map
+* https://github.com/joric/supraworld/wiki/
+* https://github.com/joric/stalker/wiki/

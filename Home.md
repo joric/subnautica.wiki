@@ -39,8 +39,8 @@ Working console commands:
 
 Added some scripts (you don't really need them since console commands work):
 
-* `TeleportMod.lua` - Click Alt+LMB to teleport to cursor
 * `SpeedMod.lua` - Press X to toggle speed (1x <-> 8x)
+* `TeleportMod.lua` - Click Alt+LMB to teleport to cursor
 
 ## Notable Items
 

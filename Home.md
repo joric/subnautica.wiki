@@ -32,7 +32,7 @@ You can try ue4ss LineTraceMod (F3 to get object name). Sadly, no debug console 
 
 Still, `toggledebugcamera` prints "this command is disabled in the build". It works in code but camera appears locked.
 
-My SupraTools debug camera mod still can teleport you in your general direction but flying mode doesn't work.
+My SupraTools debug camera mod still can teleport you to cursor but you can't move or steer.
 
 ## Notable Items
 

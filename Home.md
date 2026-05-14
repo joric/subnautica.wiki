@@ -15,7 +15,7 @@ All scripts are included, see scripts directory and js directory.
 
 ### UE4SS
 
-For some reason, in newer games (Subnautica 2 is UE 5.6), ConsoleEnablerMod doesn't work. Looks like the devs have disabled the console by overriding it with their own console class. Using the default console, via StaticFindObject("/Script/Engine.Console"), makes it work again. 
+For some reason, in newer games (Subnautica 2 is UE 5.6), ConsoleEnablerMod doesn't work. Looks like the devs have disabled the console by overriding it with their own console class. Using the default console, via `StaticFindObject("/Script/Engine.Console")`, makes it work again. 
 
 ## Notable Items
 

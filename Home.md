@@ -5,6 +5,10 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 * Live demo: https://joric.github.io/subnautica/
 * Source code: https://github.com/joric/subnautica/
 
+## Notable Items
+
+* Search for EssentialZip3 to find the tadpole base key.
+
 ## Development
 
 All scripts are included, see scripts directory and js directory.
@@ -42,7 +46,7 @@ Added some scripts (you don't really need them since console commands work):
 * `SpeedMod.lua` - Press X to toggle speed (1x <-> 8x)
 * `TeleportMod.lua` - Click Alt+LMB to teleport to cursor
 
-## Notable Items
+There's also a working mod on Nexus:
 
-* Search for EssentialZip3 to find the tadpole base key.
+* https://www.nexusmods.com/subnautica2/mods/26
 

@@ -11,7 +11,7 @@ All scripts are included, see scripts directory and js directory.
 
 * Used ue4ss to peek object ID and to dump usmap. See https://github.com/joric/SupraTools/wiki how to use ue4ss.
 * You can also use ue4ss LineTraceMod (F3 to get object name). Sadly, no debug console and debug camera is locked.
-* Used my FModelReader.js to write markers and my tool to export data https://github.com/joric/CUE4Parse.CLI/wiki
+* Used my FModelReader.js to write markers and cue4parse to export data https://github.com/joric/CUE4Parse.CLI/wiki
 
 ## Notable Items
 

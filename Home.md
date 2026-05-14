@@ -14,6 +14,4 @@ All scripts are included, see scripts directory and js directory.
 
 ## Playthrough
 
-Notable items
-
 * Search for EssentialZip3 to find the tadpole base key.

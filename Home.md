@@ -1,5 +1,7 @@
 Welcome to the subnautica wiki!
 
+Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be identical (use the same data).
+
 * Live demo: https://joric.github.io/subnautica/
 * Source code: https://github.com/joric/subnautica/
 

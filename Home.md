@@ -9,8 +9,9 @@ Under construction. See https://github.com/joric/supraworld/wiki/ for now.
 
 All scripts are included, see scripts directory and js directory.
 
-* I use ue4ss to peek object ID and to dump usmap. See https://github.com/joric/SupraTools/wiki how to use ue4ss.
 * I use my [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki) to export game data and FModelReader.js to write markers.
+* I use ue4ss to peek object ID and to dump usmap. See https://github.com/joric/SupraTools/wiki how to use ue4ss.
+* You can also use LineTraceMod (comes with ue4ss, make sure it's enabled), just press F3 to get object name.
 
 ## Notable Items
 

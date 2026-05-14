@@ -10,8 +10,8 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 All scripts are included, see scripts directory and js directory.
 
 * Used ue4ss to peek object ID and to dump usmap. See https://github.com/joric/SupraTools/wiki how to use ue4ss.
-* Used my [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki) to export game data and my FModelReader.js to write markers.
 * You can also use LineTraceMod (just press F3 to get object name). Sadly, no debug console and debug camera is locked.
+* Used my [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki) to export game data and my FModelReader.js to write markers.
 
 ## Notable Items
 

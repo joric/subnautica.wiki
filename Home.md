@@ -16,6 +16,20 @@ All scripts are included, see scripts directory and js directory.
 
 You can try ue4ss LineTraceMod (F3 to get object name). Sadly, no debug console and debug camera is locked. For some reason, in newer games (Subnautica 2 is UE 5.6), ConsoleEnablerMod doesn't work. It appears that when `Engine.ConsoleClass` isn't the default. Using the default console `StaticFindObject("/Script/Engine.Console")` makes it work again. 
 
+```diff
+--- ue4ss/Mods/ConsoleEnablerMod/Scripts/main.lua	Fri May 15 03:02:33 2026
++++ ue4ss/Mods/ConsoleEnablerMod/Scripts/main.lua	Fri May 15 03:02:47 2026
+@@ -47,7 +47,7 @@
+     local Engine = UEHelpers.GetEngine()
+     if not Engine:IsValid() then print("[ConsoleEnabler] Was unable to find an instance of UEngine\n") return end
+ 
+-    local ConsoleClass = Engine.ConsoleClass ---@type UClass
++    local ConsoleClass = StaticFindObject("/Script/Engine.Console")
+     local GameViewport = Engine.GameViewport
+     if (GameViewport:IsValid() and GameViewport.ViewportConsole:IsValid()) then
+         -- Console already exists, let's just remap the keys
+```
+
 ## Notable Items
 
 * Search for EssentialZip3 to find the tadpole base key.

@@ -30,7 +30,7 @@ You can try ue4ss LineTraceMod (F3 to get object name). Sadly, no debug console 
          -- Console already exists, let's just remap the keys
 ```
 
-Still, `toggledebugcamera` command throws "this command is disabled in the build". It works in code but camera appears locked.
+Still, `toggledebugcamera` prints "this command is disabled in the build". It works in code but camera appears locked.
 
 ## Notable Items
 

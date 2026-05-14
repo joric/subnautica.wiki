@@ -36,6 +36,11 @@ Working console commands:
 
 * `slomo N` - speeds the game up Nx, `slomo 1` sets speed back to normal. I usually move with `slomo 8`.
 
+Added a few scripts:
+
+* `TeleportMod.lua` - Click Alt+LMB to teleport to cursor
+* `SpeedMod.lua` - Press X to toggle speed (1x <-> 8x)
+
 ## Notable Items
 
 * Search for EssentialZip3 to find the tadpole base key.

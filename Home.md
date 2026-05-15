@@ -5,8 +5,9 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 * Live demo: https://joric.github.io/subnautica/
 * Source code: https://github.com/joric/subnautica/
 
-## Useful Items
+## Tips
 
+* You can't fully fix broken Fabricator in lifepod, build a new one in a new base.
 * Search for EssentialZip3 to find the tadpole base key.
 * Search for generators (e.g. LowerGeneratorControl) and teleport to them if needed (see cheats)
 * Search for ResonatorV2 (Feedback Resonator) blueprints, you need it to cure plants. 
@@ -14,7 +15,6 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 ## Cheats
 
 * Use crosshair icon in the marker popup to copy coordinates, use UE4SS to enable `XTeleportTo` command. 
-* You can't fully fix broken Fabricator in lifepod, build a new one in a new base.
 * No way to summon items for now, `spawn <type>` doesn't work in UE4SS.
 
 ## Development

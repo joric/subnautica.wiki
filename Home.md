@@ -9,24 +9,6 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 
 * Search for EssentialZip3 to find the tadpole base key.
 
-## Cheats
-
-* Install ue4ss to peek object ID and to dump usmap. See https://github.com/joric/SupraTools/wiki how to use ue4ss.
-
-Working console commands:
-
-* `slomo N` - speeds the game up Nx, `slomo 1` sets speed back to normal. I usually move with `slomo 8`.
-* `teleport` - teleports to cursor.
-
-Added some scripts (you don't really need them since console commands work):
-
-* `SpeedMod.lua` - Press X to toggle speed (1x <-> 8x)
-* `TeleportMod.lua` - Click Alt+LMB to teleport to cursor
-
-The latter also add `XTeleportTo` console command, e.g. open console with `~`, type `XTeleportTo 0 0 1000`, Enter.
-
-You can teleport to objects on the map, use the crosshair icon in the marker popup menu to copy coordinates.
-
 ## Development
 
 All scripts are included, see scripts directory and js directory.
@@ -52,6 +34,25 @@ You can try ue4ss LineTraceMod (F3 to get object name). Sadly, no debug console 
 ```
 
 Still, `toggledebugcamera` prints "this command is disabled in the build". It works in code but camera appears locked. My SupraTools debug camera mod still can teleport you to cursor but you can't fly or steer in debug mode. Noclip mods don't work for some reason too, `PlayerController.Pawn:SetActorEnableCollision(false)` doesn't seem to affect player collisions.
+
+## Cheats
+
+* Install ue4ss to peek object ID and to dump usmap. See https://github.com/joric/SupraTools/wiki how to use ue4ss.
+
+Working console commands:
+
+* `slomo N` - speeds the game up Nx, `slomo 1` sets speed back to normal. I usually move with `slomo 8`.
+* `teleport` - teleports to cursor.
+
+Added some scripts (you don't really need them since console commands work):
+
+* `SpeedMod.lua` - Press X to toggle speed (1x <-> 8x)
+* `TeleportMod.lua` - Click Alt+LMB to teleport to cursor
+
+The latter also add `XTeleportTo` console command, e.g. open console with `~`, type `XTeleportTo 0 0 1000`, Enter.
+
+You can teleport to objects on the map, use the crosshair icon in the marker popup menu to copy coordinates.
+
 
 ## References
 

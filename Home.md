@@ -46,6 +46,8 @@ Added some scripts (you don't really need them since console commands work):
 * `SpeedMod.lua` - Press X to toggle speed (1x <-> 8x)
 * `TeleportMod.lua` - Click Alt+LMB to teleport to cursor
 
+The latter also add `XTeleportTo` console command, e.g. open console with `~`, type `XTeleportTo 0 0 1000`, Enter.
+
 There's also a freecamera mod on Nexus (remove UE4SS for it to work):
 
 * https://www.nexusmods.com/subnautica2/mods/26 (freecamera mod)

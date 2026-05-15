@@ -19,11 +19,9 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 * `slomo N` - speeds up the game, I use `slomo 8`, `teleport` - teleports to cursor.
 * Use crosshair icon in the marker popup to copy coordinates, use scripts to enable `XTeleportTo` command.
 
-## Development
+## Scripts
 
 All scripts are included, see scripts directory and js directory.
-
-### Scripts
 
 * Uses FModelReader.js to write markers and cue4parse to export data https://github.com/joric/CUE4Parse.CLI/wiki
 * Install ue4ss to peek object ID and to dump usmap. See https://github.com/joric/SupraTools/wiki how to use ue4ss.

@@ -9,7 +9,7 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 
 * Search for EssentialZip3 to find the tadpole base key.
 * You can't fully fix broken Fabricator in lifepod, build a new one in a new base.
-* Search for ResonatorV2 (Feedback Resonator) blueprints, cure the bloom nodes (aim for shiny ones). 
+* Search for ResonatorV2 (Feedback Resonator) blueprints, cure the bloom nodes (only shoot shiny ones). 
 * Craft an organic scanner, repair the turbine, enable alien consoles (middle buttons too).
 * Go to observatory near alien ruins and open the door.
 

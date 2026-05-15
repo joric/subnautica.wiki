@@ -48,6 +48,8 @@ Added some scripts (you don't really need them since console commands work):
 
 The latter also add `XTeleportTo` console command, e.g. open console with `~`, type `XTeleportTo 0 0 1000`, Enter.
 
+You can teleport to objects on the map, use the crosshair icon in the marker popup menu to copy coordinates.
+
 There's also a freecamera mod on Nexus (remove UE4SS for it to work):
 
 * https://www.nexusmods.com/subnautica2/mods/26 (freecamera mod)

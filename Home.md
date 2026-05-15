@@ -26,8 +26,8 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 All scripts are included, see scripts directory and js directory.
 
 * Uses FModelReader.js to write markers and cue4parse to export data https://github.com/joric/CUE4Parse.CLI/wiki
-* `SpeedMod.lua` - X to toggle speed (1x <-> 8x)
-* `TeleportMod.lua` - Alt+LMB to teleport to cursor
+* `SpeedMod.lua` - X to toggle speed (1x <-> 8x).
+* `TeleportMod.lua` - Alt+LMB to teleport to cursor, `XTeleportTo` command (`warp x y z` is disabled in Subnautica).
 
 ## UE4SS
 

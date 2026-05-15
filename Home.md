@@ -37,9 +37,9 @@ You can try ue4ss LineTraceMod (F3 to get object name). Sadly, no debug console 
 
 Still, `toggledebugcamera` prints "this command is disabled in the build". It works in code but camera appears locked. My SupraTools debug camera mod still can teleport you to cursor but you can't fly or steer in debug mode. Noclip mods don't work for some reason too, `PlayerController.Pawn:SetActorEnableCollision(false)` doesn't seem to affect player collisions.
 
-## Cheats
+### Cheats
 
-Working console commands:
+Working UE4SS console commands (with the patch above):
 
 * `slomo N` - speeds the game up Nx, `slomo 1` sets speed back to normal. I usually move with `slomo 8`.
 * `teleport` - teleports to cursor.

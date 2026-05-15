@@ -12,7 +12,7 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 * Search for ResonatorV2 (Feedback Resonator) blueprints, cure the bloom nodes (only shoot shiny ones). 
 * Craft an organic scanner with upgrade tool, repair the turbine, enable alien consoles (middle buttons too).
 * Scan Rosetta Stone with a bioscanner to be able to translate alien messages.
-* Go to observatory near alien ruins, open the door, use consoles, see final screen.
+* Go to observatory near alien ruins, open the door, press buttons, see final screen.
 
 ## Cheats
 

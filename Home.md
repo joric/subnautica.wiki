@@ -17,7 +17,7 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 Install ue4ss to peek object ID and to dump usmap. See https://github.com/joric/SupraTools/wiki how to use ue4ss.
 
 * No way to summon items for now, `spawn <type>` doesn't work in UE4SS.
-* You need to patch UE4SS for the console to work, see UE4SS section below.
+* You need to patch UE4SS for the console to work in Subnautica 2, see UE4SS section below.
 * `slomo N` - speeds up the game, I use `slomo 8`, `teleport` - teleports to cursor.
 * `SpeedMod.lua` - Press X to toggle speed (1x <-> 8x)
 * `TeleportMod.lua` - Click Alt+LMB to teleport to cursor

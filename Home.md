@@ -56,4 +56,4 @@ You can teleport to objects on the map, use the crosshair icon in the marker pop
 
 ## References
 
-* https://www.nexusmods.com/subnautica2/mods/26 (Subnautica 2 FreeCamera mod on Nexus, needs SML mod to work)
+* https://www.nexusmods.com/subnautica2/mods/26 Subnautica 2 FreeCamera Mod (needs SML mod to work)

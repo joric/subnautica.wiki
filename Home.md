@@ -8,6 +8,7 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 ## Notable Items
 
 * Search for EssentialZip3 to find the tadpole base key.
+* Search for generators (e.g. LowerGeneratorControl) and teleport to them if needed (see cheats)
 
 ## Development
 

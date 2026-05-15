@@ -12,10 +12,14 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 * Search for generators (e.g. LowerGeneratorControl) and teleport to them if needed (see cheats)
 * Search for ResonatorV2 (Feedback Resonator) blueprints, you need it to cure plants. 
 
-## Cheats
+### SubMods
 
-* Use crosshair icon in the marker popup to copy coordinates, use UE4SS to enable `XTeleportTo` command. 
 * No way to summon items for now, `spawn <type>` doesn't work in UE4SS.
+* You need to patch UE4SS for the console to work, see UE4SS section below.
+* `slomo N` - speeds up the game, I use `slomo 8`, `teleport` - teleports to cursor.
+* `SpeedMod.lua` - Press X to toggle speed (1x <-> 8x)
+* `TeleportMod.lua` - Click Alt+LMB to teleport to cursor
+* Use crosshair icon in the marker popup to copy coordinates, use UE4SS to enable `XTeleportTo` command.
 
 ## Development
 
@@ -44,20 +48,6 @@ You can try ue4ss LineTraceMod (F3 to get object name). Sadly, no debug console 
 ```
 
 Still, `toggledebugcamera` prints "this command is disabled in the build". It works in code but camera appears locked. My SupraTools debug camera mod still can teleport you to cursor but you can't fly or steer in debug mode. Noclip mods don't work for some reason too, `PlayerController.Pawn:SetActorEnableCollision(false)` doesn't seem to affect player collisions.
-
-### SubMods
-
-Working UE4SS console commands (with the patch above):
-
-* `slomo N` - speeds the game up Nx, `slomo 1` sets speed back to normal. I usually move with `slomo 8`.
-* `teleport` - teleports to cursor.
-
-Added some scripts (you don't really need them since console commands work):
-
-* `SpeedMod.lua` - Press X to toggle speed (1x <-> 8x)
-* `TeleportMod.lua` - Click Alt+LMB to teleport to cursor
-
-The latter also add `XTeleportTo` console command, e.g. open console with `~`, type `XTeleportTo 0 0 1000`, Enter.
 
 ## References
 

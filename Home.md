@@ -49,6 +49,8 @@ You can try ue4ss LineTraceMod (F3 to get object name). Sadly, no debug console 
          -- Console already exists, let's just remap the keys
 ```
 
+**Upd.** there's a related PR now https://github.com/UE4SS-RE/RE-UE4SS/pull/1252
+
 Still, `toggledebugcamera` prints "this command is disabled in the build". It works in code but camera appears locked. My SupraTools debug camera mod still can teleport you to cursor but you can't fly or steer in debug mode. Noclip mods don't work for some reason too, `PlayerController.Pawn:SetActorEnableCollision(false)` doesn't seem to affect player collisions.
 
 ## References

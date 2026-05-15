@@ -12,21 +12,23 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 * Search for generators (e.g. LowerGeneratorControl) and teleport to them if needed (see cheats)
 * Search for ResonatorV2 (Feedback Resonator) blueprints, you need it to cure plants. 
 
-## Scripts
-
-All scripts are included, see scripts directory and js directory.
-
-* Uses FModelReader.js to write markers and cue4parse to export data https://github.com/joric/CUE4Parse.CLI/wiki
-* Install ue4ss to peek object ID and to dump usmap. See https://github.com/joric/SupraTools/wiki how to use ue4ss.
-
 ## Cheats
 
 * No way to summon items for now, `spawn <type>` doesn't work in UE4SS.
 * You need to patch UE4SS for the console to work in Subnautica 2, see UE4SS section below.
 * `slomo N` - speeds up the game, I use `slomo 8`, `teleport` - teleports to cursor.
+* Use crosshair icon in the marker popup to copy coordinates, use UE4SS to enable `XTeleportTo` command.
+
+## Development
+
+All scripts are included, see scripts directory and js directory.
+
+### Scripts
+
+* Uses FModelReader.js to write markers and cue4parse to export data https://github.com/joric/CUE4Parse.CLI/wiki
+* Install ue4ss to peek object ID and to dump usmap. See https://github.com/joric/SupraTools/wiki how to use ue4ss.
 * `SpeedMod.lua` - Press X to toggle speed (1x <-> 8x)
 * `TeleportMod.lua` - Click Alt+LMB to teleport to cursor
-* Use crosshair icon in the marker popup to copy coordinates, use UE4SS to enable `XTeleportTo` command.
 
 ## UE4SS
 

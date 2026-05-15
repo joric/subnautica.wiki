@@ -10,7 +10,7 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 * Search for EssentialZip3 to find the tadpole base key.
 * Search for generators (e.g. LowerGeneratorControl) and teleport to them if needed (see cheats)
 * Search for ResonatorV2 (Feedback Resonator) blueprints, you need it to cure plants. 
-* You can't fix Fabricator in lifepod, build a new in a new base to print all stuff.
+* You can't fully fix broken Fabricator in lifepod, build a new one in a new base.
 
 ## Development
 

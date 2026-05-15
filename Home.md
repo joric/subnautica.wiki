@@ -5,14 +5,17 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 * Live demo: https://joric.github.io/subnautica/
 * Source code: https://github.com/joric/subnautica/
 
-## Playthrough
+## Useful Items
+
+* Search for EssentialZip3 to find the tadpole base key.
+* Search for generators (e.g. LowerGeneratorControl) and teleport to them if needed (see cheats)
+* Search for ResonatorV2 (Feedback Resonator) blueprints, you need it to cure plants. 
+
+## Cheats
 
 * Use crosshair icon in the marker popup to copy coordinates, use UE4SS to enable `XTeleportTo` command. 
 * You can't fully fix broken Fabricator in lifepod, build a new one in a new base.
 * No way to summon items for now, `spawn <type>` doesn't work in UE4SS.
-* Search for EssentialZip3 to find the tadpole base key.
-* Search for generators (e.g. LowerGeneratorControl) and teleport to them if needed (see cheats)
-* Search for ResonatorV2 (Feedback Resonator) blueprints, you need it to cure plants. 
 
 ## Development
 
@@ -42,7 +45,7 @@ You can try ue4ss LineTraceMod (F3 to get object name). Sadly, no debug console 
 
 Still, `toggledebugcamera` prints "this command is disabled in the build". It works in code but camera appears locked. My SupraTools debug camera mod still can teleport you to cursor but you can't fly or steer in debug mode. Noclip mods don't work for some reason too, `PlayerController.Pawn:SetActorEnableCollision(false)` doesn't seem to affect player collisions.
 
-### Cheats
+### SubMods
 
 Working UE4SS console commands (with the patch above):
 
@@ -55,8 +58,6 @@ Added some scripts (you don't really need them since console commands work):
 * `TeleportMod.lua` - Click Alt+LMB to teleport to cursor
 
 The latter also add `XTeleportTo` console command, e.g. open console with `~`, type `XTeleportTo 0 0 1000`, Enter.
-
-
 
 ## References
 

@@ -7,6 +7,7 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 
 ## Playthrough
 
+* Use crosshair icon in the marker popup to copy coordinates, use UE4SS to enable `XTeleportTo` command. 
 * Search for EssentialZip3 to find the tadpole base key.
 * Search for generators (e.g. LowerGeneratorControl) and teleport to them if needed (see cheats)
 * Search for ResonatorV2 (Feedback Resonator) blueprints, you need it to cure plants. 
@@ -54,7 +55,6 @@ Added some scripts (you don't really need them since console commands work):
 
 The latter also add `XTeleportTo` console command, e.g. open console with `~`, type `XTeleportTo 0 0 1000`, Enter.
 
-You can teleport to objects on the map, use the crosshair icon in the marker popup menu to copy coordinates.
 
 
 ## References

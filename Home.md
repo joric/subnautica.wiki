@@ -48,6 +48,6 @@ Added some scripts (you don't really need them since console commands work):
 
 There's also a freecamera mod on Nexus:
 
-* https://www.nexusmods.com/subnautica2/mods/26
+* https://www.nexusmods.com/subnautica2/mods/26 (freecamera mod)
 * https://www.nexusmods.com/subnautica2/mods/1 (needs simple mod loader)
 

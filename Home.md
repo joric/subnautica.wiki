@@ -14,6 +14,8 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 
 ### SubMods
 
+Install ue4ss to peek object ID and to dump usmap. See https://github.com/joric/SupraTools/wiki how to use ue4ss.
+
 * No way to summon items for now, `spawn <type>` doesn't work in UE4SS.
 * You need to patch UE4SS for the console to work, see UE4SS section below.
 * `slomo N` - speeds up the game, I use `slomo 8`, `teleport` - teleports to cursor.
@@ -26,8 +28,6 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 All scripts are included, see scripts directory and js directory.
 
 * Uses FModelReader.js to write markers and cue4parse to export data https://github.com/joric/CUE4Parse.CLI/wiki
-* Install ue4ss to peek object ID and to dump usmap. See https://github.com/joric/SupraTools/wiki how to use ue4ss.
-
 
 ### UE4SS
 

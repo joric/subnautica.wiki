@@ -27,11 +27,6 @@ The latter also add `XTeleportTo` console command, e.g. open console with `~`, t
 
 You can teleport to objects on the map, use the crosshair icon in the marker popup menu to copy coordinates.
 
-There's also a freecamera mod on Nexus (remove UE4SS for it to work):
-
-* https://www.nexusmods.com/subnautica2/mods/26 (freecamera mod)
-* https://www.nexusmods.com/subnautica2/mods/1 (needs simple mod loader)
-
 ## Development
 
 All scripts are included, see scripts directory and js directory.
@@ -57,3 +52,7 @@ You can try ue4ss LineTraceMod (F3 to get object name). Sadly, no debug console 
 ```
 
 Still, `toggledebugcamera` prints "this command is disabled in the build". It works in code but camera appears locked. My SupraTools debug camera mod still can teleport you to cursor but you can't fly or steer in debug mode. Noclip mods don't work for some reason too, `PlayerController.Pawn:SetActorEnableCollision(false)` doesn't seem to affect player collisions.
+
+## References
+
+* https://www.nexusmods.com/subnautica2/mods/26 (Subnautica 2 FreeCamera mod on Nexus, needs SML mod to work)

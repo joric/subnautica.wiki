@@ -51,7 +51,7 @@ There'a a large streaming texture here, probably can be exported as a map, simil
 FModel says: `[ERR] System.NotSupportedException: multiple pixelformats/colortypes in a single virtual image is not supported at CUE4Parse_Conversion.Textures.TextureDecoder.DecodeVT(UTexture texture, FVirtualTextureBuiltData vt, Int32 mip)`
 
 Preliminary patch: [rvt.patch](https://gist.github.com/joric/2a4d4ada2317cdd1d60eff8320aa28fa).
-Or you can simply replace `throw` with `contunue`.
+Or you can simply replace `throw` with `contunue` to skip normals/speculars.
 The texture doesn't look like overhead map though, and it's only 16k, so we still need capture, it seems.
 
 ### Capture

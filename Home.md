@@ -50,8 +50,8 @@ Then you create a `SceneCapture2D` capture class and RT with `CreateRenderTarget
 Then move the actor and call `ExportRenderTarget` to save the tile.
 The problem is that streaming is slow and you have to move the pawn along with the capture class to load chunks.
 
-* Use `r.TonemapperGamma 10` to boost the brightness (may need `r.EyeAdaptationQuality 0`)
-* `wp.Runtime.OverrideRuntimeSpatialHashLoadingRange 50000` to force chunk loading
+* Use `r.TonemapperGamma 10` to boost the brightness (may need `r.EyeAdaptationQuality 0`).
+* `wp.Runtime.OverrideRuntimeSpatialHashLoadingRange` supposedly forces chunk loading.
 
 ## References
 

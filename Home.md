@@ -58,7 +58,7 @@ Still, `toggledebugcamera` prints "this command is disabled in the build". It wo
 ## Capture
 
 * In progress, see https://gist.github.com/joric/4ccf3b1dbc309d246e64901dc1ab0f94
-* Also see UE4SS discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688
+* UE4SS discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688
 
 TL;DR: you use `r.Fog 0` to disable fog, `r.Water.WaterMesh.Enabled 0` in console to disable water.
 Then you create a `SceneCapture2D` capture class and RT with `CreateRenderTarget2D`. 

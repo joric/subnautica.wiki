@@ -14,7 +14,7 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 * Scan Rosetta Stone with a bioscanner to be able to translate alien messages.
 * Go to observatory near alien ruins, open the door, press things, see final screen.
 
-### Cheats
+## Cheats
 
 * You need to patch UE4SS for the debug console to work in Subnautica 2, see UE4SS section below.
 * No way to summon items for now, `spawn <type>` doesn't work in UE4SS.

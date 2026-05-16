@@ -52,7 +52,7 @@ FModel says: `[ERR] System.NotSupportedException: multiple pixelformats/colortyp
 
 Preliminary patch: [rvt.patch](https://gist.github.com/joric/2a4d4ada2317cdd1d60eff8320aa28fa).
 Or you can simply replace `throw` with `contunue` to skip normals/speculars.
-The texture doesn't look like overhead map though, and it's only 16k, so we still need capture, it seems.
+The texture doesn't look like overhead map though (it's gaussian noise with the hole in the middle), and it's only 16k, so we still need capture, it seems.
 
 ### Capture
 

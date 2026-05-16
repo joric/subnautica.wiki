@@ -48,9 +48,7 @@ There'a a large streaming texture here, probably can be exported as a map, simil
 
 * `Subnautica2/Content/Maps/Main/RVT/SVT_Landscape_Main_Color.uasset` (exported ubulk is 1.2Gb)
 
-Latest FModel says:
-
-`[ERR] System.NotSupportedException: multiple pixelformats/colortypes in a single virtual image is not supported at CUE4Parse_Conversion.Textures.TextureDecoder.DecodeVT(UTexture texture, FVirtualTextureBuiltData vt, Int32 mip)`
+FModel says: `[ERR] System.NotSupportedException: multiple pixelformats/colortypes in a single virtual image is not supported at CUE4Parse_Conversion.Textures.TextureDecoder.DecodeVT(UTexture texture, FVirtualTextureBuiltData vt, Int32 mip)`
 
 Preliminary patch: [rvt.patch](https://gist.github.com/joric/2a4d4ada2317cdd1d60eff8320aa28fa).
 Or you can simply replace `throw` with `contunue`.

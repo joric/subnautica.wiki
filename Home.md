@@ -14,7 +14,14 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 * Scan Rosetta Stone with a bioscanner to be able to translate alien messages.
 * Go to observatory near alien ruins, open the door, press things, see final screen.
 
-### Scripts
+### Cheats
+
+* No way to summon items for now, `spawn <type>` doesn't work in UE4SS.
+* You need to patch UE4SS for the debug console to work in Subnautica 2, see UE4SS section below.
+* `slomo x` - speeds up the game, I use `slomo 8`, `teleport` - teleports to cursor.
+* Use crosshair icon in the marker popup to copy coordinates, use scripts to enable `XTeleportTo` command.
+
+## Scripts
 
 All scripts are included, see scripts directory and js directory.
 
@@ -22,12 +29,6 @@ All scripts are included, see scripts directory and js directory.
 * `SpeedMod.lua` - X to toggle speed (1x <-> 8x), uses `slomo x` command internally.
 * `TeleportMod.lua` - Alt+LMB to teleport to cursor, `XTeleportTo` command (`warp x y z` is disabled in Subnautica).
 
-## Cheats
-
-* No way to summon items for now, `spawn <type>` doesn't work in UE4SS.
-* You need to patch UE4SS for the debug console to work in Subnautica 2, see UE4SS section below.
-* `slomo x` - speeds up the game, I use `slomo 8`, `teleport` - teleports to cursor.
-* Use crosshair icon in the marker popup to copy coordinates, use scripts to enable `XTeleportTo` command.
 
 ## UE4SS
 

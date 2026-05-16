@@ -33,27 +33,12 @@ All scripts are included, see scripts directory and js directory.
 
 Install ue4ss to peek object ID and to dump usmap. See https://github.com/joric/SupraTools/wiki how to install ue4ss.
 
-You can try ue4ss LineTraceMod (F3 to get object name). Sadly, no debug console and debug camera is locked. For some reason, in newer games (Subnautica 2 is UE 5.6), ConsoleEnablerMod doesn't work. It appears that when `Engine.ConsoleClass` isn't the default. Using the default console `StaticFindObject("/Script/Engine.Console")` makes it work again. 
+You can try ue4ss LineTraceMod (F3 to get object name). Sadly, no debug console and debug camera is locked. For some reason, in newer games (Subnautica 2 is UE 5.6), ConsoleEnablerMod doesn't work. It appears that when `Engine.ConsoleClass` isn't the default. Using the default console `StaticFindObject("/Script/Engine.Console")` makes it work again.
 
-```diff
---- ue4ss/Mods/ConsoleEnablerMod/Scripts/main.lua	Fri May 15 03:02:33 2026
-+++ ue4ss/Mods/ConsoleEnablerMod/Scripts/main.lua	Fri May 15 03:02:47 2026
-@@ -47,7 +47,7 @@
-     local Engine = UEHelpers.GetEngine()
-     if not Engine:IsValid() then print("[ConsoleEnabler] Was unable to find an instance of UEngine\n") return end
- 
--    local ConsoleClass = Engine.ConsoleClass ---@type UClass
-+    local ConsoleClass = StaticFindObject("/Script/Engine.Console") ---@type UClass
-     local GameViewport = Engine.GameViewport
-     if (GameViewport:IsValid() and GameViewport.ViewportConsole:IsValid()) then
-         -- Console already exists, let's just remap the keys
-```
+Other issues, `toggledebugcamera` prints "this command is disabled in the build". It works in code but camera appears locked. My SupraTools debug camera mod still can teleport you to cursor but you can't fly or steer in debug mode. Noclip mods don't work for some reason too, `PlayerController.Pawn:SetActorEnableCollision(false)` doesn't seem to affect player collisions.
 
-**Upd.** there's a related PR now https://github.com/UE4SS-RE/RE-UE4SS/pull/1252
-
-Still, `toggledebugcamera` prints "this command is disabled in the build". It works in code but camera appears locked. My SupraTools debug camera mod still can teleport you to cursor but you can't fly or steer in debug mode. Noclip mods don't work for some reason too, `PlayerController.Pawn:SetActorEnableCollision(false)` doesn't seem to affect player collisions.
-
-**Upd.** Looks like `FText_Constructor.lua` isn't needed now, that's cool. Can print stats.
+* **Upd.** see console-related PR https://github.com/UE4SS-RE/RE-UE4SS/pull/1252
+* **Upd.** Looks like `FText_Constructor.lua` isn't needed now, that's cool. Can print stats.
 
 ## Capture
 

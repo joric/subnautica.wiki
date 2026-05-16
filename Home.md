@@ -35,7 +35,14 @@ All scripts are included, see scripts directory and js directory.
 
 There'a a large streaming texture here, probably can be exported as a map, similar to stalker 2 UDIM texture:
 
-* `Subnautica2/Content/Maps/Main/RVT/SVT_Landscape_Main_Color.ubulk` (1.2Gb)
+* `Subnautica2/Content/Maps/Main/RVT/SVT_Landscape_Main_Color.uasset` (exported ubulk is 1.2Gb)
+
+Latest FModel says:
+
+```
+[ERR] System.NotSupportedException: multiple pixelformats/colortypes in a single virtual image is not supported
+   at CUE4Parse_Conversion.Textures.TextureDecoder.DecodeVT(UTexture texture, FVirtualTextureBuiltData vt, Int32 mip)
+```
 
 ### UE4SS
 

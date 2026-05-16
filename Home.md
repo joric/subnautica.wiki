@@ -46,7 +46,7 @@ Other issues, `toggledebugcamera` prints "this command is disabled in the build"
 
 There'a a large streaming texture here, probably can be exported as a map, similar to stalker 2 UDIM texture:
 
-* `Subnautica2/Content/Maps/Main/RVT/SVT_Landscape_Main_Color.uasset` (exported ubulk is 1.2Gb)
+* `Subnautica2/Content/Maps/Main/RVT/SVT_Landscape_Main_Color.uasset` (exported ubulk is 1.2Gb, too small for 64k)
 
 FModel says: `[ERR] System.NotSupportedException: multiple pixelformats/colortypes in a single virtual image is not supported at CUE4Parse_Conversion.Textures.TextureDecoder.DecodeVT(UTexture texture, FVirtualTextureBuiltData vt, Int32 mip)`
 

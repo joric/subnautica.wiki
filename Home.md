@@ -21,6 +21,17 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 * `slomo x` - speeds up the game, I use `slomo 8`, `teleport` - teleports to cursor.
 * Use crosshair icon in the marker popup to copy coordinates, use scripts to enable `XTeleportTo` command.
 
+## UE4SS
+
+Install ue4ss to peek object ID and to dump usmap. See https://github.com/joric/SupraTools/wiki how to install ue4ss.
+
+You can try ue4ss LineTraceMod (F3 to get object name). Sadly, no debug console and debug camera is locked. For some reason, in newer games (Subnautica 2 is UE 5.6), ConsoleEnablerMod doesn't work. It appears that when `Engine.ConsoleClass` isn't the default. Using the default console `StaticFindObject("/Script/Engine.Console")` makes it work again.
+
+Other issues, `toggledebugcamera` prints "this command is disabled in the build". It works in code but camera appears locked. My SupraTools debug camera mod still can teleport you to cursor but you can't fly or steer in debug mode. Noclip mods don't work for some reason too, `PlayerController.Pawn:SetActorEnableCollision(false)` doesn't seem to affect player collisions.
+
+* **Upd.** console-related PR was merged https://github.com/UE4SS-RE/RE-UE4SS/pull/1252
+* **Upd.** Looks like `FText_Constructor.lua` isn't needed now, that's cool. Can print stats.
+
 ## Development
 
 ### Scripts
@@ -41,20 +52,11 @@ Latest FModel says:
 
 `[ERR] System.NotSupportedException: multiple pixelformats/colortypes in a single virtual image is not supported at CUE4Parse_Conversion.Textures.TextureDecoder.DecodeVT(UTexture texture, FVirtualTextureBuiltData vt, Int32 mip)`
 
-### UE4SS
+Preliminary patch: https://gist.github.com/joric/2a4d4ada2317cdd1d60eff8320aa28fa
 
-Install ue4ss to peek object ID and to dump usmap. See https://github.com/joric/SupraTools/wiki how to install ue4ss.
+The texture doesn't look like overhead map though, and it's only 16k, so we still need capture, it seems.
 
-#### UE4SS Issues
-
-You can try ue4ss LineTraceMod (F3 to get object name). Sadly, no debug console and debug camera is locked. For some reason, in newer games (Subnautica 2 is UE 5.6), ConsoleEnablerMod doesn't work. It appears that when `Engine.ConsoleClass` isn't the default. Using the default console `StaticFindObject("/Script/Engine.Console")` makes it work again.
-
-Other issues, `toggledebugcamera` prints "this command is disabled in the build". It works in code but camera appears locked. My SupraTools debug camera mod still can teleport you to cursor but you can't fly or steer in debug mode. Noclip mods don't work for some reason too, `PlayerController.Pawn:SetActorEnableCollision(false)` doesn't seem to affect player collisions.
-
-* **Upd.** console-related PR was merged https://github.com/UE4SS-RE/RE-UE4SS/pull/1252
-* **Upd.** Looks like `FText_Constructor.lua` isn't needed now, that's cool. Can print stats.
-
-#### Capture
+### Capture
 
 * In progress, see https://gist.github.com/joric/4ccf3b1dbc309d246e64901dc1ab0f94
 * UE4SS discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688

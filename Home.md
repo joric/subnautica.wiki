@@ -54,6 +54,8 @@ Preliminary patch: [rvt.patch](https://gist.github.com/joric/2a4d4ada2317cdd1d60
 Or you can simply replace `throw` with `contunue` to skip normals/speculars.
 The texture doesn't look like overhead map though (it's gaussian noise with a hole), and it's only 16k, so we still need capture, it seems.
 
+* `Subnautica2/Content/Maps/Main/RVT/SVT_Landscape_Biomes_Color.uasset` this one's [interesting](https://postimg.cc/34jP8jmV) but still lowres
+
 ### Capture
 
 * In progress, see https://gist.github.com/joric/4ccf3b1dbc309d246e64901dc1ab0f94

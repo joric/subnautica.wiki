@@ -21,7 +21,9 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 * `slomo x` - speeds up the game, I use `slomo 8`, `teleport` - teleports to cursor.
 * Use crosshair icon in the marker popup to copy coordinates, use scripts to enable `XTeleportTo` command.
 
-## Scripts
+## Development
+
+### Scripts
 
 All scripts are included, see scripts directory and js directory.
 
@@ -29,11 +31,17 @@ All scripts are included, see scripts directory and js directory.
 * `SpeedMod.lua` - X to toggle speed (1x <-> 8x), uses `slomo x` command internally.
 * `TeleportMod.lua` - Alt+LMB to teleport to cursor, `XTeleportTo` command (`warp x y z` is disabled in Subnautica).
 
-## UE4SS
+### Resources
+
+There'a a large streaming texture here, probably can be exported as a map, similar to stalker 2 UDIM texture:
+
+* `Subnautica2/Content/Maps/Main/RVT/SVT_Landscape_Main_Color.ubulk` (1.2Gb)
+
+### UE4SS
 
 Install ue4ss to peek object ID and to dump usmap. See https://github.com/joric/SupraTools/wiki how to install ue4ss.
 
-### UE4SS Issues
+#### UE4SS Issues
 
 You can try ue4ss LineTraceMod (F3 to get object name). Sadly, no debug console and debug camera is locked. For some reason, in newer games (Subnautica 2 is UE 5.6), ConsoleEnablerMod doesn't work. It appears that when `Engine.ConsoleClass` isn't the default. Using the default console `StaticFindObject("/Script/Engine.Console")` makes it work again.
 
@@ -42,7 +50,7 @@ Other issues, `toggledebugcamera` prints "this command is disabled in the build"
 * **Upd.** console-related PR was merged https://github.com/UE4SS-RE/RE-UE4SS/pull/1252
 * **Upd.** Looks like `FText_Constructor.lua` isn't needed now, that's cool. Can print stats.
 
-### Capture
+#### Capture
 
 * In progress, see https://gist.github.com/joric/4ccf3b1dbc309d246e64901dc1ab0f94
 * UE4SS discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688

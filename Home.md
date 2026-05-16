@@ -14,6 +14,14 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 * Scan Rosetta Stone with a bioscanner to be able to translate alien messages.
 * Go to observatory near alien ruins, open the door, press things, see final screen.
 
+### Scripts
+
+All scripts are included, see scripts directory and js directory.
+
+* Uses FModelReader.js to write markers and cue4parse to export data https://github.com/joric/CUE4Parse.CLI/wiki
+* `SpeedMod.lua` - X to toggle speed (1x <-> 8x), uses `slomo x` command internally.
+* `TeleportMod.lua` - Alt+LMB to teleport to cursor, `XTeleportTo` command (`warp x y z` is disabled in Subnautica).
+
 ## Cheats
 
 * No way to summon items for now, `spawn <type>` doesn't work in UE4SS.
@@ -33,14 +41,6 @@ Other issues, `toggledebugcamera` prints "this command is disabled in the build"
 * **Upd.** Looks like `FText_Constructor.lua` isn't needed now, that's cool. Can print stats.
 
 ## Development
-
-### Scripts
-
-All scripts are included, see scripts directory and js directory.
-
-* Uses FModelReader.js to write markers and cue4parse to export data https://github.com/joric/CUE4Parse.CLI/wiki
-* `SpeedMod.lua` - X to toggle speed (1x <-> 8x), uses `slomo x` command internally.
-* `TeleportMod.lua` - Alt+LMB to teleport to cursor, `XTeleportTo` command (`warp x y z` is disabled in Subnautica).
 
 ### Resources
 

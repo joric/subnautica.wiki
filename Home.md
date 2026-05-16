@@ -39,10 +39,7 @@ There'a a large streaming texture here, probably can be exported as a map, simil
 
 Latest FModel says:
 
-```
-[ERR] System.NotSupportedException: multiple pixelformats/colortypes in a single virtual image is not supported
-   at CUE4Parse_Conversion.Textures.TextureDecoder.DecodeVT(UTexture texture, FVirtualTextureBuiltData vt, Int32 mip)
-```
+`[ERR] System.NotSupportedException: multiple pixelformats/colortypes in a single virtual image is not supported at CUE4Parse_Conversion.Textures.TextureDecoder.DecodeVT(UTexture texture, FVirtualTextureBuiltData vt, Int32 mip)`
 
 ### UE4SS
 

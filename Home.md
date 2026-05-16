@@ -55,6 +55,12 @@ Still, `toggledebugcamera` prints "this command is disabled in the build". It wo
 
 **Upd.** Looks like `FText_Constructor.lua` isn't needed now, that's cool. Can print stats.
 
+## Capture
+
+In progress, see https://gist.github.com/joric/4ccf3b1dbc309d246e64901dc1ab0f94
+
+Also see UE4SS discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688
+
 ## References
 
 * https://www.nexusmods.com/subnautica2/mods/26 Subnautica 2 FreeCamera Mod (needs SML mod to work)

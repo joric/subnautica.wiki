@@ -61,6 +61,7 @@ The texture doesn't look like overhead map though (it's gaussian noise with a ho
 
 * In progress, see https://gist.github.com/joric/4ccf3b1dbc309d246e64901dc1ab0f94
 * UE4SS discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688
+* Example picture taken with `CreateRenderTarget2D`: https://i.postimg.cc/pdXGShXk/capture-2.jpg
 
 TL;DR: you use `r.Fog 0` to disable fog, `r.Water.WaterMesh.Enabled 0` in console to disable water.
 Then you create a `SceneCapture2D` capture class and RT with `CreateRenderTarget2D`. 

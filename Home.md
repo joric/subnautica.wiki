@@ -62,7 +62,7 @@ The texture doesn't look like overhead map though (it's gaussian noise with a ho
 There are two ways to do that, `HighResShot` (console) and `ExportRenderTarget` API (the latter seems more reliable).
 
 * Scripts are here: https://github.com/joric/subnautica/tree/main/scripts/ue4ss/Mods/SubTools/Scripts
-* Example picture taken with `ExportRenderTarget`: https://i.postimg.cc/pdXGShXk/capture-2.jpg
+* Example picture taken with `ExportRenderTarget`: https://postimg.cc/3kVF4wGD
 
 TL;DR: you use `r.Fog 0` to disable fog, `r.Water.WaterMesh.Enabled 0` in console to disable water.
 Then you create a `SceneCapture2D` capture class and RT with `CreateRenderTarget2D`. 

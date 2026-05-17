@@ -73,7 +73,7 @@ The problem is that streaming is slow and you have to move the pawn along with t
 * `wp.Runtime.OverrideRuntimeSpatialHashLoadingRange -grid=0 -range=500000` supposedly forces chunk loading.
 * `wp.Runtime.ToggleDrawRuntimeHash2D` to debug chunk loading
 
-* UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688
+UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688
 
 ## References
 

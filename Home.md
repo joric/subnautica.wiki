@@ -38,8 +38,9 @@ You can try ue4ss LineTraceMod (F3 to get object name). Sadly, no debug console 
 
 Other issues, `toggledebugcamera` prints "this command is disabled in the build". It works in code but camera appears locked. My SupraTools debug camera mod still can teleport you to cursor but you can't fly or steer in debug mode. Noclip mods don't work for some reason too, `PlayerController.Pawn:SetActorEnableCollision(false)` doesn't seem to affect player collisions.
 
-* **Upd.** console-related PR was merged https://github.com/UE4SS-RE/RE-UE4SS/pull/1252
-* **Upd.** Looks like `FText_Constructor.lua` isn't needed now, that's cool, text widgets work as is.
+* Console-related PR was merged https://github.com/UE4SS-RE/RE-UE4SS/pull/1252
+* Looks like `FText_Constructor.lua` isn't needed now, that's cool, text widgets work as is.
+* There's a 5.6 version detection patch also: https://github.com/UE4SS-RE/RE-UE4SS/pull/1253
 
 ## Development
 

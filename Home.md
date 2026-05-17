@@ -63,7 +63,6 @@ There are two ways to do that, `HighResShot` (console) and `ExportRenderTarget` 
 
 * Scripts are here: https://github.com/joric/subnautica/tree/main/scripts/ue4ss/Mods/SubTools/Scripts
 * Example picture taken with `CreateRenderTarget2D`: https://i.postimg.cc/pdXGShXk/capture-2.jpg
-* UE4SS discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688
 
 TL;DR: you use `r.Fog 0` to disable fog, `r.Water.WaterMesh.Enabled 0` in console to disable water.
 Then you create a `SceneCapture2D` capture class and RT with `CreateRenderTarget2D`. 
@@ -73,6 +72,8 @@ The problem is that streaming is slow and you have to move the pawn along with t
 * Use `r.TonemapperGamma 10` to boost the brightness (may need `r.EyeAdaptationQuality 0`).
 * `wp.Runtime.OverrideRuntimeSpatialHashLoadingRange -grid=0 -range=500000` supposedly forces chunk loading.
 * `wp.Runtime.ToggleDrawRuntimeHash2D` to debug chunk loading
+
+* UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688
 
 ## References
 

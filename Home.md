@@ -71,6 +71,8 @@ The problem is that streaming is slow and you have to move the pawn along with t
 * `wp.Runtime.OverrideRuntimeSpatialHashLoadingRange -grid=0 -range=500000` supposedly forces chunk loading.
 * `wp.Runtime.ToggleDrawRuntimeHash2D` to debug chunk loading
 
+All scripts are here: https://github.com/joric/subnautica/tree/main/scripts/ue4ss/Mods/SubTools/Scripts
+
 ## References
 
 * https://www.nexusmods.com/subnautica2/mods/26 Subnautica 2 FreeCamera Mod (needs SML mod to work)

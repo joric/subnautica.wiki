@@ -59,7 +59,7 @@ The texture doesn't look like overhead map though (it's gaussian noise with a ho
 
 ### Capture
 
-There are two ways to do that, `HighResShot` console command and `ExportRenderTarget` (the latter seems more reliable).
+There are two ways to do that, `HighResShot` (console) and `ExportRenderTarget` API (the latter seems more reliable).
 
 * In progress, see https://gist.github.com/joric/4ccf3b1dbc309d246e64901dc1ab0f94
 * UE4SS discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688

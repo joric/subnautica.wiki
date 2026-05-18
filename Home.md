@@ -85,7 +85,7 @@ UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943
 Note that some tilesets use EPSG3857, and converting coordinates from meters (WGS84) to lat/lng is a non-uniform transform!
 
 <details>
-<summary>You can also fit original markers to any affine projection, like this (click to expand):</summary>
+<summary>You can also convert meters to any affine projection, like this (click to expand):</summary>
 
 ```js
   // 3-point affine system for remapping, if you need to account for shear/rotation

@@ -82,7 +82,7 @@ UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943
 
 ### Fitting
 
-Some tilesets use lat/lng (degrees) instead of meters, so you would need converting EPSG3857 (degrees) to WGS84 (meters).
+Some tilesets use lat/lng instead of meters, so you would need converting EPSG3857 (degrees) to WGS84 (meters).
 
 <details>
 <summary>You can also fit original markers to a distorted (slightly rotated) tileset like this (click to expand):</summary>

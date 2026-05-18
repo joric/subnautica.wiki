@@ -85,7 +85,7 @@ UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943
 Note that some tilesets use EPSG3857, and converting from meters to LatLng is a standard, but non-uniform transform!
 
 ```js
-// Lat/Lng → EPSG:3857 meters (Web Mercator)
+// Lat/Lng to EPSG:3857 meters (Web Mercator)
 function latLngToMeters(lat, lng) {
     const R = 6378137;
     const x = lng * (Math.PI / 180) * R;
@@ -93,13 +93,24 @@ function latLngToMeters(lat, lng) {
     return { x: x, y: y };
 }
 
-// EPSG:3857 meters → Lat/Lng
+// EPSG:3857 meters to Lat/Lng
 function metersToLatLng(x, y) {
     const R = 6378137;
     const lng = (x / R) * (180 / Math.PI);
     const lat = Math.atan(Math.sinh(y / R)) * (180 / Math.PI);
     return { lat: lat, lng: lng };
 }
+
+// Shorter, with Leaflet:
+
+var latLng = L.latLng(-1.40625, 1.40611);
+var meters = L.CRS.EPSG3857.project(latLng);
+console.log(meters.x, meters.y);  // -156500-ish, 199950-ish
+
+var point = L.point(-469175.63, 199951.66);
+var latLng = L.CRS.EPSG3857.unproject(point);
+console.log(latLng.lat, latLng.lng);  // -1.40625, 1.40611
+
 ```
 
 <details>

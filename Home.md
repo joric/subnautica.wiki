@@ -78,9 +78,84 @@ The problem is that streaming is slow and you have to move the pawn along with t
 
 UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688
 
+### Fitting
+
+You can fit to markers like this:
+
+```js
+  // mapgenie map is distorted as shit, let's calculate fitting matrix
+  // 3-point affine system for remapping, accounts for shear/rotation
+  // projected coordinates used EPSG3857 at zoom 9 [[-sqrt(2),sqrt(2)],[0,0]].
+  const pts = [
+    { o: [-339087.84375, 428992.875],  p: [-1.03027, 0.72305] }, // locker near lifepod
+    { o: [-320234.40625, 401829.5625], p: [-0.97587, 0.80404] }, // locker in the desert
+    { o: [-160687.25, 459659.65625],   p: [-0.51508, 0.63151] }, // blackbox under the roof
+  ];
+
+  const [p1, p2, p3] = pts;
+
+  const dx1 = p2.o[0] - p1.o[0];
+  const dy1 = p2.o[1] - p1.o[1];
+  const du1 = p2.p[0] - p1.p[0];
+  const dv1 = p2.p[1] - p1.p[1];
+
+  const dx2 = p3.o[0] - p1.o[0];
+  const dy2 = p3.o[1] - p1.o[1];
+  const du2 = p3.p[0] - p1.p[0];
+  const dv2 = p3.p[1] - p1.p[1];
+
+  const det = dx1 * dy2 - dx2 * dy1;
+
+  const M = {
+    a: (du1 * dy2 - du2 * dy1) / det,
+    b: (dx1 * du2 - dx2 * du1) / det,
+
+    d: (dv1 * dy2 - dv2 * dy1) / det,
+    e: (dx1 * dv2 - dx2 * dv1) / det,
+  };
+
+  M.c = p1.p[0] - M.a * p1.o[0] - M.b * p1.o[1];
+  M.f = p1.p[1] - M.d * p1.o[0] - M.e * p1.o[1];
+
+  L.CRS.Game = L.extend({}, L.CRS.EPSG3857, {
+    code: 'Game',
+    wrapLng: null,
+    wrapLat: null,
+
+    projection: L.extend({}, L.Projection.SphericalMercator, {
+      project(latlng) {
+        const x = latlng.lng;
+        const y = latlng.lat;
+
+        const u = M.a * x + M.b * y + M.c;
+        const v = M.d * x + M.e * y + M.f;
+
+        return L.point(
+          6378137 * u * Math.PI / 180, // 6378137 is R_EARTH in meters
+          6378137 * Math.log(Math.tan(Math.PI / 4 + v * Math.PI / 360))
+        );
+      },
+
+      unproject(point) {
+        const u = point.x / 6378137 * 180 / Math.PI;
+        const v = (2 * Math.atan(Math.exp(point.y / 6378137)) - Math.PI / 2) * 180 / Math.PI;
+
+        const uu = u - M.c;
+        const vv = v - M.f;
+
+        const invDet = 1 / (M.a * M.e - M.b * M.d);
+        const x = (M.e * uu - M.b * vv) * invDet;
+        const y = (-M.d * uu + M.a * vv) * invDet;
+
+        return L.latLng(y, x);
+      }
+    })
+  });
+```
+
 ## Other maps
 
 Tilesets that started popping up after May 14 2026. You can find marker source with Ctrl+F "marker title" in network console.
 
 * https://wand.com/maps/subnautica-2 - 32k tileset (zoom levels 0..6), poorly lit, visible gaps between the chunks.
-* https://mapgenie.io/subnautica-2 - 64k tileset (zoom levels 9..16), rotated/sheared, watermarked, uses default EPSG3857.
+* https://mapgenie.io/subnautica-2 - 64k tileset (zoom levels 9..16), rotated, sheared, watermarked, uses default EPSG3857.

@@ -84,7 +84,7 @@ UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943
 
 <details>
 
-<summary>You can fit original markers to a tileset like this (click to expand)</summary>
+<summary>You can fit original markers to a distorted tileset like this (click to expand):</summary>
 
 ```js
   // 3-point affine system for remapping, if you need to account for shear/rotation

@@ -60,9 +60,11 @@ The texture doesn't look like overhead map though (it's gaussian noise with a ho
 
 ### Capture
 
-There are two ways to capture tileset images in UE4SS, `HighResShot` from console, and `ExportRenderTarget` API (better).
+I used capture for Unity games (see https://github.com/joric/windlands/wiki/) but not in UE, so it's still in progress.
 
-* Scripts in progress: https://github.com/joric/subnautica/tree/main/scripts/ue4ss/Mods/SubTools/Scripts
+There are two ways to capture tileset images in UE5, `HighResShot` from console, and `ExportRenderTarget` API (better).
+
+* Scripts: https://github.com/joric/subnautica/tree/main/scripts/ue4ss/Mods/SubTools/Scripts
 * Example picture taken with `ExportRenderTarget`: https://postimg.cc/3kVF4wGD
 
 TL;DR: you use `r.Fog 0` to disable fog, `r.Water.WaterMesh.Enabled 0` in console to disable water.

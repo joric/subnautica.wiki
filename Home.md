@@ -101,13 +101,9 @@ function metersToLatLng(x, y) {
     return { lat: lat, lng: lng };
 }
 
-// Lat/Lng to meters with Leaflet project
-var latLng = L.latLng(lat, lng);
-var meters = L.CRS.EPSG3857.project(latLng);
-
-// meters to Lat/Lng with Leaflet unproject
-var point = L.point(x, y);
-var latLng = L.CRS.EPSG3857.unproject(point);
+// Shorter with Leaflet
+var meters = L.CRS.EPSG3857.project(L.latLng(lat, lng));
+var latLng = L.CRS.EPSG3857.unproject(L.point(x, y));
 ```
 
 <details>

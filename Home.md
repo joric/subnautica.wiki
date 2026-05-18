@@ -83,4 +83,4 @@ UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943
 Tilesets that started popping up after May 14 2026. You can find marker source with Ctrl+F "marker title" in network console.
 
 * https://wand.com/maps/subnautica-2 - 32k tileset (zoom levels 0..6), poorly lit, visible gaps between the chunks.
-* https://mapgenie.io/subnautica-2 - 64k tileset (zoom levels 9..16), watermarked, uses default EPSG3857.
+* https://mapgenie.io/subnautica-2 - 64k tileset (zoom levels 9..16), too dark, watermarked, uses default EPSG3857.

@@ -84,6 +84,24 @@ UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943
 
 Note that some tilesets use EPSG3857, and converting from meters to LatLng is a standard, but non-uniform transform!
 
+```js
+// Lat/Lng → EPSG:3857 meters (Web Mercator)
+function latLngToMeters(lat, lng) {
+    const R = 6378137;
+    const x = lng * (Math.PI / 180) * R;
+    const y = Math.log(Math.tan((Math.PI / 4) + (lat * Math.PI / 360))) * R;
+    return { x: x, y: y };
+}
+
+// EPSG:3857 meters → Lat/Lng
+function metersToLatLng(x, y) {
+    const R = 6378137;
+    const lng = (x / R) * (180 / Math.PI);
+    const lat = Math.atan(Math.sinh(y / R)) * (180 / Math.PI);
+    return { lat: lat, lng: lng };
+}
+```
+
 <details>
 <summary>You can also convert meters to any affine projection, like this (click to expand):</summary>
 

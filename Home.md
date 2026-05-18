@@ -24,7 +24,7 @@ Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to b
 
 ## Scripts
 
-All scripts are included, see scripts directory and js directory.
+UE4SS scripts are included, see scripts directory.
 
 * `SpeedMod.lua` - X to toggle speed (1x <-> 8x), uses `slomo x` command internally.
 * `TeleportMod.lua` - Alt+LMB to teleport to cursor, `XTeleportTo` command (`warp x y z` is disabled in Subnautica).

@@ -88,7 +88,7 @@ UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943
 
 ```js
   // 3-point affine system for remapping, if you need to account for shear/rotation
-  // projected coordinates are EPSG3857 at zoom 9 [[-sqrt(2),sqrt(2)],[0,0]].
+  // projected coordinates are EPSG3857 at zoom 9 [[-1.40625, 1.40611], [0, 0]].
   const pts = [
     { o: [-339087.84375, 428992.875],  p: [-1.03027, 0.72305] }, // locker near lifepod
     { o: [-320234.40625, 401829.5625], p: [-0.97587, 0.80404] }, // locker in the desert

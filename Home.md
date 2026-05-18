@@ -85,9 +85,9 @@ UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943
 <summary>You can fit to markers like this (click to expand)</summary>
 
 ```js
-  // mapgenie tileset is distorted as shit, let's calculate fitting matrix
+  // some tilesets are distorted as shit, let's calculate fitting matrix
   // 3-point affine system for remapping, accounts for shear/rotation
-  // projected coordinates used EPSG3857 at zoom 9 [[-sqrt(2),sqrt(2)],[0,0]].
+  // projected coordinates use EPSG3857 at zoom 9 [[-sqrt(2),sqrt(2)],[0,0]].
   const pts = [
     { o: [-339087.84375, 428992.875],  p: [-1.03027, 0.72305] }, // locker near lifepod
     { o: [-320234.40625, 401829.5625], p: [-0.97587, 0.80404] }, // locker in the desert

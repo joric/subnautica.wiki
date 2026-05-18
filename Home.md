@@ -5,7 +5,7 @@ Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to b
 * Live demo: https://joric.github.io/subnautica/
 * Source code: https://github.com/joric/subnautica/
 
-Rotate the map with LMB. You can also press R (or click on the compass icon) to reset bearing and switch between 2D and 3D.
+Rotate the map with RMB. You can also press R (or click on the compass icon) to reset bearing and switch between 2D and 3D.
 
 ## Playthrough
 

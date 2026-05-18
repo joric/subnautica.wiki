@@ -103,7 +103,7 @@ function metersToLatLng(x, y) {
 ```
 
 <details>
-<summary>You can also convert meters to any affine projection, like this (click to expand):</summary>
+<summary>You can also convert meters to any near-affine projection, like this (click to expand):</summary>
 
 ```js
   // 3-point affine system for remapping, if you need to account for shear/rotation

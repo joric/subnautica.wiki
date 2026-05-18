@@ -1,6 +1,6 @@
 Welcome to the subnautica wiki! Also see my [Stalker 2](https://github.com/joric/stalker/wiki/) and [Supraworld](https://github.com/joric/supraworld/wiki/) wikis.
 
-Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be identical (map data is the same).
+Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to be identical (map data is the same).
 
 * Live demo: https://joric.github.io/subnautica/
 * Source code: https://github.com/joric/subnautica/

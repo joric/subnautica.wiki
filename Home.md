@@ -82,7 +82,7 @@ UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943
 
 ### Fitting
 
-Note that some tilesets use EPSG3857, and converting coordinates from lat/lng to WGS84 (meters) is a non-uniform transform.
+Note that some tilesets use EPSG3857, and converting coordinates from meters (WGS84) to lat/lng is a non-uniform transform!
 
 <details>
 <summary>You can also fit original markers to a distorted (slightly rotated) tileset like this (click to expand):</summary>

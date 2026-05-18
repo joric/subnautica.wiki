@@ -5,7 +5,7 @@ Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to b
 * Live demo: https://joric.github.io/subnautica/
 * Source code: https://github.com/joric/subnautica/
 
-You can rotate and tilt the map with RMB. Press R (or click on the compass icon) to reset bearing and switch between 2D and 3D.
+You can rotate and tilt the map with RMB. Press R (or click on the compass) to reset bearing and switch between 2D and 3D.
 
 ## Playthrough
 

@@ -184,10 +184,11 @@ var latLng = L.CRS.EPSG3857.unproject(L.point(x, y));
 
 Maps started popping up after May 14 2026. You can find marker source with Ctrl+F "marker title" in network console.
 
-* https://redd.it/1te1vx8 - 64k tileset (zoom levels 9..16), non-uniform (lat/lng), watermarked, uses EPSG3857 at zoom 9.
+* https://redd.it/1te1vx8 - 64k tileset (zoom levels 9..16), watermarked by IGN, uses EPSG3857 at zoom 9.
 * https://redd.it/1tdy40y - 32k tileset (zoom levels 0..6), poorly rendered. Can be rotated in 3D. Multilingual.
 * https://redd.it/1tfosvr - poor guy was shot for scraping IGN tileset
 * https://redd.it/1tdocnh - hand drawn map boundaries (low res)
+* https://redd.it/1tfp5nu - IGN tileset but with directions
 
 ## References
 

@@ -45,7 +45,7 @@ Other issues, `toggledebugcamera` prints "this command is disabled in the build"
 
 ## Development
 
-### Resources
+### Tilesets
 
 There'a a large streaming texture here, probably can be exported as a map, similar to stalker 2 UDIM texture:
 
@@ -59,7 +59,7 @@ The texture doesn't look like overhead map though (it's gaussian noise with a ho
 
 * `Subnautica2/Content/Maps/Main/RVT/SVT_Landscape_Biomes_Color.uasset` this one's [interesting](https://postimg.cc/34jP8jmV) but still only 16k.
 
-### Capture
+#### Capture
 
 There are two ways to do that, `HighResShot` (console) and `ExportRenderTarget` API (the latter seems more reliable).
 

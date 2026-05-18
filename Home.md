@@ -85,7 +85,6 @@ UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943
 <summary>You can fit to markers like this (click to expand)</summary>
 
 ```js
-  // some tilesets are distorted, let's calculate fitting matrix
   // 3-point affine system for remapping, accounts for shear/rotation
   // projected coordinates use EPSG3857 at zoom 9 [[-sqrt(2),sqrt(2)],[0,0]].
   const pts = [

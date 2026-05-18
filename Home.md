@@ -62,7 +62,7 @@ The texture doesn't look like overhead map though (it's gaussian noise with a ho
 
 ### Capture
 
-I used capture for Unity games (see https://github.com/joric/windlands/wiki/) but not in UE, so it's still in progress.
+I used tile capture for Unity games (see https://github.com/joric/windlands/wiki/) but not in UE, so it's still in progress.
 
 There are two ways to capture tileset images in UE5, `HighResShot` from console, and `ExportRenderTarget` API (better).
 

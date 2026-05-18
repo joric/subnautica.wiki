@@ -111,7 +111,7 @@ var latLng = L.CRS.EPSG3857.unproject(L.point(x, y));
 </details>
 
 <details>
-<summary>You can also convert meters to any near-affine projection</summary>
+<summary>You can also convert meters to any near-affine projection using 3 exact reference points</summary>
 
 ```js
   // 3-point affine system for remapping, if you need to account for shear/rotation

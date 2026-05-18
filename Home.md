@@ -157,7 +157,7 @@ UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943
 ```
 </details>
 
-## References
+## Other Maps
 
 Maps started popping up after May 14 2026. You can find marker source with Ctrl+F "marker title" in network console.
 
@@ -165,3 +165,7 @@ Maps started popping up after May 14 2026. You can find marker source with Ctrl+
 * https://redd.it/1tdy40y - 32k tileset (zoom levels 0..6), poorly lit, visible gaps between the chunks.
 * https://redd.it/1tfosvr - poor guy was shot for scraping IGN tileset
 * https://redd.it/1tdocnh - hand drawn map boundaries (low res)
+
+## References
+
+* https://github.com/maptalks/maptalks.js/issues/2510 Maptalks disable altitude issue 

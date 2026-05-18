@@ -80,7 +80,7 @@ UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943
 
 ### Fitting
 
-You can fit to markers like this:
+You can fit to markers like this (leaflet example):
 
 ```js
   // mapgenie map is distorted as shit, let's calculate fitting matrix

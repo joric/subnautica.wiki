@@ -58,7 +58,7 @@ The texture doesn't look like overhead map though (it's gaussian noise with a ho
 
 * `Subnautica2/Content/Maps/Main/RVT/SVT_Landscape_Biomes_Color.uasset` this one's [interesting](https://postimg.cc/34jP8jmV) but still only 16k.
 
-#### Capture
+### Capture
 
 There are two ways to capture tileset images in UE4SS, `HighResShot` from console, and `ExportRenderTarget` API (better).
 

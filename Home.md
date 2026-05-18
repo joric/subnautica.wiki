@@ -79,3 +79,5 @@ UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943
 ## References
 
 * https://www.nexusmods.com/subnautica2/mods/26 Subnautica 2 FreeCamera Mod (needs SML mod to work)
+* https://wand.com/maps/subnautica-2
+* https://mapgenie.io/subnautica-2

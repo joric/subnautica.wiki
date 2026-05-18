@@ -82,4 +82,4 @@ UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943
 There are some other maps that started popping up at May 15.
 
 * https://wand.com/maps/subnautica-2 32k tileset, poorly lit
-* https://mapgenie.io/subnautica-2 64k tileset, nice one
+* https://mapgenie.io/subnautica-2 64k tileset, nice one. Has MapGenie watermark.

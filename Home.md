@@ -78,6 +78,8 @@ UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943
 
 * Uses FModelReader.js to write markers and cue4parse to export data https://github.com/joric/CUE4Parse.CLI/wiki
 
+### Fitting
+
 <details>
 
 <summary>You can fit to markers like this (click to expand)</summary>

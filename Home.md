@@ -2,7 +2,7 @@ Welcome to the subnautica wiki! Also see my [Stalker 2](https://github.com/joric
 
 Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to be identical (map data is the same).
 
-* Live demo: https://joric.github.io/subnautica/
+* Live demo: https://joric.github.io/subnautica/ (you can rotate the map with LMB)
 * Source code: https://github.com/joric/subnautica/
 
 ## Playthrough

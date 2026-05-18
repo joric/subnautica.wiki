@@ -82,7 +82,7 @@ UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943
 
 ### Fitting
 
-Note that some tilesets need EPSG3857 to load, and converting from meters to LatLng is a standard, but non-uniform transform!
+Note that some tilesets need EPSG3857 to load, and converting from meters to LatLng is a non-uniform transform!
 
 ```js
 // Lat/Lng to EPSG:3857 meters (Web Mercator)

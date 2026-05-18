@@ -79,7 +79,7 @@ UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943
 
 ## Other maps
 
-There are some other maps that started popping up at May 15.
+There are some other maps that started popping up after May 14 2026.
 
 * https://wand.com/maps/subnautica-2 32k tileset, poorly lit. Data is scripted in `?location=Nc1DBi3vpP` response.
 * https://mapgenie.io/subnautica-2 Nice 64k tileset with a watermark, uses EPSG3857 with starting zoom 9.

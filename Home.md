@@ -23,14 +23,8 @@ You can rotate the map with RMB. Press R (or click on the compass) twice to rese
 * `slomo x` - speeds up the game, I use `slomo 8`, `teleport` - teleports to cursor.
 * Use crosshair icon in the marker popup to copy coordinates, use scripts to enable `XTeleportTo` command.
 * Subnautica 2 FreeCamera Mod (needs SML mod to work): https://www.nexusmods.com/subnautica2/mods/26 
-
-## Scripts
-
-UE4SS scripts are included, see scripts directory.
-
-* `SpeedMod.lua` - X to toggle speed (1x <-> 8x), uses `slomo x` command internally.
+* Scripts directory: `SpeedMod.lua` - X to toggle speed (1x <-> 8x), uses `slomo x` command internally.
 * `TeleportMod.lua` - Alt+LMB to teleport to cursor, `XTeleportTo` command (`warp x y z` is disabled in Subnautica).
-
 
 ## UE4SS
 

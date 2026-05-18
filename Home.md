@@ -26,7 +26,6 @@ Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to b
 
 All scripts are included, see scripts directory and js directory.
 
-* Uses FModelReader.js to write markers and cue4parse to export data https://github.com/joric/CUE4Parse.CLI/wiki
 * `SpeedMod.lua` - X to toggle speed (1x <-> 8x), uses `slomo x` command internally.
 * `TeleportMod.lua` - Alt+LMB to teleport to cursor, `XTeleportTo` command (`warp x y z` is disabled in Subnautica).
 
@@ -45,7 +44,9 @@ Other issues, `toggledebugcamera` prints "this command is disabled in the build"
 
 ## Development
 
-### Tilesets
+* Uses FModelReader.js to write markers and cue4parse to export data https://github.com/joric/CUE4Parse.CLI/wiki
+
+### Tileset
 
 There'a a large streaming texture here, probably can be exported as a map, similar to stalker 2 UDIM texture:
 

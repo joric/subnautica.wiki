@@ -79,7 +79,7 @@ UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943
 
 ## Other maps
 
-Maps that started popping up after May 14 2026. You can find marker source with Ctrl+F "title" in network console.
+Tilesets that started popping up after May 14 2026. You can find marker source with Ctrl+F "title" in network console.
 
 * https://wand.com/maps/subnautica-2 32k tileset (zoom levels 0..6), poorly lit, visible gaps between the chunks.
 * https://mapgenie.io/subnautica-2 Nice 64k tileset (zoom levels 9..16) with a watermark, uses EPSG3857.

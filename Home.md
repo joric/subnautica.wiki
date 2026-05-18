@@ -20,6 +20,7 @@ Game updated to 113109 (2026-05-14). Markers for 112084 and 113109 ought to be i
 * No way to summon items for now, `spawn <type>` doesn't work in UE4SS.
 * `slomo x` - speeds up the game, I use `slomo 8`, `teleport` - teleports to cursor.
 * Use crosshair icon in the marker popup to copy coordinates, use scripts to enable `XTeleportTo` command.
+* https://www.nexusmods.com/subnautica2/mods/26 Subnautica 2 FreeCamera Mod (needs SML mod to work)
 
 ## Scripts
 
@@ -76,8 +77,9 @@ The problem is that streaming is slow and you have to move the pawn along with t
 
 UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688
 
-## References
+## Other maps
 
-* https://www.nexusmods.com/subnautica2/mods/26 Subnautica 2 FreeCamera Mod (needs SML mod to work)
-* https://wand.com/maps/subnautica-2
-* https://mapgenie.io/subnautica-2
+There are some other maps that started popping up at May 15.
+
+* https://wand.com/maps/subnautica-2 Subnautica 2 Interactive Map
+* https://mapgenie.io/subnautica-2 Subnautica 2 Interactive Map

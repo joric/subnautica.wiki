@@ -82,7 +82,8 @@ UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943
 
 ### Fitting
 
-Note that some tilesets need EPSG3857 to load, and converting from meters to LatLng is a non-uniform transform!
+<details>
+<summary>Note that some tilesets need EPSG3857 to load, and converting from meters to LatLng is a non-uniform transform!</summary>
 
 ```js
 // Lat/Lng to EPSG:3857 meters (Web Mercator)
@@ -105,9 +106,10 @@ function metersToLatLng(x, y) {
 var meters = L.CRS.EPSG3857.project(L.latLng(lat, lng));
 var latLng = L.CRS.EPSG3857.unproject(L.point(x, y));
 ```
+</details>
 
 <details>
-<summary>You can also convert meters to any near-affine projection, like this (click to expand):</summary>
+<summary>You can also convert meters to any near-affine projection</summary>
 
 ```js
   // 3-point affine system for remapping, if you need to account for shear/rotation

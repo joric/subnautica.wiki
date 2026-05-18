@@ -82,9 +82,10 @@ UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943
 
 ### Fitting
 
-<details>
+Some tilesets use lat/lng (degrees) instead of meters, so you would need converting EPSG3857 (degrees) to WGS84 (meters).
 
-<summary>You can fit original markers to a distorted tileset like this (click to expand):</summary>
+<details>
+<summary>You can also fit original markers to a distorted (slightly rotated) tileset like this (click to expand):</summary>
 
 ```js
   // 3-point affine system for remapping, if you need to account for shear/rotation

@@ -43,7 +43,7 @@ Other issues, `toggledebugcamera` prints "this command is disabled in the build"
 ### Markers
 
 * Use FModelReader.js to write markers and cue4parse to export data https://github.com/joric/CUE4Parse.CLI/wiki
-* Besides that, you can find marker source on any 3rd-party map with Ctrl+F "marker title" in network console.
+* Besides that, you can find marker source on any 3rd-party map with Ctrl+F "marker title" in Chrome network console.
 
 ### Fitting
 

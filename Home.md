@@ -40,42 +40,6 @@ Other issues, `toggledebugcamera` prints "this command is disabled in the build"
 
 ## Development
 
-### Tileset
-
-There'a a large streaming texture here, probably can be exported as a map, similar to stalker 2 UDIM texture:
-
-* `Subnautica2/Content/Maps/Main/RVT/SVT_Landscape_Main_Color.uasset` (exported ubulk is 1.2Gb, too small for 64k)
-
-FModel says: `[ERR] System.NotSupportedException: multiple pixelformats/colortypes in a single virtual image is not supported at CUE4Parse_Conversion.Textures.TextureDecoder.DecodeVT(UTexture texture, FVirtualTextureBuiltData vt, Int32 mip)`
-
-Preliminary patch: [rvt.patch](https://gist.github.com/joric/2a4d4ada2317cdd1d60eff8320aa28fa).
-Or you can simply replace `throw` with `contunue` to skip normals/speculars.
-The texture doesn't look like overhead map though (it's gaussian noise with a hole), and it's only 16k, so we still need capture, it seems.
-
-* `Subnautica2/Content/Maps/Main/RVT/SVT_Landscape_Biomes_Color.uasset` this one's [interesting](https://postimg.cc/34jP8jmV) but still only 16k.
-
-### Capture
-
-I used tile capture for Unity games (see https://github.com/joric/windlands/wiki/) but not in UE, so it's still in progress.
-
-There are two ways to capture tileset images in UE5, `HighResShot` from console, and `ExportRenderTarget` API (better).
-
-* Scripts: https://github.com/joric/subnautica/tree/main/scripts/ue4ss/Mods/SubTools/Scripts
-* Example picture taken with `ExportRenderTarget`: https://postimg.cc/3kVF4wGD
-
-TL;DR: you use `r.Fog 0` to disable fog, `r.Water.WaterMesh.Enabled 0` in console to disable water.
-Then you create a `SceneCapture2D` capture class and RT with `CreateRenderTarget2D`. 
-Then move the actor and call `ExportRenderTarget` to save the tile.
-The problem is that streaming is slow and you have to move the pawn along with the capture class to load chunks.
-
-* Use `r.TonemapperGamma 10` to boost the brightness (may need `r.EyeAdaptationQuality 0`).
-* `wp.Runtime.OverrideRuntimeSpatialHashLoadingRange -grid=0 -range=500000` supposedly forces chunk loading.
-* `wp.Runtime.ToggleDrawRuntimeHash2D` to debug chunk loading
-
-UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688
-
-You can disable water with `FindFirstOf("WaterBodyOceanComponent").SetHiddenInGame(bHide, true)`.
-
 ### Markers
 
 * Use FModelReader.js to write markers and cue4parse to export data https://github.com/joric/CUE4Parse.CLI/wiki
@@ -181,6 +145,47 @@ var latLng = L.CRS.EPSG3857.unproject(L.point(x, y));
   });
 ```
 </details>
+
+### Tileset
+
+There'a a large streaming texture here, probably can be exported as a map, similar to stalker 2 UDIM texture:
+
+* `Subnautica2/Content/Maps/Main/RVT/SVT_Landscape_Main_Color.uasset` (exported ubulk is 1.2Gb, too small for 64k)
+
+FModel says: `[ERR] System.NotSupportedException: multiple pixelformats/colortypes in a single virtual image is not supported at CUE4Parse_Conversion.Textures.TextureDecoder.DecodeVT(UTexture texture, FVirtualTextureBuiltData vt, Int32 mip)`
+
+Preliminary patch: [rvt.patch](https://gist.github.com/joric/2a4d4ada2317cdd1d60eff8320aa28fa).
+Or you can simply replace `throw` with `contunue` to skip normals/speculars.
+The texture doesn't look like overhead map though (it's gaussian noise with a hole), and it's only 16k, so we still need capture, it seems.
+
+* `Subnautica2/Content/Maps/Main/RVT/SVT_Landscape_Biomes_Color.uasset` this one's [interesting](https://postimg.cc/34jP8jmV) but still only 16k.
+
+### Capture
+
+I used tile capture for Unity games (see https://github.com/joric/windlands/wiki/) but not in UE, so it's still in progress.
+
+There are two ways to capture tileset images in UE5, `HighResShot` from console, and `ExportRenderTarget` API (better).
+
+* Scripts: https://github.com/joric/subnautica/tree/main/scripts/ue4ss/Mods/SubTools/Scripts
+* Example picture taken with `ExportRenderTarget`: https://postimg.cc/3kVF4wGD
+
+TL;DR: you use `r.Fog 0` to disable fog, `r.Water.WaterMesh.Enabled 0` in console to disable water.
+Then you create a `SceneCapture2D` capture class and RT with `CreateRenderTarget2D`. 
+Then move the actor and call `ExportRenderTarget` to save the tile.
+The problem is that streaming is slow and you have to move the pawn along with the capture class to load chunks.
+
+* Use `r.TonemapperGamma 10` to boost the brightness (may need `r.EyeAdaptationQuality 0`).
+* `wp.Runtime.OverrideRuntimeSpatialHashLoadingRange -grid=0 -range=500000` supposedly forces chunk loading.
+* `wp.Runtime.ToggleDrawRuntimeHash2D` to debug chunk loading
+
+UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688
+
+Disabling effects for capturing in UE4SS:
+
+```lua
+FindFirstOf("WaterBodyOceanComponent").SetHiddenInGame(bHide, true)
+FindFirstOf("ExponentialHeightFogComponent").SetHiddenInGame(bHide, true)
+```
 
 ## Other Maps
 

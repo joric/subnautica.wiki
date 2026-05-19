@@ -45,7 +45,7 @@ Other issues, `toggledebugcamera` prints "this command is disabled in the build"
 * Use FModelReader.js to write markers and cue4parse to export data https://github.com/joric/CUE4Parse.CLI/wiki
 * Besides that, you can find marker source on any 3rd-party map with Ctrl+F "marker title" in Chrome network console.
 
-### Fitting
+#### Fitting
 
 <details>
 <summary>Note that some tilesets need EPSG3857 to load, and converting from meters to LatLng is a non-uniform transform!</summary>
@@ -161,7 +161,7 @@ The texture doesn't look like overhead map though (it's gaussian noise with a ho
 
 * `Subnautica2/Content/Maps/Main/RVT/SVT_Landscape_Biomes_Color.uasset` this one's [interesting](https://postimg.cc/34jP8jmV) but still only 16k.
 
-### Capture
+#### Capture
 
 I used tile capture for Unity games (see https://github.com/joric/windlands/wiki/) but not in UE, so it's still in progress.
 

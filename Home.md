@@ -187,6 +187,12 @@ FindFirstOf("WaterBodyOceanComponent").SetHiddenInGame(bHide, true)
 FindFirstOf("ExponentialHeightFogComponent").SetHiddenInGame(bHide, true)
 ```
 
+These were taken with [TileCaptureRT.lua](https://github.com/joric/subnautica/blob/main/scripts/ue4ss/Mods/SubTools/Scripts/TileCaptureRT.lua) (real resolution 8k)
+
+lifepod | planetary | turbine
+---|---|---
+![lifepod](https://github.com/user-attachments/assets/50caf09e-7441-4cc3-90c9-8221d498f3a7)|![planetary](https://github.com/user-attachments/assets/82d910ee-b20e-4978-953b-7c34c69b16f8)|![turbine](https://github.com/user-attachments/assets/d71a1430-92b1-407f-b93c-b002335d41fe)
+
 ## Other Maps
 
 Maps started popping up after May 14 2026. You can find marker source with Ctrl+F "marker title" in network console.

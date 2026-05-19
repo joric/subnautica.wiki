@@ -43,6 +43,7 @@ Other issues, `toggledebugcamera` prints "this command is disabled in the build"
 ### Markers
 
 * Use FModelReader.js to write markers and cue4parse to export data https://github.com/joric/CUE4Parse.CLI/wiki
+* Besides that, you can find marker source on any 3rd-party map with Ctrl+F "marker title" in network console.
 
 ### Fitting
 
@@ -194,8 +195,6 @@ lifepod | planetary | turbine
 ![lifepod](https://github.com/user-attachments/assets/50caf09e-7441-4cc3-90c9-8221d498f3a7)|![planetary](https://github.com/user-attachments/assets/82d910ee-b20e-4978-953b-7c34c69b16f8)|![turbine](https://github.com/user-attachments/assets/d71a1430-92b1-407f-b93c-b002335d41fe)
 
 ## Other Maps
-
-Maps started popping up after May 14 2026. You can find marker source with Ctrl+F "marker title" in network console.
 
 * https://redd.it/1te1vx8 - 64k tileset (zoom levels 9..16), watermarked by IGN, uses EPSG3857 at zoom 9.
 * https://redd.it/1tdy40y - 32k tileset (zoom levels 0..6), poorly rendered. Can be rotated in 3D. Multilingual.

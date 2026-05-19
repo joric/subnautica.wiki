@@ -187,7 +187,7 @@ Disabling effects for capturing in UE4SS:
 FindFirstOf("WaterBodyOceanComponent").SetHiddenInGame(bHide, true)
 FindFirstOf("ExponentialHeightFogComponent").SetHiddenInGame(bHide, true)
 ```
-Also see [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scripts/ue4ss/Mods/SubTools/Scripts/ToggleEffects.lua) (Press Alt+E to toggle). This is where I tried to set time of the day, fix the sun location and intensity.
+Also see [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scripts/ue4ss/Mods/SubTools/Scripts/ToggleEffects.lua) (Press Alt+E to toggle). This is where I tried to set time of the day and fix the lighting.
 
 These were taken with [TileCaptureRT.lua](https://github.com/joric/subnautica/blob/main/scripts/ue4ss/Mods/SubTools/Scripts/TileCaptureRT.lua) (real resolution 8k). Used `r.TonemapperGamma N` and `slomo N` to adjust sun position.
 

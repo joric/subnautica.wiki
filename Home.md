@@ -74,6 +74,8 @@ The problem is that streaming is slow and you have to move the pawn along with t
 
 UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688
 
+You can disable ocean with `FindFirstOf("WaterBodyOceanComponent").SetHiddenInGame(bHide, true)`.
+
 ### Markers
 
 * Use FModelReader.js to write markers and cue4parse to export data https://github.com/joric/CUE4Parse.CLI/wiki

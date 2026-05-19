@@ -189,7 +189,7 @@ FindFirstOf("ExponentialHeightFogComponent").SetHiddenInGame(bHide, true)
 ```
 Also see [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scripts/ue4ss/Mods/SubTools/Scripts/ToggleEffects.lua) (Press Alt+E to toggle). This is where I tried to set time of the day, fix the sun location and intensity.
 
-These were taken with [TileCaptureRT.lua](https://github.com/joric/subnautica/blob/main/scripts/ue4ss/Mods/SubTools/Scripts/TileCaptureRT.lua) (real resolution 8k). Use `r.TonemapperGamma N` and `slomo N` to adjust sun position.
+These were taken with [TileCaptureRT.lua](https://github.com/joric/subnautica/blob/main/scripts/ue4ss/Mods/SubTools/Scripts/TileCaptureRT.lua) (real resolution 8k). Used `r.TonemapperGamma N` and `slomo N` to adjust sun position.
 
 lifepod | planetary | turbine
 ---|---|---

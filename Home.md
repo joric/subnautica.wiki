@@ -188,7 +188,7 @@ FindFirstOf("WaterBodyOceanComponent").SetHiddenInGame(bHide, true)
 FindFirstOf("ExponentialHeightFogComponent").SetHiddenInGame(bHide, true)
 ```
 
-These were taken with [TileCaptureRT.lua](https://github.com/joric/subnautica/blob/main/scripts/ue4ss/Mods/SubTools/Scripts/TileCaptureRT.lua) (real resolution 8k). Use `r.TonemapperGamma X` and `slomo X` to adjust brightness.
+These were taken with [TileCaptureRT.lua](https://github.com/joric/subnautica/blob/main/scripts/ue4ss/Mods/SubTools/Scripts/TileCaptureRT.lua) (real resolution 8k). Use `r.TonemapperGamma N` and `slomo N` to adjust brightness.
 
 lifepod | planetary | turbine
 ---|---|---

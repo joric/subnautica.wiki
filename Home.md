@@ -188,7 +188,7 @@ FindFirstOf("WaterBodyOceanComponent").SetHiddenInGame(bHide, true)
 FindFirstOf("ExponentialHeightFogComponent").SetHiddenInGame(bHide, true)
 ```
 
-These were taken with [TileCaptureRT.lua](https://github.com/joric/subnautica/blob/main/scripts/ue4ss/Mods/SubTools/Scripts/TileCaptureRT.lua) (real resolution 8k)
+These were taken with [TileCaptureRT.lua](https://github.com/joric/subnautica/blob/main/scripts/ue4ss/Mods/SubTools/Scripts/TileCaptureRT.lua) (real resolution 8k). Use `r.TonemapperGamma 10` and move sun with `slomo x` to adjust brightness.
 
 lifepod | planetary | turbine
 ---|---|---

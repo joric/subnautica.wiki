@@ -198,7 +198,7 @@ Also, try capturing at Epic graphics settings. The picture changes a LOT (though
 
 ## Other Maps
 
-* https://mapgenie.io/subnautica-2/maps/world - uses Mapbox, 64k (8..16), watermarked tileset, uses EPSG3857. ([reddit](https://redd.it/1te1vx8))
+* https://mapgenie.io/subnautica-2/maps/world - uses Mapbox, 64k (8..16), watermarked tileset, EPSG3857 CRS. ([reddit](https://redd.it/1te1vx8))
 * https://wand.com/maps/subnautica-2/proteus - uses Mapbox, 32k (0..6) custom tileset. Can rotate. Multilingual. ([reddit](https://redd.it/1te1vx8))
 * https://subnautica2.gg/map - uses MapLibre. Mapgenie tileset. Shows directions. Has items database. ([reddit](https://redd.it/1tfp5nu))
 * https://redd.it/1tdocnh - hand drawn map boundaries (low res)

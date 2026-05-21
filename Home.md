@@ -200,6 +200,7 @@ lifepod | planetary | turbine
 Also, try capturing at Epic graphics settings. The picture changes a LOT (though you need to remove vignetting).
 
 * Added CaptureV1 tileset in its own repository, see https://joric.github.io/subnautica2_tileset/
+* Also added to the base map, https://joric.github.io/subnautica/
 
 If you know how to capture the entire map without scripts, write me to the [issues](https://github.com/joric/subnautica/issues) section.
 

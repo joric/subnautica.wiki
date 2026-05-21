@@ -200,7 +200,7 @@ Also, try capturing at Epic graphics settings. The picture changes a LOT (though
 
 * https://mapgenie.io/subnautica-2/maps/world - Mapbox, 64k (z:8..16), watermarked, uses EPSG3857. ([reddit](https://redd.it/1te1vx8))
 * https://wand.com/maps/subnautica-2/proteus - Mapbox, 32k (z: 0..6), custom rendered. Can rotate. Multilingual. ([reddit](https://redd.it/1te1vx8))
-* https://subnautica2.gg/map - a map with directions by /u/haiware, uses MapLibre. Has items database. ([reddit](https://redd.it/1tfp5nu))
+* https://subnautica2.gg/map - MapLibre, made by /u/haiware. Shows directions from lifepod. Has items database. ([reddit](https://redd.it/1tfp5nu))
 * https://redd.it/1tdocnh - hand drawn map boundaries (low res)
 
 ## References

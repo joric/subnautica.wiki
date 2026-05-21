@@ -201,6 +201,8 @@ Also, try capturing at Epic graphics settings. The picture changes a LOT (though
 
 * Added CaptureV1 tileset in its own repository, see https://github.com/joric/subnautica2_tileset/
 
+If you know how to take proper map snapshots without writing your own scripts, write me to the [issues](https://github.com/joric/subnautica/issues) section.
+
 ## Other Maps
 
 * https://mapgenie.io/subnautica-2/maps/world - uses Mapbox, 64k (8..16), watermarked tileset, EPSG3857 CRS. ([reddit](https://redd.it/1te1vx8))

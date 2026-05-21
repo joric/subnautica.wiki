@@ -198,9 +198,9 @@ Also, try capturing at Epic graphics settings. The picture changes a LOT (though
 
 ## Other Maps
 
-* https://mapgenie.io/subnautica-2/maps/world [reddit](https://redd.it/1te1vx8) - 64k tileset (zoom levels 9..16), watermarked, uses EPSG3857.
-* https://wand.com/maps/subnautica-2 [reddit](https://redd.it/1tdy40y) - 32k tileset (zoom levels 0..6), poorly rendered. Pseudo-3D. Multilingual.
-* https://subnautica2.gg/map [reddit](https://redd.it/1tfp5nu) - a map with directions by /u/haiware, uses MapLibre. Has items database.
+* https://mapgenie.io/subnautica-2/maps/world - 64k tileset (zoom levels 9..16), watermarked, uses EPSG3857. ([reddit](https://redd.it/1te1vx8))
+* https://wand.com/maps/subnautica-2 - 32k tileset (zoom levels 0..6), poorly rendered. Pseudo-3D. Multilingual. ([reddit](https://redd.it/1te1vx8))
+* https://subnautica2.gg/map - a map with directions by /u/haiware, uses MapLibre. Has items database. ([reddit](https://redd.it/1tfp5nu))
 * https://redd.it/1tdocnh - hand drawn map boundaries (low res)
 
 ## References

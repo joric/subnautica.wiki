@@ -168,7 +168,6 @@ I used tile capture for Unity games (see https://github.com/joric/windlands/wiki
 There are two ways to capture tileset images in UE5, `HighResShot` from console, and `ExportRenderTarget` API (better).
 
 * Script: https://github.com/joric/subnautica/tree/main/scripts/ue4ss/Mods/SubTools/Scripts/TileCaptureRT.lua
-* Example picture taken with `ExportRenderTarget`: https://postimg.cc/3kVF4wGD
 
 TL;DR: you use `r.Fog 0` to disable fog, `r.Water.WaterMesh.Enabled 0` in console to disable water.
 Then you create a `SceneCapture2D` capture class and RT with `CreateRenderTarget2D`. 

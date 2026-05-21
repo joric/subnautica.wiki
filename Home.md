@@ -198,6 +198,8 @@ lifepod | planetary | turbine
 
 Also, try capturing at Epic graphics settings. The picture changes a LOT (though you need to remove vignetting).
 
+* **New!** Added CaptureV1 tileset in its own repository, see https://github.com/joric/subnautica2_tileset/
+
 ## Other Maps
 
 * https://mapgenie.io/subnautica-2/maps/world - uses Mapbox, 64k (8..16), watermarked tileset, EPSG3857 CRS. ([reddit](https://redd.it/1te1vx8))

@@ -208,7 +208,7 @@ If you know how to take proper map snapshots without writing your own scripts, w
 * https://mapgenie.io/subnautica-2/maps/world - uses Mapbox, 64k (8..16), watermarked tileset, EPSG3857 CRS. ([reddit](https://redd.it/1te1vx8))
 * https://wand.com/maps/subnautica-2/proteus - uses Mapbox, 32k (0..6) custom tileset. Can rotate. Multilingual. ([reddit](https://redd.it/1te1vx8))
 * https://subnautica2.gg/map - uses MapLibre. Mapgenie tileset. Shows directions. Has items database. ([reddit](https://redd.it/1tfp5nu))
-* https://metaforge.app/subnautica-2/map/main - interesting tileset (slightly tilted), zoom levels 0-8, looks like 32k map upscaled to 64k.
+* https://metaforge.app/subnautica-2/map/main - interesting tileset (slightly tilted), zoom 0-8, looks like 32k to 64k upscale.
 * https://redd.it/1tdocnh - hand drawn map boundaries (low res)
 
 ## References

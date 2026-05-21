@@ -40,6 +40,8 @@ Other issues, `toggledebugcamera` prints "this command is disabled in the build"
 
 ## Development
 
+See scripts directory for the toolset: https://github.com/joric/subnautica/tree/main/scripts
+
 ### Markers
 
 * Use [FModelReader.js](https://github.com/joric/subnautica/blob/main/js/FModelReader.js) to write markers and cue4parse to export data https://github.com/joric/CUE4Parse.CLI/wiki

@@ -201,7 +201,7 @@ Also, try capturing at Epic graphics settings. The picture changes a LOT (though
 
 * Added CaptureV1 tileset in its own repository, see https://joric.github.io/subnautica2_tileset/
 
-If you know how to take proper map snapshots without writing your own scripts, write me to the [issues](https://github.com/joric/subnautica/issues) section.
+If you know how to capture the entire map without scripts, write me to the [issues](https://github.com/joric/subnautica/issues) section.
 
 ## Other Maps
 

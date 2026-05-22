@@ -155,7 +155,7 @@ var latLng = L.CRS.EPSG3857.unproject(L.point(x, y));
 There are three large streaming textures, similar to stalker 2 UDIM texture: 
 
 * `SVT_Landscape_Main_Color.uasset` (exported ubulk is 1.2Gb, but it's just noise)
-* `SVT_Landscape_Biomes_Color.uasset` (this one's [interesting](https://postimg.cc/34jP8jmV) but still only 16k)
+* `SVT_Landscape_Biomes_Color.uasset` (looks like [biome mask](https://postimg.cc/34jP8jmV), but still only 16k)
 * `SVT_Landscape_SparsePlains.uasset` (just noise with a hole in the middle)
 
 FModel can't open them because of `multiple pixelformats/colortypes in a single virtual image is not supported`.

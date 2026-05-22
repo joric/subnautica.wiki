@@ -150,7 +150,7 @@ var latLng = L.CRS.EPSG3857.unproject(L.point(x, y));
 ```
 </details>
 
-### Tileset
+### Regions
 
 There'a a large streaming texture here, probably can be exported as a map, similar to stalker 2 UDIM texture:
 
@@ -164,7 +164,31 @@ The texture doesn't look like overhead map though (it's gaussian noise with a ho
 
 * `Subnautica2/Content/Maps/Main/RVT/SVT_Landscape_Biomes_Color.uasset` this one's [interesting](https://postimg.cc/34jP8jmV) but still only 16k.
 
-#### Capture
+Besides that texture we can extract per-mesh biome classification.
+
+For each StaticMeshActor in every L_Main cell, follow RootComponent - StaticMesh ref to determine which biome subdirectory the mesh lives in
+(`/Game/Art/Environment/Biome/<BiomeName>/...`). This is how [Wikily Dataminer](https://github.com/wikily-gg/subnautica2-miner) builds its frequency map and biome boundaries.
+
+```py
+CLASS_BIOME_PREFIX = {
+    "BP_CG_": "CoralGarden",
+    "BP_OR_": "OvergrownRuins",
+    "BP_JP_": "JellyPlateaus",
+    "BP_SP_": "SparsePlains",
+    "BP_KF_": "KelpForest",
+    "BP_VZ_": "VepZone",
+    "BP_WT_": "WorldTree",
+    "BP_BO_VZ_": "VepZone",
+    "BP_BO_KF_": "KelpForest",
+    "BP_BO_OR_": "OvergrownRuins",
+    "BP_BO_CG_": "CoralGarden",
+    "BP_BO_JP_": "JellyPlateaus",
+    "BP_BO_SP_": "SparsePlains",
+    "BP_BO_Void_": "Void",
+}
+```
+
+### Tileset
 
 I used tile capture for Unity games (see https://github.com/joric/windlands/wiki/) but not in UE, so it's still in progress.
 

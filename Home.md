@@ -161,7 +161,7 @@ There are three large streaming textures, similar to stalker 2 UDIM texture, all
 FModel can't open them because of `multiple pixelformats/colortypes in a single virtual image is not supported`.
 Preliminary patch: [rvt.patch](https://gist.github.com/joric/2a4d4ada2317cdd1d60eff8320aa28fa). Or you can simply replace `throw` with `contunue` to skip normals/speculars. The textures don't look like overhead map though (it's mostly noise), and it's only 16k, so we still need capture, it seems.
 
-Besides that we can extract per-mesh biome classification. For each StaticMeshActor in every L_Main cell, follow RootComponent - StaticMesh ref to determine which biome subdirectory the mesh lives in (`/Game/Art/Environment/Biome/<BiomeName>/...`). It's really not too precise though, as there's no clear separation between biomes.
+Besides that we can extract per-mesh biome classification. For each StaticMeshActor in every L_Main cell, follow RootComponent - StaticMesh ref to determine which biome subdirectory the mesh lives in `/Game/Art/Environment/Biome/<BiomeName>`. It's really not too precise though, as there's no clear separation between biomes.
 
 The zones can be built from UWEBoxWorldZone rectangular bounds. Each one references a `UWEWorldRegionDataAsset` whose `RegionTag` looks like `WorldPopulation.Region.CoralGardens.Plateaus`. They are really not too precise as well.
 

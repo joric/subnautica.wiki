@@ -204,14 +204,12 @@ Also, try capturing at Epic graphics settings. The picture changes a LOT (though
 
 If you know how to capture the entire map without scripts, write me to the [issues](https://github.com/joric/subnautica/issues) section.
 
-## Other Maps
+## References
 
 * https://mapgenie.io/subnautica-2/maps/world - uses Mapbox, 64k (8..16), watermarked tileset, EPSG3857 CRS. ([reddit](https://redd.it/1te1vx8))
 * https://wand.com/maps/subnautica-2/proteus - uses Mapbox, 32k (0..6) custom tileset. Can rotate. Multilingual. ([reddit](https://redd.it/1te1vx8))
 * https://subnautica2.gg/map - uses MapLibre. Mapgenie tileset. Shows directions. Has items database. ([reddit](https://redd.it/1tfp5nu))
 * https://metaforge.app/subnautica-2/map/main - interesting tileset (tilted), zoom 0-8, looks like 32k to 64k upscale.
 * https://redd.it/1tdocnh - hand drawn map boundaries (low res)
-
-## References
-
+* https://github.com/wikily-gg/subnautica2-miner interesting data miner, lots of stats
 * https://github.com/maptalks/maptalks.js/issues/2510 Maptalks disable altitude issue 

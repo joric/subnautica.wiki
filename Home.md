@@ -152,12 +152,11 @@ var latLng = L.CRS.EPSG3857.unproject(L.point(x, y));
 
 ### Regions
 
-There'a a large streaming texture here, probably can be exported as a map, similar to stalker 2 UDIM texture:
+There'a a large streaming texture, similar to stalker 2 UDIM texture:
 
 * `Subnautica2/Content/Maps/Main/RVT/SVT_Landscape_Main_Color.uasset` (exported ubulk is 1.2Gb, too small for 64k)
 
-FModel says: `[ERR] System.NotSupportedException: multiple pixelformats/colortypes in a single virtual image is not supported at CUE4Parse_Conversion.Textures.TextureDecoder.DecodeVT(UTexture texture, FVirtualTextureBuiltData vt, Int32 mip)`
-
+FModel can't open it because of `multiple pixelformats/colortypes in a single virtual image is not supported`.
 Preliminary patch: [rvt.patch](https://gist.github.com/joric/2a4d4ada2317cdd1d60eff8320aa28fa).
 Or you can simply replace `throw` with `contunue` to skip normals/speculars.
 The texture doesn't look like overhead map though (it's gaussian noise with a hole), and it's only 16k, so we still need capture, it seems.

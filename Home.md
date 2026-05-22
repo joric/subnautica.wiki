@@ -167,64 +167,9 @@ The texture doesn't look like overhead map though (it's gaussian noise with a ho
 Besides that texture we can extract per-mesh biome classification.
 
 For each StaticMeshActor in every L_Main cell, follow RootComponent - StaticMesh ref to determine which biome subdirectory the mesh lives in
-(`/Game/Art/Environment/Biome/<BiomeName>/...`). This is how [Wikily Dataminer](https://github.com/wikily-gg/subnautica2-miner) builds its frequency map and biome boundaries. It's really not too precise though, as there's no clear separation between biomes. They use 10m/pixel grid to build the edges.
-
-See https://github.com/joric/subnautica2-miner/blob/main/render_biomes.py
-
-```py
-CLASS_BIOME_PREFIX = {
-    "BP_CG_": "CoralGarden",
-    "BP_OR_": "OvergrownRuins",
-    "BP_JP_": "JellyPlateaus",
-    "BP_SP_": "SparsePlains",
-    "BP_KF_": "KelpForest",
-    "BP_VZ_": "VepZone",
-    "BP_WT_": "WorldTree",
-    "BP_BO_VZ_": "VepZone",
-    "BP_BO_KF_": "KelpForest",
-    "BP_BO_OR_": "OvergrownRuins",
-    "BP_BO_CG_": "CoralGarden",
-    "BP_BO_JP_": "JellyPlateaus",
-    "BP_BO_SP_": "SparsePlains",
-    "BP_BO_Void_": "Void",
-}
-```
+(`/Game/Art/Environment/Biome/<BiomeName>/...`). It's really not too precise though, as there's no clear separation between biomes.
 
 The zones are build from UWEBoxWorldZone rectangular bounds. Each one references a `UWEWorldRegionDataAsset` whose `RegionTag` looks like `WorldPopulation.Region.CoralGardens.Plateaus`.  When a point falls inside a box, this gives the most specific sub-region.
-
-See https://github.com/joric/subnautica2-miner/blob/main/extractors/regions.py
-
-```py
-TAG_TO_BIOME_ROOT = {
-    "WorldPopulation.Region.CoralGardens":     "CoralGardens",
-    "WorldPopulation.Region.OvergrownRuins":   "OvergrownRuins",
-    "WorldPopulation.Region.SparsePlains":     "SparsePlains",
-    "WorldPopulation.Region.JellyPlateaus":    "JellyPlateaus",
-    "WorldPopulation.Region.DeepStart":        "DeepStart",
-    "WorldPopulation.Region.WorldTree":        "WorldTree",
-    "WorldPopulation.Region.Void":             "Void",
-    "WorldPopulation.Region.KelpForest":       "KelpForest",
-}
-
-# Asset-name prefix → (biome, sub_region) fallback when RegionTag is missing
-# or shared between assets (some AR-* regions all carry the same tag in the
-# game's data, so we use the asset short name as the authoritative sub-region).
-ASSET_PREFIX_MAP: dict[str, tuple[str, str]] = {
-    "DA_CG":              ("CoralGardens",   None),   # sub = remainder
-    "DA_AR":              ("OvergrownRuins", None),
-    "DA_SparsePlains":    ("SparsePlains",   None),
-    "DA_JP":              ("JellyPlateaus",  None),
-    "DA_DeepStart":       ("DeepStart",      None),
-    "DA_CollectorLeviathanRegion": ("CollectorLeviathanRegion", None),
-}
-
-# Coarse-biome → canonical-biome mapping.  Mesh-path regex returns "CoralGarden"
-# (singular, from /Biome/CoralGarden/) but the tag namespace uses plural
-# "CoralGardens" — normalise so the two sources agree.
-BIOME_ALIASES = {
-    "CoralGarden": "CoralGardens",
-}
-```
 
 ### Tileset
 
@@ -272,5 +217,5 @@ If you know how to capture the map with better quality (load chunks and geometry
 * https://wand.com/maps/subnautica-2/proteus - uses Mapbox, 32k (0..6) custom tileset. Can rotate. Multilingual. ([reddit](https://redd.it/1te1vx8))
 * https://subnautica2.gg/map - uses MapLibre. Mapgenie tileset. Shows directions. Has items database. ([reddit](https://redd.it/1tfp5nu))
 * https://metaforge.app/subnautica-2/map/main - interesting tileset (tilted), zoom 0-8, looks like 32k to 64k upscale.
-* https://wikily.gg/subnautica-2/maps/ uses insanely great dataminer, https://github.com/joric/subnautica2-miner (my fork)
+* https://wikily.gg/subnautica-2/maps/ - lots of game data
 * https://github.com/maptalks/maptalks.js/issues/2510 Maptalks disable altitude issue 

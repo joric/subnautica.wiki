@@ -171,6 +171,8 @@ For each StaticMeshActor in every L_Main cell, follow RootComponent - StaticMesh
 
 The zones can be built from UWEBoxWorldZone rectangular bounds. Each one references a `UWEWorldRegionDataAsset` whose `RegionTag` looks like `WorldPopulation.Region.CoralGardens.Plateaus`. They are really not too precise as well.
 
+The best course of action I guess is to render maps of all that and paint a 32k region map in Photoshop for further tracing to TopoJSON, see https://github.com/joric/stalker/wiki#regions
+
 ### Tileset
 
 I used tile capture for Unity games (see https://github.com/joric/windlands/wiki/) but not in UE, so it's still in progress.

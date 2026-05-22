@@ -169,7 +169,7 @@ Besides that texture we can extract per-mesh biome classification.
 For each StaticMeshActor in every L_Main cell, follow RootComponent - StaticMesh ref to determine which biome subdirectory the mesh lives in
 (`/Game/Art/Environment/Biome/<BiomeName>/...`). It's really not too precise though, as there's no clear separation between biomes.
 
-The zones are build from UWEBoxWorldZone rectangular bounds. Each one references a `UWEWorldRegionDataAsset` whose `RegionTag` looks like `WorldPopulation.Region.CoralGardens.Plateaus`.  When a point falls inside a box, this gives the most specific sub-region.
+The zones can be built from UWEBoxWorldZone rectangular bounds. Each one references a `UWEWorldRegionDataAsset` whose `RegionTag` looks like `WorldPopulation.Region.CoralGardens.Plateaus`.
 
 ### Tileset
 

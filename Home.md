@@ -152,7 +152,12 @@ var latLng = L.CRS.EPSG3857.unproject(L.point(x, y));
 
 ### Regions
 
-There are three large streaming textures, similar to stalker 2 UDIM texture: `SVT_Landscape_Main_Color.uasset` (exported ubulk is 1.2Gb), `SVT_Landscape_Biomes_Color.uasset` (this one's [interesting](https://postimg.cc/34jP8jmV) but still only 16k), and `SVT_Landscape_SparsePlains.uasset`.
+There are three large streaming textures, similar to stalker 2 UDIM texture: 
+
+* `SVT_Landscape_Main_Color.uasset` (exported ubulk is 1.2Gb)
+* `SVT_Landscape_Biomes_Color.uasset` (this one's [interesting](https://postimg.cc/34jP8jmV) but still only 16k)
+* `SVT_Landscape_SparsePlains.uasset` (just noise)
+
 FModel can't open them because of `multiple pixelformats/colortypes in a single virtual image is not supported`.
 Preliminary patch: [rvt.patch](https://gist.github.com/joric/2a4d4ada2317cdd1d60eff8320aa28fa). Or you can simply replace `throw` with `contunue` to skip normals/speculars. The textures don't look like overhead map though (it's mostly gaussian noise), and it's only 16k, so we still need capture, it seems.
 

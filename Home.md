@@ -167,8 +167,7 @@ Preliminary patch: [rvt.patch](https://gist.github.com/joric/2a4d4ada2317cdd1d60
 
 Biomes_Color | Main_Color | SparsePlains
 ---|---|---
-![Biomes_Color_r](https://github.com/user-attachments/assets/f7a8d81c-78bd-4861-a15a-e3f00dbacaac) | ![Main_Color_r](https://github.com/user-attachments/assets/e9338b0e-68fd-4b46-9cd0-1851b84c8fa4) | ![Sparse_Plains_r](https://github.com/user-attachments/assets/4112c5ea-1f0f-4fe9-803b-908c9590fdf9)
-
+![Biomes_Color_r](https://github.com/user-attachments/assets/a96e5808-6369-4f5b-a5db-3ea82965fd50) | ![Main_Color_r](https://github.com/user-attachments/assets/e9338b0e-68fd-4b46-9cd0-1851b84c8fa4) | ![Sparse_Plains_r](https://github.com/user-attachments/assets/4112c5ea-1f0f-4fe9-803b-908c9590fdf9)
 
 #### Biomes
 

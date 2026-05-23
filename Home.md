@@ -152,6 +152,8 @@ var latLng = L.CRS.EPSG3857.unproject(L.point(x, y));
 
 ### Regions
 
+#### VirtualTextures
+
 There are three large streaming textures, similar to stalker 2 UDIM texture, all 1.2gb in DXT5, 16k textures: 
 
 * `SVT_Landscape_Main_Color.uasset` (just gaussian noise)
@@ -161,7 +163,9 @@ There are three large streaming textures, similar to stalker 2 UDIM texture, all
 FModel can't open them because of `multiple pixelformats/colortypes in a single virtual image is not supported`.
 Preliminary patch: [rvt.patch](https://gist.github.com/joric/2a4d4ada2317cdd1d60eff8320aa28fa). Or you can simply replace `throw` with `contunue` to skip normals/speculars. The textures don't look like overhead map though (it's mostly noise), and it's only 16k, so we still need capture, it seems.
 
-Besides that we can extract per-mesh biome classification and use that data for biome bounds. For each `StaticMeshActor` in every `L_Main` cell, follow `RootComponent` - `StaticMesh` reference to determine which biome subdirectory the mesh lives in `/Game/Art/Environment/Biome/<BiomeName>`. It's really not too precise though, as there's no clear separation between biomes.
+#### Objects
+
+We can extract per-mesh biome classification and use that data for biome bounds. For each `StaticMeshActor` in every `L_Main` cell, follow `RootComponent` - `StaticMesh` reference to determine which biome subdirectory the mesh lives in `/Game/Art/Environment/Biome/<BiomeName>`. It's really not too precise though, as there's no clear separation between biomes.
 
 The zones can be built from `UWEBoxWorldZone` box components. Each one references a `UWEWorldRegionDataAsset` whose `RegionTag` looks like `WorldPopulation.Region.CoralGardens.Plateaus`. It's not too precise as well, just a bunch of rectangles.
 

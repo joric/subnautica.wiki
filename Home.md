@@ -163,7 +163,7 @@ Preliminary patch: [rvt.patch](https://gist.github.com/joric/2a4d4ada2317cdd1d60
 
 Besides that we can extract per-mesh biome classification and use that data for biome bounds. For each `StaticMeshActor` in every `L_Main` cell, follow `RootComponent` - `StaticMesh` reference to determine which biome subdirectory the mesh lives in `/Game/Art/Environment/Biome/<BiomeName>`. It's really not too precise though, as there's no clear separation between biomes.
 
-The zones can be built from `UWEBoxWorldZone` chunks (mostly 12800 to 25600 units). Each one references a `UWEWorldRegionDataAsset` whose `RegionTag` looks like `WorldPopulation.Region.CoralGardens.Plateaus`. It's not too precise as well, just a bunch of rectangles, there are no vectorized regions.
+The zones can be built from `UWEBoxWorldZone` chunks (they are mostly 12800 to 25600 units large). Each one references a `UWEWorldRegionDataAsset` whose `RegionTag` looks like `WorldPopulation.Region.CoralGardens.Plateaus`. It's not too precise as well, just a bunch of rectangles, there are no vectorized regions.
 
 The best course of action I guess is to render maps of all that overpaint a 32k region map in Photoshop for further tracing to TopoJSON, see https://github.com/joric/stalker/wiki#regions
 

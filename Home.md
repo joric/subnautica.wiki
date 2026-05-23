@@ -158,7 +158,7 @@ They are defined poorly. The best course of action I guess is to render heatmaps
 
 There are three large streaming textures, similar to stalker 2 UDIM texture, all 1.2gb in DXT5, 16k textures: 
 
-* `SVT_Landscape_Biomes_Color.uasset` (looks like [biome mask](https://postimg.cc/34jP8jmV), but still only 16k)
+* `SVT_Landscape_Biomes_Color.uasset` (looks like biome mask, but still only 16k)
 * `SVT_Landscape_Main_Color.uasset` (just gaussian noise)
 * `SVT_Landscape_SparsePlains.uasset` (just noise with a hole in the middle)
 

@@ -165,7 +165,7 @@ There are three large streaming textures, similar to stalker 2 UDIM texture, all
 FModel can't open them because of `multiple pixelformats/colortypes in a single virtual image is not supported`.
 Preliminary patch: [rvt.patch](https://gist.github.com/joric/2a4d4ada2317cdd1d60eff8320aa28fa). Or you can simply replace `throw` with `contunue` to skip normals/speculars. The textures don't look like much (they are mostly gaussian noise, if I saved them right), and they are only 16k.
 
-Biomes_Color | Main_Color | SparsePlains
+Biomes_Color | Main_Color | Sparse_Plains
 ---|---|---
 ![Biomes_Color_r](https://github.com/user-attachments/assets/a96e5808-6369-4f5b-a5db-3ea82965fd50) | ![Main_Color_r](https://github.com/user-attachments/assets/e9338b0e-68fd-4b46-9cd0-1851b84c8fa4) | ![Sparse_Plains_r](https://github.com/user-attachments/assets/4112c5ea-1f0f-4fe9-803b-908c9590fdf9)
 

@@ -152,24 +152,31 @@ var latLng = L.CRS.EPSG3857.unproject(L.point(x, y));
 
 ### Regions
 
+They are defined poorly. The best course of action I guess is to render heatmaps of biome tags and zone markers, then paint a 32k region map in Photoshop, then autotrace it for TopoJSON, see https://github.com/joric/stalker/wiki#regions
+
 #### VirtualTextures
 
 There are three large streaming textures, similar to stalker 2 UDIM texture, all 1.2gb in DXT5, 16k textures: 
 
-* `SVT_Landscape_Main_Color.uasset` (just gaussian noise)
 * `SVT_Landscape_Biomes_Color.uasset` (looks like [biome mask](https://postimg.cc/34jP8jmV), but still only 16k)
+* `SVT_Landscape_Main_Color.uasset` (just gaussian noise)
 * `SVT_Landscape_SparsePlains.uasset` (just noise with a hole in the middle)
 
 FModel can't open them because of `multiple pixelformats/colortypes in a single virtual image is not supported`.
-Preliminary patch: [rvt.patch](https://gist.github.com/joric/2a4d4ada2317cdd1d60eff8320aa28fa). Or you can simply replace `throw` with `contunue` to skip normals/speculars. The textures don't look like much (it's mostly noise), and they are only 16k.
+Preliminary patch: [rvt.patch](https://gist.github.com/joric/2a4d4ada2317cdd1d60eff8320aa28fa). Or you can simply replace `throw` with `contunue` to skip normals/speculars. The textures don't look like much (they are mostly gaussian noise, if I saved them right), and they are only 16k.
 
-#### Objects
+Biomes_Color | Main_Color | SparsePlains
+---|---|---
+![Biomes_Color_r](https://github.com/user-attachments/assets/f7a8d81c-78bd-4861-a15a-e3f00dbacaac) | ![Main_Color_r](https://github.com/user-attachments/assets/e9338b0e-68fd-4b46-9cd0-1851b84c8fa4) | ![Sparse_Plains_r](https://github.com/user-attachments/assets/4112c5ea-1f0f-4fe9-803b-908c9590fdf9)
+
+
+#### Biomes
 
 We can extract per-mesh biome classification and use that data for biome bounds. For each `StaticMeshActor` in every `L_Main` cell, follow `RootComponent` - `StaticMesh` reference to determine which biome subdirectory the mesh lives in `/Game/Art/Environment/Biome/<BiomeName>`. It's really not too precise though, as there's no clear separation between biomes.
 
-The zones can be built from `UWEBoxWorldZone` box components. Each one references a `UWEWorldRegionDataAsset` whose `RegionTag` looks like `WorldPopulation.Region.CoralGardens.Plateaus`. It's not too precise as well, just a bunch of rectangles.
+#### Zones
 
-The best course of action I guess is to render heatmaps of all that, then paint a 32k region map in Photoshop, then autotrace it for TopoJSON, see https://github.com/joric/stalker/wiki#regions
+The zones can be built from `UWEBoxWorldZone` box components. Each one references a `UWEWorldRegionDataAsset` whose `RegionTag` looks like `WorldPopulation.Region.CoralGardens.Plateaus`. It's not too precise as well, just a bunch of rectangles.
 
 ### Tileset
 

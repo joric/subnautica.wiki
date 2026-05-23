@@ -8,6 +8,8 @@ Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to b
 
 You can rotate the map with RMB. Press R (or click on the compass) twice to reset bearing and switch between 2D and 3D.
 
+* https://github.com/maptalks/maptalks.js/issues/2510 Maptalks disable altitude issue
+
 ## Playthrough
 
 * Search for EssentialZip3 to find the tadpole base key (deepest blackbox in hot caves).

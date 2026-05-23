@@ -165,7 +165,7 @@ Besides that we can extract per-mesh biome classification and use that data for 
 
 The zones can be built from `UWEBoxWorldZone` box components. Each one references a `UWEWorldRegionDataAsset` whose `RegionTag` looks like `WorldPopulation.Region.CoralGardens.Plateaus`. It's not too precise as well, just a bunch of rectangles.
 
-The best course of action I guess is to render maps of all that and then overpaint a 32k region map in Photoshop, then autotrace it for TopoJSON, see https://github.com/joric/stalker/wiki#regions
+The best course of action I guess is to render maps of all that, then overpaint a 32k region map in Photoshop, then autotrace it for TopoJSON, see https://github.com/joric/stalker/wiki#regions
 
 ### Tileset
 

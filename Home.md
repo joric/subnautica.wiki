@@ -6,7 +6,10 @@ Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to b
 * Source code: https://github.com/joric/subnautica/
 * Tileset: https://github.com/joric/subnautica2_tileset/
 
-You can rotate the map with RMB. Press R (or click on the compass) twice to reset bearing and switch between 2D and 3D.
+## Usage
+
+* You can rotate the map with RMB. Press R (or click on the compass) twice to reset bearing and switch between 2D and 3D.
+* You can drag player position marker to your desired position and get directions from it.
 
 ## Playthrough
 

@@ -8,8 +8,6 @@ Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to b
 
 You can rotate the map with RMB. Press R (or click on the compass) twice to reset bearing and switch between 2D and 3D.
 
-* https://github.com/maptalks/maptalks.js/issues/2510 Maptalks disable altitude issue (in progress)
-
 ## Playthrough
 
 * Search for EssentialZip3 to find the tadpole base key (deepest blackbox in hot caves).
@@ -221,11 +219,32 @@ Also, try capturing at Epic graphics settings. The picture changes a LOT (you ca
 
 If you know how to capture the map with better quality (load chunks and geometry reliably), write me at the [issues](https://github.com/joric/subnautica/issues) section.
 
-## References
+## Other Maps
+
+In order of stumbling upon/budget/marketing/whatever.
+
+### Mapgenie.io
 
 * https://mapgenie.io/subnautica-2/maps/world - uses Mapbox, 64k (8..16), watermarked tileset, EPSG3857 CRS. ([reddit](https://redd.it/1te1vx8))
-* https://wand.com/maps/subnautica-2/proteus - uses Mapbox, 32k (0..6) custom tileset. Can rotate. Multilingual. ([reddit](https://redd.it/1te1vx8))
+
+Used to have data in a separate json, now it's embedded. Don't worry you can just type `copy(mapData)` and you have all data in clipboard in properly formatted json. Seems to have really rectangular regions taken from zone boxes.
+
+### Subnautica.gg
+
 * https://subnautica2.gg/map - uses MapLibre. Mapgenie tileset. Shows directions. Has items database. ([reddit](https://redd.it/1tfp5nu))
+
+### Wand.com
+
+* https://wand.com/maps/subnautica-2/proteus - uses Mapbox, 32k (0..6) custom tileset. Can rotate. Multilingual. ([reddit](https://redd.it/1te1vx8))
+
+### Metaforge.app
+
 * https://metaforge.app/subnautica-2/map/main - interesting tileset (tilted), zoom 0-8, looks like 32k to 64k upscale.
+
+### Wikily.gg
+
 * https://wikily.gg/subnautica-2/maps/ - lots of game data and possible opensource here https://github.com/wikily-gg
 
+## References
+
+* https://github.com/maptalks/maptalks.js/issues/2510 Maptalks disable altitude issue (in progress)

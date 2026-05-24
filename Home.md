@@ -243,6 +243,6 @@ Belongs to IGN / ZiffDaivs Inc. Has nice 64k tileset (8 zoom levels, 87380 Files
 * https://metaforge.app/subnautica-2/map/main - interesting tileset (tilted), zoom 0-8, looks like 32k to 64k upscale.
 * https://wikily.gg/subnautica-2/maps/ - lots of game data and possible opensource later https://github.com/wikily-gg
 
-## Issues
+### Issues
 
 * https://github.com/maptalks/maptalks.js/issues/2510 - Maptalks disable altitude issue (in progress)

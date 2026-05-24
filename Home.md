@@ -223,18 +223,20 @@ If you know how to capture the map with better quality (load chunks and geometry
 
 ## References
 
+### Maps
+
 In order of stumbling upon/budget/marketing/whatever. Maps started popping up at May 14 2026 (immedially after the official release date, out of respect for devs, but they were made earlier, 112084 build from 2026-05-02 has the same data).
 
 * You can find marker source on any 3rd-party map with Ctrl+F "marker title" in Chrome network console.
 * Maps used to have data in a separate json, now it's mostly embedded. Don't worry you can just type something like `copy(mapData)` in console and you have all data in clipboard in properly formatted json. 
 
-### Mapgenie.io
+#### Mapgenie.io
 
 * https://mapgenie.io/subnautica-2/maps/world - uses Mapbox, 64k (8..16), watermarked tileset, EPSG3857 CRS. ([reddit](https://redd.it/1te1vx8))
 
 Belongs to IGN / ZiffDaivs Inc. Has nice 64k tileset (8 zoom levels, 87380 Files, 333 MB), similar to metaforge map but taken from another angle. Wondering how they get those, they look really similar, probably SN2 devs handed out those to IGN long before release or there's a tool I am unfamiliar with (no, it's not UUU). Uses primitive rectangular vector regions, taken from zone boxes (the game doesn't really have a detailed region map).
 
-### Other Maps
+#### Other Maps
 
 * https://subnautica2.gg/map - uses MapLibre. Mapgenie tileset. Shows directions. Has items database. ([reddit](https://redd.it/1tfp5nu))
 * https://wand.com/maps/subnautica-2/proteus - uses Mapbox, 32k (0..6) custom tileset. Can rotate. Multilingual. ([reddit](https://redd.it/1te1vx8))

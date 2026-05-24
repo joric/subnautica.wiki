@@ -220,7 +220,7 @@ If you know how to capture the map with better quality (load chunks and geometry
 
 ## Other Maps
 
-In order of stumbling upon/budget/marketing/whatever. All those maps started popping up at May 14 2026 (immedially after the official release date, out of respect for devs, but they sure were made earlier, 112084 build from 2026-05-02 has the same data).
+In order of stumbling upon/budget/marketing/whatever. Maps started popping up at May 14 2026 (immedially after the official release date, out of respect for devs, but they sure were made earlier, 112084 build from 2026-05-02 has the same data).
 
 * You can find marker source on any 3rd-party map with Ctrl+F "marker title" in Chrome network console.
 * Maps used to have data in a separate json, now it's embedded. Don't worry you can just type something like `copy(mapData)` in console and you have all data in clipboard in properly formatted json. 

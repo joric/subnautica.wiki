@@ -10,6 +10,7 @@ Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to b
 
 * You can rotate the map with RMB. Press R (or click on the compass) twice to reset bearing and switch between 2D and 3D.
 * You can drag player position marker to your desired position and get directions from it.
+* Use crosshair icon in the marker popup to copy coordinates, use scripts to enable `XTeleportTo` command.
 
 ## Playthrough
 
@@ -25,7 +26,6 @@ Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to b
 * You need to patch UE4SS for the debug console to work in Subnautica 2, see UE4SS section below.
 * No way to summon items for now, `spawn <type>` doesn't work in UE4SS.
 * `slomo x` - speeds up the game, I use `slomo 8`, `teleport` - teleports to cursor.
-* Use crosshair icon in the marker popup to copy coordinates, use scripts to enable `XTeleportTo` command.
 * Subnautica 2 FreeCamera Mod (needs SML mod to work): https://www.nexusmods.com/subnautica2/mods/26 
 * My UE4SS scripts directory: `SpeedMod.lua` - X to toggle speed (1x <-> 8x), uses `slomo x` command internally.
 * `TeleportMod.lua` - Alt+LMB to teleport to cursor, `XTeleportTo` command (`warp x y z` is disabled in Subnautica).

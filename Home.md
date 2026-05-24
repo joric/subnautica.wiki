@@ -9,8 +9,8 @@ Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to b
 ## Usage
 
 * You can rotate the map with RMB. Press R (or click on the compass) twice to reset bearing and switch between 2D and 3D.
-* You can drag player position marker to your desired position and get directions from it.
 * Use crosshair icon in the marker popup to copy coordinates, use scripts to enable `XTeleportTo` command.
+* You can drag player position marker to your desired position and get directions from it.
 
 ## Playthrough
 

@@ -221,7 +221,7 @@ Also, try capturing at Epic graphics settings. The picture changes a LOT (you ca
 
 If you know how to capture the map with better quality (load chunks and geometry reliably), write me at the [issues](https://github.com/joric/subnautica/issues) section.
 
-## Other Maps
+## References
 
 In order of stumbling upon/budget/marketing/whatever. Maps started popping up at May 14 2026 (immedially after the official release date, out of respect for devs, but they were made earlier, 112084 build from 2026-05-02 has the same data).
 
@@ -234,13 +234,13 @@ In order of stumbling upon/budget/marketing/whatever. Maps started popping up at
 
 Belongs to IGN / ZiffDaivs Inc. Has nice 64k tileset (8 zoom levels, 87380 Files, 333 MB), similar to metaforge map but taken from another angle. Wondering how they get those, they look really similar, probably SN2 devs handed out those to IGN long before release or there's a tool I am unfamiliar with (no, it's not UUU). Uses primitive rectangular vector regions, taken from zone boxes (the game doesn't really have a detailed region map).
 
-### Unsorted
+### Other Maps
 
 * https://subnautica2.gg/map - uses MapLibre. Mapgenie tileset. Shows directions. Has items database. ([reddit](https://redd.it/1tfp5nu))
 * https://wand.com/maps/subnautica-2/proteus - uses Mapbox, 32k (0..6) custom tileset. Can rotate. Multilingual. ([reddit](https://redd.it/1te1vx8))
 * https://metaforge.app/subnautica-2/map/main - interesting tileset (tilted), zoom 0-8, looks like 32k to 64k upscale.
 * https://wikily.gg/subnautica-2/maps/ - lots of game data and possible opensource later https://github.com/wikily-gg
 
-## References
+## Issues
 
 * https://github.com/maptalks/maptalks.js/issues/2510 - Maptalks disable altitude issue (in progress)

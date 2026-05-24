@@ -229,7 +229,7 @@ In order of stumbling upon/budget/marketing/whatever.
 
 * https://mapgenie.io/subnautica-2/maps/world - uses Mapbox, 64k (8..16), watermarked tileset, EPSG3857 CRS. ([reddit](https://redd.it/1te1vx8))
 
-Belongs to IGN / ZiffDaivs Inc. Has nice 64k tileset, similar to metaforge.app but taken from another angle. Wondering how they get those, they look really similar, probably SN2 devs handed out those to IGN long before release. Has really primitive vector regions, taken from zone boxes.
+Belongs to IGN / ZiffDaivs Inc. Has nice 64k tileset, similar to metaforge.app but taken from another angle. Wondering how they get those, they look really similar, probably SN2 devs handed out those to IGN long before release. At the moment has really primitive rectangular-looking vector regions, taken from zone boxes.
 
 ### Subnautica.gg
 

@@ -247,4 +247,4 @@ Used to have data in a separate json, now it's embedded. Don't worry you can jus
 
 ## References
 
-* https://github.com/maptalks/maptalks.js/issues/2510 Maptalks disable altitude issue (in progress)
+* https://github.com/maptalks/maptalks.js/issues/2510 - Maptalks disable altitude issue (in progress)

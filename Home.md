@@ -226,7 +226,7 @@ In order of stumbling upon/budget/marketing/whatever.
 
 * https://mapgenie.io/subnautica-2/maps/world - uses Mapbox, 64k (8..16), watermarked tileset, EPSG3857 CRS. ([reddit](https://redd.it/1te1vx8))
 
-Belongs to IGN / ZiffDaivs Inc. Likes to claim that map data is theirs. Use nice 64k tileset, similar to metaforge.app but taken from another angle. Wondering how they get those, they look really similar, probably SN2 devs handed out those to IGN long before release. Seems to have really primitive vector regions, taken from zone boxes.
+Belongs to IGN / ZiffDaivs Inc. Likes to claim that map data is theirs. Use nice 64k tileset, similar to metaforge.app but taken from another angle. Wondering how they get those, they look really similar, probably SN2 devs handed out those to IGN long before release. Has really primitive vector regions, taken from zone boxes.
 
 * You can find marker source on any 3rd-party map with Ctrl+F "marker title" in Chrome network console.
 * Used to have data in a separate json, now it's embedded. Don't worry you can just type `copy(mapData)` and you have all data in clipboard in properly formatted json. 

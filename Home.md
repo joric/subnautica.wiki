@@ -119,6 +119,10 @@ Also, try capturing at Epic graphics settings. The picture changes a LOT (you ca
 * Added CaptureV1 tileset in its own repository, see https://joric.github.io/subnautica2_tileset/
 * Also added to the base map, https://joric.github.io/subnautica/
 
+It's kind of funny to watch capture in progress, 2 capture sources and all, use `wp.Runtime.ToggleDrawRuntimeHash2D`.
+
+<img width="359" height="354" alt="image" src="https://github.com/user-attachments/assets/96a5ce28-1e16-449b-85d1-f6dc83f7a5eb" />
+
 If you know how to capture the map with better quality (load chunks and geometry reliably), write me at the [issues](https://github.com/joric/subnautica/issues) section.
 
 ## References

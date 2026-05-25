@@ -50,33 +50,7 @@ See scripts directory for the toolset: https://github.com/joric/subnautica/tree/
 
 * Use [FModelReader.js](https://github.com/joric/subnautica/blob/main/js/FModelReader.js) to write markers and cue4parse to export data https://github.com/joric/CUE4Parse.CLI/wiki
 
-#### Fitting
-
-Note that some tilesets need EPSG3857 to load, and LatLng is non-uniform (-1.40625:1.40611)!
-
-```js
-// Lat/Lng to EPSG:3857 meters (Web Mercator)
-function latLngToMeters(lat, lng) {
-    const R = 6378137;
-    const x = lng * (Math.PI / 180) * R;
-    const y = Math.log(Math.tan((Math.PI / 4) + (lat * Math.PI / 360))) * R;
-    return { x: x, y: y };
-}
-
-// EPSG:3857 meters to Lat/Lng
-function metersToLatLng(x, y) {
-    const R = 6378137;
-    const lng = (x / R) * (180 / Math.PI);
-    const lat = Math.atan(Math.sinh(y / R)) * (180 / Math.PI);
-    return { lat: lat, lng: lng };
-}
-
-// Shorter with Leaflet
-var meters = L.CRS.EPSG3857.project(L.latLng(lat, lng));
-var latLng = L.CRS.EPSG3857.unproject(L.point(x, y));
-```
-
-You can also convert meters to any near-affine projection from 3 reference points, see [pointFitting.js](https://gist.github.com/joric/58948b4d8ed6ced8cd0c698d4cb77adb).
+Note that some tilesets need EPSG3857 to load, and LatLng is non-uniform, see [pointFitting.js](https://gist.github.com/joric/58948b4d8ed6ced8cd0c698d4cb77adb).
 
 ### Regions
 

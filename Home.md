@@ -52,7 +52,7 @@ See scripts directory for the toolset: https://github.com/joric/subnautica/tree/
 
 #### Fitting
 
-Note that some tilesets need EPSG3857 to load, and converting from meters to LatLng is a non-uniform transform!
+Note that some tilesets need EPSG3857 to load, and LatLng is non-uniform (-1.40625:1.40611)!
 
 ```js
 // Lat/Lng to EPSG:3857 meters (Web Mercator)

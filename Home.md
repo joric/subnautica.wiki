@@ -100,14 +100,6 @@ The problem is that streaming is slow and you have to move the pawn along with t
 
 UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688
 
-Disabling effects for capturing in UE4SS:
-
-```lua
-FindFirstOf("WaterBodyOceanComponent").SetHiddenInGame(bHide, true)
-FindFirstOf("ExponentialHeightFogComponent").SetHiddenInGame(bHide, true)
-```
-Also see [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scripts/ue4ss/Mods/SubTools/Scripts/ToggleEffects.lua) (Press Alt+E to toggle). This is where I tried to set time of the day and fix the lighting.
-
 These were taken with [TileCaptureRT.lua](https://github.com/joric/subnautica/blob/main/scripts/ue4ss/Mods/SubTools/Scripts/TileCaptureRT.lua) (real resolution 8k). Used `r.TonemapperGamma N` and `slomo N` to adjust sun position.
 
 lifepod | planetary | turbine
@@ -124,6 +116,14 @@ You can watch capture in progress, `wp.Runtime.ToggleDrawRuntimeHash2D` shows 2 
 <img width="359" height="354" alt="image" src="https://github.com/user-attachments/assets/96a5ce28-1e16-449b-85d1-f6dc83f7a5eb" />
 
 If you know how to capture the map with better quality (load chunks and geometry reliably), write me at the [issues](https://github.com/joric/subnautica/issues) section.
+
+Disabling effects for capturing in UE4SS:
+
+```lua
+FindFirstOf("WaterBodyOceanComponent").SetHiddenInGame(bHide, true)
+FindFirstOf("ExponentialHeightFogComponent").SetHiddenInGame(bHide, true)
+```
+Also see [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scripts/ue4ss/Mods/SubTools/Scripts/ToggleEffects.lua) (Press Alt+E to toggle). This is where I tried to set time of the day and fix the lighting.
 
 * To disable shadows, use `r.Shadow.Virtual.Enable 0`, `r.Shadow.DistanceScale 0.001`.
 

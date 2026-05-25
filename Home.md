@@ -138,7 +138,7 @@ In order of stumbling upon/budget/marketing/whatever. Maps started popping up at
 
 * https://mapgenie.io/subnautica-2/maps/world - uses Mapbox, 64k (8..16), watermarked tileset, EPSG3857 CRS. ([reddit](https://redd.it/1te1vx8))
 
-Belongs to IGN / ZiffDaivs Inc. Has nice 64k tileset (8 zoom levels, 87380 Files, 333 MB), similar to metaforge map but taken from another angle. They look really similar, possibly SN2 devs handed out those to IGN long before release, or there's a tool I am unfamiliar with (not UUU). Uses primitive rectangular vector regions, taken from zone boxes (the game doesn't really have a detailed region map).
+Belongs to IGN / ZiffDaivs Inc. Has nice 64k tileset (8 zoom levels, 87380 Files, 333 MB), similar to metaforge map but taken from another angle. They look really similar, possibly SN2 devs handed out those to IGN long before release, or there's a tool I am unfamiliar with (not UUU). Uses rectangular regions, taken from zone boxes (the game doesn't really have a detailed region map).
 
 #### Other Maps
 

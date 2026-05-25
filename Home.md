@@ -125,6 +125,8 @@ You can watch capture in progress, `wp.Runtime.ToggleDrawRuntimeHash2D` shows 2 
 
 If you know how to capture the map with better quality (load chunks and geometry reliably), write me at the [issues](https://github.com/joric/subnautica/issues) section.
 
+* To disable shadows, use `r.Shadow.Virtual.Enable 0`, `r.Shadow.DistanceScale 0.001`.
+
 ## References
 
 ### Maps

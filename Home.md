@@ -24,7 +24,7 @@ Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to b
 ## Cheats
 
 * You need to patch UE4SS for the debug console to work in Subnautica 2, see UE4SS section below.
-* No way to summon items for now, `spawn <type>` doesn't work in UE4SS.
+* No way to summon items for now, `spawn <type>` doesn't work in UE4SS. Use Cheat UI from [Console Commands](https://www.nexusmods.com/subnautica2/mods/41) mod.
 * `slomo x` - speeds up the game, I use `slomo 8`, `teleport` - teleports to cursor.
 * Subnautica 2 FreeCamera Mod (needs SML mod to work): https://www.nexusmods.com/subnautica2/mods/26 
 * My UE4SS scripts directory: `SpeedMod.lua` - X to toggle speed (1x <-> 8x), uses `slomo x` command internally.

@@ -66,7 +66,7 @@ After loading the preliminary `regions.json` into https://mapshaper.org use the 
 ```sh
 -clean
 -explode
--buffer -5 
+-buffer -2
 ```
 
 Then use selection tool to select polygons one by one, press "keep", then simplify to about 10%, then export to geojson.

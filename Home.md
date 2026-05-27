@@ -29,7 +29,7 @@ Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to b
 * My UE4SS scripts directory: `SpeedMod.lua` - X to toggle speed (1x <-> 8x), uses `slomo x` command internally.
 * `TeleportMod.lua` - Alt+LMB to teleport to cursor, `XTeleportTo` command (`warp x y z` is disabled in Subnautica).
 
-## UE4SS
+### UE4SS
 
 Install ue4ss to peek object ID and to dump usmap. See https://github.com/joric/SupraTools/wiki how to install ue4ss.
 

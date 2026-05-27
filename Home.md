@@ -55,6 +55,10 @@ Note that some tilesets need EPSG3857 to load, and LatLng is non-uniform, see [p
 
 They are defined poorly. The best course of action I guess is to render heatmaps of biome tags and zone markers, then paint a 32k region map in Photoshop, then autotrace it for TopoJSON, see https://github.com/joric/stalker/wiki#regions
 
+I used a map from here to draw it onto a 4096 image (roughly) and vectorize it for the 128k map:
+
+* https://www.reddit.com/r/subnautica/comments/1tdocnh/unofficial_sn2_map_based_on_map_genie/
+
 #### VirtualTextures
 
 There are three large streaming textures, similar to stalker 2 UDIM texture, all 1.2gb in DXT5, 16k textures: 

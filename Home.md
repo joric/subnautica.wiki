@@ -61,15 +61,15 @@ I used a map from here to draw it onto a 4096 image (roughly) and vectorize it f
 * https://github.com/joric/subnautica/blob/main/scripts/regions.png
 * https://github.com/joric/subnautica/blob/main/scripts/make_regions.py
 
-After loading the preliminary `regions.json` into https://mapshaper.org use the following commands (in its own console) to clean it up:
+After loading the preliminary `regions.json` into https://mapshaper.org use the following commands (in its own console) to clean it up and to contract polygons inward for thicker boundaries (maptalks doesn't support inset lines).
 
 ```sh
 -clean
 -explode
--buffer -5 # to contract polygons inward for 5 units
+-buffer -5 
 ```
 
-Then use pointer tool to select all polygons and press "keep", then export to geojson.
+Then use pointer tool to select all polygons and press "keep", then simplify to about 10%, then export to geojson.
 
 #### VirtualTextures
 

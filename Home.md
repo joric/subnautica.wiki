@@ -62,7 +62,7 @@ I used a map from here to draw it onto a 4096 image (roughly) and vectorize it f
 * https://github.com/joric/subnautica/blob/main/scripts/make_regions.py
 
 ![](https://github.com/joric/subnautica/blob/main/scripts/regions.png)
-<br>_regions.png, need to be indexed palette with no semitones. Colors don't matter, names are defined in runtime after hit-testing._
+<br>_regions.png, 4096x1920. Need to be indexed palette with no semitones. Colors don't matter, names are defined after hit-testing._
 
 After loading the preliminary `regions.json` into https://mapshaper.org use the following commands (in its own console) to clean it up and to contract polygons inward for thicker boundaries (maptalks doesn't support inset lines).
 

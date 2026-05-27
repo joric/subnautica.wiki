@@ -69,7 +69,7 @@ After loading the preliminary `regions.json` into https://mapshaper.org use the 
 -buffer -2
 ```
 
-Then use selection tool to select polygons one by one, press "keep", then simplify to about 10%, then export to geojson.
+Then use selection tool to select polygons one by one, press "keep", then simplify to about 10%, then export to GeoJSON.
 With a better renderer, you could not contract polygons, and use TopoJSON instead of GeoJSON to avoid duplicated geometry.
 
 #### VirtualTextures

@@ -69,7 +69,7 @@ After loading the preliminary `regions.json` into https://mapshaper.org use the 
 -buffer -5 
 ```
 
-Then use pointer tool to select all polygons and press "keep", then simplify to about 10%, then export to geojson.
+Then use selection tool to select polygons one by one, press "keep", then simplify to about 10%, then export to geojson.
 
 #### VirtualTextures
 

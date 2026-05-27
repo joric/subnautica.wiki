@@ -6,6 +6,9 @@ Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to b
 * Source code: https://github.com/joric/subnautica/
 * Tileset: https://github.com/joric/subnautica2_tileset/
 
+<img width="1507" height="450" alt="fscfl4uyza1h1" src="https://github.com/user-attachments/assets/91ff3471-7a3d-43df-aeed-bdceb3e7a348" />
+<br>_Subnatica 2 map, courtesy of /u/[DurgeDidNothingWrong](https://www.reddit.com/user/DurgeDidNothingWrong) ([reddit](https://www.reddit.com/r/subnautica/comments/1tdocnh/unofficial_sn2_map_based_on_map_genie/oly40uc/))_
+
 ## Usage
 
 * You can rotate the map with RMB. Press R (or click on the compass) twice to reset bearing and switch between 2D and 3D.

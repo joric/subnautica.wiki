@@ -70,7 +70,7 @@ After loading the preliminary `regions.json` into https://mapshaper.org use the 
 ```
 
 Then use selection tool to select polygons one by one, press "keep", then simplify to about 10%, then export to geojson.
-Normally you would not contract borders and use TopoJSON instead of GeoJSON to avoid duplicated geometry but renderer doesn't support all that.
+Normally you would not contract polygons in favor of inset lines and use TopoJSON instead of GeoJSON to avoid duplicated geometry but renderer doesn't support all that.
 
 #### VirtualTextures
 

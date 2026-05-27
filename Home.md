@@ -67,7 +67,7 @@ I used a map from here to draw it onto a 4096 image (roughly) and vectorize it f
 ![](https://github.com/joric/subnautica/blob/main/scripts/regions.png)
 <br>_regions.png, 4096x1920. Need to be indexed palette with no semitones. Colors don't matter, they only define boundaries._
 
-After loading the preliminary `regions.json` into https://mapshaper.org use the following commands (in its own console) to clean it up and to contract polygons inward for thicker boundaries (maptalks doesn't support inset lines).
+After loading the preliminary `regions.json` into https://mapshaper.org use the following commands (in its own console) to clean it up and to contract polygons inward for thicker boundaries (maptalks doesn't support inset lines). Before that, simplify to about 10%.
 
 ```sh
 -clean
@@ -75,7 +75,7 @@ After loading the preliminary `regions.json` into https://mapshaper.org use the 
 -buffer -2
 ```
 
-Then use selection tool to select polygons one by one, press "keep", then simplify to about 10%, then export to GeoJSON.
+Then use selection tool to select polygons one by one, press "keep", then export to GeoJSON.
 With a better renderer, you could not contract polygons, and use TopoJSON instead of GeoJSON to avoid duplicated geometry.
 Simplify, explode and keep until you get no multi-polygons in the file. Names are defined in runtime by hit-testing.
 

@@ -1,5 +1,7 @@
 Welcome to the subnautica wiki! Also see my [Stalker 2](https://github.com/joric/stalker/wiki/) and [Supraworld](https://github.com/joric/supraworld/wiki/) wikis. Also see [Tools](https://github.com/joric/maps/wiki/Tools).
 
+* Reddit: https://www.reddit.com/r/subnautica/comments/1tqt0uz/subnautica_2_map_in_full_128k_resolution/
+
 Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to be identical (map data is the same).
 
 * Live demo: https://joric.github.io/subnautica/

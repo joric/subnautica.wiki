@@ -174,7 +174,7 @@ Belongs to IGN / ZiffDaivs Inc. Has nice 64k tileset (8 zoom levels, 87380 Files
 * https://game8.co/games/Subnautica-2/archives/599258 - simplified map image with originally hand-mapped regions.
 * https://techraptor.net/maps/subnautica-2/subnautica-2-map-interactive-map - 16k snapshot with a lot of dead space.
 * https://wikily.gg/subnautica-2/maps/ - lots of game data and possible opensource later https://github.com/wikily-gg
-* https://gmtreks.com/subnautica-2 - looks like modified wand.com tileset. Has guide and creatures db. ([reddit](https://www.reddit.com/r/subnautica/comments/1tgtxj7/subnautica_2_interactive_map/))
+* https://gmtreks.com/subnautica-2 - looks like colorgraded wand.com tileset. Has guide and creatures db. ([reddit](https://www.reddit.com/r/subnautica/comments/1tgtxj7/subnautica_2_interactive_map/))
 
 ### Issues
 

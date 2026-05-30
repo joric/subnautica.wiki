@@ -95,7 +95,7 @@ Biomes_Color | Main_Color | Sparse_Plains
 ---|---|---
 ![Biomes_Color_r](https://github.com/user-attachments/assets/a96e5808-6369-4f5b-a5db-3ea82965fd50) | ![Main_Color_r](https://github.com/user-attachments/assets/e9338b0e-68fd-4b46-9cd0-1851b84c8fa4) | ![Sparse_Plains_r](https://github.com/user-attachments/assets/4112c5ea-1f0f-4fe9-803b-908c9590fdf9)
 
-The Biomes Color map could hint at the overall map size (about 20x20 km), but the very texture seems completely useless and unnecessarily large. These three maps are an exemplary waste of space, they take about 4 gigabytes out of the total 17 gigabytes of the release build, which is laughable.
+The Biomes Color map could hint at the overall map size (about 20x20 km), but the very texture seems completely useless. These three maps are an exemplary waste of space, they take about 4 gigabytes out of the total 17 gigabytes of the release build, which is laughable.
 
 #### Biomes
 

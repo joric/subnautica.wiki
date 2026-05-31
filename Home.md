@@ -61,7 +61,7 @@ They are defined poorly. The best looking result would be (I guess) to render he
 
 #### Biomes
 
-We can extract per-mesh biome classification and use that data for biome bounds. For each `StaticMeshActor` in every `L_Main` cell, follow `RootComponent` - `StaticMesh` reference to determine which biome subdirectory the mesh lives in `/Game/Art/Environment/Biome/<BiomeName>`. It's really not too precise though, as there's no clear separation between biomes.
+We can extract per-mesh biome classification and use that data for biome bounds. For each `StaticMeshActor` in every `L_Main` cell, follow `RootComponent` - `StaticMesh` reference to determine which biome subdirectory the mesh lives in `/Game/Art/Environment/Biome/<BiomeName>`. It's really not too precise though, as there's no clear boundaries.
 
 * https://wikily.gg/subnautica-2/maps/ this map does just that and it kind of works, doesn't look too pretty though.
 

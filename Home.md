@@ -88,7 +88,7 @@ If you make a mod it's very simple to walk through all the `UWEBoxWorldZone` typ
 
 #### Edge Volumes
 
-Those are `BP_EdgeOfWorldVolume_C` that have associated collider volumes (can be scaled and rotated). They are used in the game as Early Accesss bounds.
+Those are `BP_EdgeOfWorldVolume_C` that have associated collider volumes (can be scaled and rotated). They are used in the game as Early Accesss bounds. They are rotated thin strips, just about 100 units (1 meter) thin and 1000 meters tall.
 
 ![](https://github.com/user-attachments/assets/f9ca0da8-232e-4383-8a96-8a0210417346)
 <br>_Edge Volumes (BP_EdgeOfWorldVolume_C) and Zone Boxes (UWEBoxWorldZone) used in the game for region detection._

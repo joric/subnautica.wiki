@@ -44,7 +44,7 @@ Other than that, all the old issues were fixed and merged. UE4SS doesn't need ha
 
 * FText support is now in the core: https://github.com/UE4SS-RE/RE-UE4SS/pull/1139
 * Version detection for 5.6 was merged: https://github.com/UE4SS-RE/RE-UE4SS/pull/1253
-* Debug console enabler for Subnautica 2 was also merged https://github.com/UE4SS-RE/RE-UE4SS/pull/1252
+* Debug console enabler for Subnautica 2 was also merged: https://github.com/UE4SS-RE/RE-UE4SS/pull/1252
 
 ## Development
 

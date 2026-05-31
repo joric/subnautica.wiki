@@ -64,7 +64,7 @@ They are defined poorly. The best course of action I guess is to render heatmaps
 
 We can extract per-mesh biome classification and use that data for biome bounds. For each `StaticMeshActor` in every `L_Main` cell, follow `RootComponent` - `StaticMesh` reference to determine which biome subdirectory the mesh lives in `/Game/Art/Environment/Biome/<BiomeName>`. It's really not too precise though, as there's no clear separation between biomes.
 
-* https://wikily.gg/subnautica-2/maps/ these guys do just that
+* https://wikily.gg/subnautica-2/maps/ this map does just that and it kind of works, doesn't look too pretty though.
 
 #### Zones
 

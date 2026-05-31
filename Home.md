@@ -59,11 +59,26 @@ Note that some tilesets need EPSG3857 to load, and LatLng is non-uniform, see [p
 
 They are defined poorly. The best looking result would be (I guess) to render heatmaps of biome tags and zone markers, then overpaint a 8-32k region map in Photoshop, then autotrace it for TopoJSON, see https://github.com/joric/stalker/wiki#regions
 
-#### Mesh Paths
+#### VirtualTextures
 
-We can extract per-mesh biome classification and use that data for biome bounds. For each `StaticMeshActor` in every `L_Main` cell, follow `RootComponent` - `StaticMesh` reference to determine which biome subdirectory the mesh lives in `/Game/Art/Environment/Biome/<BiomeName>`. It's really not too precise though, as there's no clear boundaries.
+There are three large streaming textures, similar to stalker 2 UDIM texture, all 1.2gb in DXT5, 16k textures: 
 
-* https://wikily.gg/subnautica-2/maps/ this map does just that and it kind of works, doesn't look too pretty though.
+* `SVT_Landscape_Biomes_Color.uasset` (looks like biome mask)
+* `SVT_Landscape_Main_Color.uasset` (just gaussian noise)
+* `SVT_Landscape_SparsePlains.uasset` (just noise with a hole in the middle)
+
+FModel can't open them because of `multiple pixelformats/colortypes in a single virtual image is not supported`.
+Preliminary patch: [rvt.patch](https://gist.github.com/joric/2a4d4ada2317cdd1d60eff8320aa28fa). Or you can simply replace `throw` with `contunue` to skip normals/speculars. The textures don't look like much (they are mostly gaussian noise, if I saved them right), and they all are only 16k (16384x16384 pixels), and the region is tiny so they look really pixelated on a map scale, borderline unusable.
+
+Biomes_Color | Main_Color | Sparse_Plains
+---|---|---
+![Biomes_Color_r](https://github.com/user-attachments/assets/a96e5808-6369-4f5b-a5db-3ea82965fd50) | ![Main_Color_r](https://github.com/user-attachments/assets/e9338b0e-68fd-4b46-9cd0-1851b84c8fa4) | ![Sparse_Plains_r](https://github.com/user-attachments/assets/4112c5ea-1f0f-4fe9-803b-908c9590fdf9)
+
+The Biomes Color map could hint at the overall map size (about 20x20 km), but the most part of is completely useless. These three textures are an exemplary waste of space, they take about 4 gigabytes out of the 17-gigabyte release build.
+
+#### Biomes
+
+Besides the Biome_Color virtual texture that doesn't seem too useful, We can extract per-mesh biome classification and use that data for biome bounds. For each `StaticMeshActor` in every `L_Main` cell, follow `RootComponent` - `StaticMesh` reference to determine which biome subdirectory the mesh lives in `/Game/Art/Environment/Biome/<BiomeName>`. It's really not too precise though, as there's no clear boundaries. This map does just that: https://wikily.gg/subnautica-2/maps/
 
 #### Region Tags
 
@@ -101,23 +116,6 @@ Then use selection tool to select polygons one by one, press "keep", then export
 Colors and names are assigned in runtime by hit-testing against region markers.
 
 Region markers are fake too. Their placement was chosen just so the text looks good.
-
-#### VirtualTextures
-
-There are three large streaming textures, similar to stalker 2 UDIM texture, all 1.2gb in DXT5, 16k textures: 
-
-* `SVT_Landscape_Biomes_Color.uasset` (looks like biome mask)
-* `SVT_Landscape_Main_Color.uasset` (just gaussian noise)
-* `SVT_Landscape_SparsePlains.uasset` (just noise with a hole in the middle)
-
-FModel can't open them because of `multiple pixelformats/colortypes in a single virtual image is not supported`.
-Preliminary patch: [rvt.patch](https://gist.github.com/joric/2a4d4ada2317cdd1d60eff8320aa28fa). Or you can simply replace `throw` with `contunue` to skip normals/speculars. The textures don't look like much (they are mostly gaussian noise, if I saved them right), and they all are only 16k (16384x16384 pixels), and the region is tiny so they look really pixelated on a map scale, borderline unusable.
-
-Biomes_Color | Main_Color | Sparse_Plains
----|---|---
-![Biomes_Color_r](https://github.com/user-attachments/assets/a96e5808-6369-4f5b-a5db-3ea82965fd50) | ![Main_Color_r](https://github.com/user-attachments/assets/e9338b0e-68fd-4b46-9cd0-1851b84c8fa4) | ![Sparse_Plains_r](https://github.com/user-attachments/assets/4112c5ea-1f0f-4fe9-803b-908c9590fdf9)
-
-The Biomes Color map could hint at the overall map size (about 20x20 km), but the most part of is completely useless. These three textures are an exemplary waste of space, they take about 4 gigabytes out of the 17-gigabyte release build.
 
 ### Tileset
 

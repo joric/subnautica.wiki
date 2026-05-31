@@ -71,6 +71,13 @@ The zones can be built from `UWEBoxWorldZone` box components. Each one reference
 
 If you make a mod it's very simple to walk through all the `UWEBoxWorldZone` types and hit-test the player against them (or, better, hook on overlap or something). Each zone is referenced by multiple boxes that roughly approximate the region.
 
+#### Edge Volumes
+
+Those are `BP_EdgeOfWorldVolume_C` that have associated collider volumes (can be scaled and rotated). They are used in the game as Early Accesss bounds.
+
+![](https://github.com/user-attachments/assets/f9ca0da8-232e-4383-8a96-8a0210417346)
+<br>_UWEBoxWorldZone and BP_EdgeOfWorldVolume_C colliders that are really used in the game for region detection._
+
 #### Fake Regions
 
 I used a map from reddit to draw regions onto a 4096p image and vectorize it (boundaries are competely made up, not real): 

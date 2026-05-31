@@ -29,7 +29,7 @@ Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to b
 ## Cheats
 
 * Use Cheat UI from [Console Commands](https://www.nexusmods.com/subnautica2/mods/41) mod to spawn items (UE4SS `summon <type>` doesn't work).
-* `slomo x` - speeds up the game, I use `slomo 8`, `teleport` - teleports to cursor.
+* `slomo x` - speeds up the game, I use `slomo 8`, `teleport` - teleports to cursor (direct line of sight only).
 * Subnautica 2 FreeCamera Mod (needs SML mod to work): https://www.nexusmods.com/subnautica2/mods/26 
 * My UE4SS scripts directory: `SpeedMod.lua` - X to toggle speed (1x <-> 8x), uses `slomo x` command internally.
 * `TeleportMod.lua` - Alt+LMB to teleport to cursor, `XTeleportTo` command (`warp x y z` is disabled in Subnautica).

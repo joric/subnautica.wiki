@@ -42,7 +42,7 @@ Other issues, `toggledebugcamera` prints "this command is disabled in the build"
 
 Other than that, all the old issues were fixed and merged. UE4SS is really good now.
 
-* FText support for 5.6 was merged: https://github.com/UE4SS-RE/RE-UE4SS/pull/1139
+* FText support is now in the core: https://github.com/UE4SS-RE/RE-UE4SS/pull/1139
 * Version detection for 5.6 was merged: https://github.com/UE4SS-RE/RE-UE4SS/pull/1253
 * Debug console enabler for 5.6 was also merged https://github.com/UE4SS-RE/RE-UE4SS/pull/1252
 

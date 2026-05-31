@@ -80,15 +80,15 @@ The Biomes Color map could hint at the overall map size (about 20x20 km), but th
 
 Besides the Biome_Color virtual texture (which is too wiggly for a map), we can extract per-mesh biome classification and use that data for biome bounds. For each `StaticMeshActor` in every `L_Main` cell, follow `RootComponent` - `StaticMesh` reference to determine which biome subdirectory the mesh lives in `/Game/Art/Environment/Biome/<BiomeName>`. It's really not too precise though, as there's no clear boundaries. This one map does just that: https://wikily.gg/subnautica-2/maps/
 
+#### Edge Volumes
+
+Those are `BP_EdgeOfWorldVolume_C` that have associated collider volumes (can be scaled and rotated). They are used in the game as Early Accesss bounds. They are rotated thin strips, just about 100 units (1 meter) thin and 1000 meters tall.
+
 #### Zone Boxes
 
 The zones can be built from `UWEBoxWorldZone` box components. Each one references a `UWEWorldRegionDataAsset` whose `RegionTag` looks like `WorldPopulation.Region.CoralGardens.Plateaus`. It's not too precise as well, just a bunch of rectangles. There are 224 Axis-aligned bounding boxes (AABB) that seem to be the exact way of how the game detects the map region.
 
 If you make a mod it's very simple to walk through all the `UWEBoxWorldZone` types and hit-test the player against them (or, better, hook on overlap or something). Each zone is referenced by multiple boxes that roughly approximate the region.
-
-#### Edge Volumes
-
-Those are `BP_EdgeOfWorldVolume_C` that have associated collider volumes (can be scaled and rotated). They are used in the game as Early Accesss bounds. They are rotated thin strips, just about 100 units (1 meter) thin and 1000 meters tall.
 
 ![](https://github.com/user-attachments/assets/f9ca0da8-232e-4383-8a96-8a0210417346)
 <br>_Edge Volumes (BP_EdgeOfWorldVolume_C) and Zone Boxes (UWEBoxWorldZone) used in the game for region detection._

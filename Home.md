@@ -67,7 +67,9 @@ We can extract per-mesh biome classification and use that data for biome bounds.
 
 #### Zones
 
-The zones can be built from `UWEBoxWorldZone` box components. Each one references a `UWEWorldRegionDataAsset` whose `RegionTag` looks like `WorldPopulation.Region.CoralGardens.Plateaus`. It's not too precise as well, just a bunch of rectangles. There are 224 Axis-aligned bounding boxes (AABB) that seem to be the exact way of how the game detects the map region. If you make a mod it's very simple to walk through all the `UWEBoxWorldZone` types and hit-test the player against them to determine the region (or, better, hook on overlap or something).
+The zones can be built from `UWEBoxWorldZone` box components. Each one references a `UWEWorldRegionDataAsset` whose `RegionTag` looks like `WorldPopulation.Region.CoralGardens.Plateaus`. It's not too precise as well, just a bunch of rectangles. There are 224 Axis-aligned bounding boxes (AABB) that seem to be the exact way of how the game detects the map region.
+
+If you make a mod it's very simple to walk through all the `UWEBoxWorldZone` types and hit-test the player against them to determine the region (or, better, hook on overlap or something).
 
 #### Fake Regions
 

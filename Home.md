@@ -78,7 +78,7 @@ The Biomes Color map could hint at the overall map size (about 20x20 km), but th
 
 #### Biomes
 
-Besides the Biome_Color virtual texture, We can extract per-mesh biome classification and use that data for biome bounds. For each `StaticMeshActor` in every `L_Main` cell, follow `RootComponent` - `StaticMesh` reference to determine which biome subdirectory the mesh lives in `/Game/Art/Environment/Biome/<BiomeName>`. It's really not too precise though, as there's no clear boundaries. This map does just that: https://wikily.gg/subnautica-2/maps/
+Besides the Biome_Color virtual texture (which is too wiggly for a map), we can extract per-mesh biome classification and use that data for biome bounds. For each `StaticMeshActor` in every `L_Main` cell, follow `RootComponent` - `StaticMesh` reference to determine which biome subdirectory the mesh lives in `/Game/Art/Environment/Biome/<BiomeName>`. It's really not too precise though, as there's no clear boundaries. This map does just that: https://wikily.gg/subnautica-2/maps/
 
 #### Region Tags
 

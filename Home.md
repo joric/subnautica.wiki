@@ -155,27 +155,12 @@ Also see [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scrip
 
 ## References
 
-### Maps
+### Other Maps
 
 In order of stumbling upon/budget/marketing/whatever. Maps started popping up at May 14 2026 (immedially after the official release date, out of respect for devs, but they were made earlier, 112084 build from 2026-05-02 has the same data).
 
-* You can find marker source on any 3rd-party map with Ctrl+F "marker title" in Chrome network console.
-* Maps used to have data in a separate json, now it's mostly embedded into html. You can type something like `copy(mapData)` in console to have all data in clipboard in properly formatted json. 
-
-#### Mapgenie.io
-
 * https://mapgenie.io/subnautica-2/maps/world - uses Mapbox, 64k (8..16), distorted tileset, EPSG3857 CRS. ([reddit](https://redd.it/1te1vx8))
-
-Belongs to IGN / ZiffDaivs Inc. Has nice 64k tileset (8 zoom levels, 87380 Files, 333 MB), similar to metaforge map but taken from another angle. They look really similar, possibly SN2 devs handed out those to IGN long before release, or there's a tool I am unfamiliar with (not UUU). Uses rectangular vector regions, taken from zone boxes but doesn't show them on the map.
-
-#### Wikily
-
-This one is special because it uses advanced datamining, a lot of region/biome-related data, heatmaps, etc.
-
 * https://wikily.gg/subnautica-2/maps/ - lots of game data and possible opensource later https://github.com/wikily-gg
-
-#### Other Maps
-
 * https://subnautica2.gg/map - uses MapLibre. Mapgenie tileset. Shows directions. Has items database. ([reddit](https://redd.it/1tfp5nu))
 * https://wand.com/maps/subnautica-2/proteus - uses Mapbox, 32k (0..6) custom tileset. Can rotate. Multilingual. ([reddit](https://redd.it/1te1vx8))
 * https://metaforge.app/subnautica-2/map/main - interesting tileset (tilted), zoom 0-8, looks like 32k to 64k upscale.
@@ -183,6 +168,11 @@ This one is special because it uses advanced datamining, a lot of region/biome-r
 * https://techraptor.net/maps/subnautica-2/subnautica-2-map-interactive-map - 16k snapshot with a lot of dead space.
 * https://gmtreks.com/subnautica-2 - looks like colorgraded wand.com tileset. Has guide and creatures db. ([reddit](https://redd.it/1tgtxj7))
 * https://interactivemap.app/subnautica-2/maps/proteus - Mapgenie tileset. ([reddit](https://redd.it/1tfztsg))
+
+Mapgenie Belongs to IGN / ZiffDaivs Inc. Has nice 64k tileset (8 zoom levels, 87380 Files, 333 MB), similar to metaforge map but taken from another angle. They look really similar, possibly SN2 devs handed out those to IGN long before release, or there's a tool I am unfamiliar with (not UUU). Uses rectangular vector regions, taken from zone boxes but doesn't show them on the map.
+
+* You can find marker source on any 3rd-party map with Ctrl+F "marker title" in Chrome network console.
+* Maps used to have data in a separate json, now it's mostly embedded into html. You can type something like `copy(mapData)` in console to have all data in clipboard in properly formatted json. 
 
 ### Issues
 

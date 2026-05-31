@@ -185,13 +185,9 @@ Mapgenie belongs to IGN / ZiffDaivs Inc and they get games for review so they co
 * You can find marker source on any 3rd-party map with Ctrl+F "marker title" in Chrome network console.
 * Maps used to have data in a separate json, now it's mostly embedded into html. You can type something like `copy(mapData)` in console to have all data in clipboard in properly formatted json. 
 
-### Issues
-
-* https://github.com/maptalks/maptalks.js/issues/2510 - Maptalks disable altitude issue (in progress)
-
 ### Misc
 
 * https://www.reddit.com/r/subnautica/comments/1tqt0uz/subnautica_2_map_in_full_128k_resolution/ (official post)
 * https://www.reddit.com/r/subnautica/comments/1tdocnh/unofficial_sn2_map_based_on_map_genie (regions)
 * https://gist.github.com/elliotttate/f10daaa59bd9cdc7f608ccd7a1767b2d Guide to Writing UE4SS Mods for Subnautica 2
-
+* https://github.com/maptalks/maptalks.js/issues/2510 - Maptalks disable altitude issue (in progress)

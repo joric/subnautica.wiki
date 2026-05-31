@@ -165,7 +165,7 @@ In order of stumbling upon/budget/quality/whatever. Maps started popping up at M
 * https://wand.com/maps/subnautica-2/proteus - uses Mapbox, 32k (0..6) custom tileset. Can rotate. Multilingual. ([reddit](https://redd.it/1te1vx8))
 * https://metaforge.app/subnautica-2/map/main - original Mapgenie-looking tileset, somehow taken from another angle.
 * https://game8.co/games/Subnautica-2/archives/599258 - simplified vector-art map image with hand-drawn regions.
-* https://techraptor.net/maps/subnautica-2/subnautica-2-map-interactive-map - 16k snapshot with a lot of dead space.
+* https://techraptor.net/maps/subnautica-2/subnautica-2-map-interactive-map - 16k snapshot with a LOT of dead space.
 * https://gmtreks.com/subnautica-2 - looks like colorgraded wand.com tileset. Has guide and creatures db. ([reddit](https://redd.it/1tgtxj7))
 * https://interactivemap.app/subnautica-2/maps/proteus - Mapgenie tileset. ([reddit](https://redd.it/1tfztsg))
 

@@ -170,7 +170,7 @@ Belongs to IGN / ZiffDaivs Inc. Has nice 64k tileset (8 zoom levels, 87380 Files
 
 #### Wikily
 
-This one is special because it uses advanced datamining, a lot of data.
+This one is special because it uses advanced datamining, a lot of region/biome-related data, heatmaps, etc.
 
 * https://wikily.gg/subnautica-2/maps/ - lots of game data and possible opensource later https://github.com/wikily-gg
 

@@ -76,7 +76,7 @@ If you make a mod it's very simple to walk through all the `UWEBoxWorldZone` typ
 Those are `BP_EdgeOfWorldVolume_C` that have associated collider volumes (can be scaled and rotated). They are used in the game as Early Accesss bounds.
 
 ![](https://github.com/user-attachments/assets/f9ca0da8-232e-4383-8a96-8a0210417346)
-<br>_UWEBoxWorldZone and BP_EdgeOfWorldVolume_C colliders that are really used in the game for region detection._
+<br>_Edge Volumes (BP_EdgeOfWorldVolume_C) and Zone Boxes (UWEBoxWorldZone) that are really used in the game for region detection._
 
 #### Fake Regions
 

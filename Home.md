@@ -30,7 +30,6 @@ Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to b
 
 * Use Cheat UI from [Console Commands](https://www.nexusmods.com/subnautica2/mods/41) mod to spawn items (UE4SS `summon <type>` doesn't work).
 * `slomo x` - speeds up the game, I use `slomo 8`, `teleport` - teleports to cursor (direct line of sight only).
-* Subnautica 2 FreeCamera Mod (needs SML mod to work): https://www.nexusmods.com/subnautica2/mods/26 
 * My UE4SS scripts directory: `SpeedMod.lua` - X to toggle speed (1x <-> 8x), uses `slomo x` command internally.
 * `TeleportMod.lua` - Alt+LMB to teleport to cursor, `XTeleportTo` command (`warp x y z` is disabled in Subnautica).
 
@@ -38,7 +37,7 @@ Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to b
 
 Install ue4ss to peek object ID and to dump usmap. See https://github.com/joric/SupraTools/wiki how to install ue4ss.
 
-Besides the blocked debug console issue, `toggledebugcamera` prints "this command is disabled in the build". After toggling in code the camera appears locked. My debug camera mod still can teleport you to cursor but you can't fly or steer. Noclip mods don't work for some reason too, `PlayerController.Pawn:SetActorEnableCollision(false)` doesn't seem to affect player collisions. Use [FreeCamera](https://www.nexusmods.com/subnautica2/mods/26) mod instead.
+Besides the blocked debug console issue, `toggledebugcamera` prints "this command is disabled in the build". After toggling in code the camera appears locked. My debug camera mod still can teleport you to cursor but you can't fly or steer. Noclip mods don't work for some reason too, `PlayerController.Pawn:SetActorEnableCollision(false)` doesn't seem to affect player collisions. Use FreeCamera mod instead, it works great: https://www.nexusmods.com/subnautica2/mods/26
 
 Other than that, all the old issues were fixed and merged. UE4SS doesn't need hardcoded version or FText constructor now.
 

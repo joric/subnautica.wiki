@@ -57,7 +57,7 @@ Note that some tilesets need EPSG3857 to load, and LatLng is non-uniform, see [p
 
 ### Regions
 
-They are defined poorly. The best course of action I guess is to render heatmaps of biome tags and zone markers, then overpaint a 8-32k region map in Photoshop, then autotrace it for TopoJSON, see https://github.com/joric/stalker/wiki#regions
+They are defined poorly. The best looking result would be (I guess) to render heatmaps of biome tags and zone markers, then overpaint a 8-32k region map in Photoshop, then autotrace it for TopoJSON, see https://github.com/joric/stalker/wiki#regions
 
 #### Biomes
 

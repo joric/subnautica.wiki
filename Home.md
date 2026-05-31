@@ -170,13 +170,16 @@ Belongs to IGN / ZiffDaivs Inc. Has nice 64k tileset (8 zoom levels, 87380 Files
 
 #### Other Maps
 
+There's a shiton of maps already and more every day.
+
 * https://subnautica2.gg/map - uses MapLibre. Mapgenie tileset. Shows directions. Has items database. ([reddit](https://redd.it/1tfp5nu))
 * https://wand.com/maps/subnautica-2/proteus - uses Mapbox, 32k (0..6) custom tileset. Can rotate. Multilingual. ([reddit](https://redd.it/1te1vx8))
 * https://metaforge.app/subnautica-2/map/main - interesting tileset (tilted), zoom 0-8, looks like 32k to 64k upscale.
 * https://game8.co/games/Subnautica-2/archives/599258 - simplified map image with originally hand-mapped regions.
 * https://techraptor.net/maps/subnautica-2/subnautica-2-map-interactive-map - 16k snapshot with a lot of dead space.
 * https://wikily.gg/subnautica-2/maps/ - lots of game data and possible opensource later https://github.com/wikily-gg
-* https://gmtreks.com/subnautica-2 - looks like colorgraded wand.com tileset. Has guide and creatures db. ([reddit](https://www.reddit.com/r/subnautica/comments/1tgtxj7/subnautica_2_interactive_map/))
+* https://gmtreks.com/subnautica-2 - looks like colorgraded wand.com tileset. Has guide and creatures db. ([reddit](https://redd.it/1tgtxj7))
+* https://interactivemap.app/subnautica-2/maps/proteus - Mapgenie tileset. ([reddit](https://redd.it/1tfztsg))
 
 ### Issues
 

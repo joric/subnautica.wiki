@@ -38,13 +38,13 @@ Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to b
 
 Install ue4ss to peek object ID and to dump usmap. See https://github.com/joric/SupraTools/wiki how to install ue4ss.
 
-You can try ue4ss LineTraceMod (F3 to get object name). Sadly, no debug console and debug camera is locked. For some reason, in newer games (Subnautica 2 is UE 5.6), ConsoleEnablerMod doesn't work. It appears that when `Engine.ConsoleClass` isn't the default. Using the default console `StaticFindObject("/Script/Engine.Console")` makes it work again.
-
 Other issues, `toggledebugcamera` prints "this command is disabled in the build". It works in code but camera appears locked. My SupraTools debug camera mod still can teleport you to cursor but you can't fly or steer in debug mode. Noclip mods don't work for some reason too, `PlayerController.Pawn:SetActorEnableCollision(false)` doesn't seem to affect player collisions.
 
+Other than that, all the old issues were fixed and merged. UE4SS is really good now.
+
+* FText support for text widgets is merged: https://github.com/UE4SS-RE/RE-UE4SS/pull/1139
+* Version detection for 5.6 is merged: https://github.com/UE4SS-RE/RE-UE4SS/pull/1253
 * Console-related PR was merged https://github.com/UE4SS-RE/RE-UE4SS/pull/1252
-* Looks like `FText_Constructor.lua` isn't needed now, that's cool, text widgets work as is.
-* There's a 5.6 version detection patch also: https://github.com/UE4SS-RE/RE-UE4SS/pull/1253
 
 ## Development
 

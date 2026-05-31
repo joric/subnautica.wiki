@@ -59,7 +59,7 @@ Note that some tilesets need EPSG3857 to load, and LatLng is non-uniform, see [p
 
 They are defined poorly. The best looking result would be (I guess) to render heatmaps of biome tags and zone markers, then overpaint a 8-32k region map in Photoshop, then autotrace it for TopoJSON, see https://github.com/joric/stalker/wiki#regions
 
-#### VirtualTextures
+#### Virtual Textures
 
 There are three large streaming textures, similar to stalker 2 UDIM texture, all 1.2gb in DXT5, 16k textures: 
 
@@ -78,7 +78,7 @@ The Biomes Color map could hint at the overall map size (about 20x20 km), but th
 
 #### Biomes
 
-Besides the Biome_Color virtual texture that doesn't seem too useful, We can extract per-mesh biome classification and use that data for biome bounds. For each `StaticMeshActor` in every `L_Main` cell, follow `RootComponent` - `StaticMesh` reference to determine which biome subdirectory the mesh lives in `/Game/Art/Environment/Biome/<BiomeName>`. It's really not too precise though, as there's no clear boundaries. This map does just that: https://wikily.gg/subnautica-2/maps/
+Besides the Biome_Color virtual texture, We can extract per-mesh biome classification and use that data for biome bounds. For each `StaticMeshActor` in every `L_Main` cell, follow `RootComponent` - `StaticMesh` reference to determine which biome subdirectory the mesh lives in `/Game/Art/Environment/Biome/<BiomeName>`. It's really not too precise though, as there's no clear boundaries. This map does just that: https://wikily.gg/subnautica-2/maps/
 
 #### Region Tags
 

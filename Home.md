@@ -157,7 +157,7 @@ Also see [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scrip
 
 ### Other Maps
 
-In order of stumbling upon/budget/quality/whatever. Maps started popping up at May 14 2026 (immedially after the official release date, out of respect for devs, but they were made earlier, 112084 build from 2026-05-02 has the same data).
+In order of stumbling upon/budget/quality/whatever. Maps started popping up at May 14 2026 (immedially after the official release date, out of respect for devs, some of them they were made beforehand, 112084 build from 2026-05-02 has the same data).
 
 * https://mapgenie.io/subnautica-2/maps/world - uses Mapbox, 64k (8..16), distorted tileset, EPSG3857 CRS. ([reddit](https://redd.it/1te1vx8))
 * https://wikily.gg/subnautica-2/maps/ - lots of game data and possible opensource later https://github.com/wikily-gg

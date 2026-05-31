@@ -162,7 +162,7 @@ FindFirstOf("ExponentialHeightFogComponent").SetHiddenInGame(bHide, true)
 Also see [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scripts/ue4ss/Mods/SubTools/Scripts/ToggleEffects.lua) (Press Alt+E to toggle). This is where I tried to set time of the day and fix the lighting.
 
 * To disable shadows, use `r.Shadow.Virtual.Enable 0`, `r.Shadow.DistanceScale 0.001` in low settings.
-* There is an issue with capture v2 alpha edges, use resize instead of thumbnail, `vips resize a.v alpha.v 32`.
+* There is an issue with capture v2 (artefacts around the edges), use resize instead of thumbnail, `vips resize a.v alpha.v 32`.
 
 ## References
 

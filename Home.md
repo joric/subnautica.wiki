@@ -60,6 +60,18 @@ Note that some tilesets need EPSG3857 to load, and LatLng is non-uniform, see [p
 
 They are defined poorly. The best course of action I guess is to render heatmaps of biome tags and zone markers, then overpaint a 8-32k region map in Photoshop, then autotrace it for TopoJSON, see https://github.com/joric/stalker/wiki#regions
 
+#### Biomes
+
+We can extract per-mesh biome classification and use that data for biome bounds. For each `StaticMeshActor` in every `L_Main` cell, follow `RootComponent` - `StaticMesh` reference to determine which biome subdirectory the mesh lives in `/Game/Art/Environment/Biome/<BiomeName>`. It's really not too precise though, as there's no clear separation between biomes.
+
+* https://wikily.gg/subnautica-2/maps/ these guys do just that
+
+#### Zones
+
+The zones can be built from `UWEBoxWorldZone` box components. Each one references a `UWEWorldRegionDataAsset` whose `RegionTag` looks like `WorldPopulation.Region.CoralGardens.Plateaus`. It's not too precise as well, just a bunch of rectangles.
+
+#### Fake Regions
+
 I used a map from reddit to draw regions onto a 4096 image and vectorize it (boundaries are competely made up, not real): 
 
 * https://www.reddit.com/r/subnautica/comments/1tdocnh/unofficial_sn2_map_based_on_map_genie
@@ -79,16 +91,6 @@ After loading traced `regions.json` into https://mapshaper.org simplify to about
 
 Then use selection tool to select polygons one by one, press "keep", then export to GeoJSON. Simplify, explode and keep until you get no multi-polygons in the file. With a better renderer, you could not contract polygons, and use TopoJSON instead of GeoJSON to avoid duplicated geometry.
 Colors and names are assigned in runtime by hit-testing against region markers.
-
-#### Biomes
-
-We can extract per-mesh biome classification and use that data for biome bounds. For each `StaticMeshActor` in every `L_Main` cell, follow `RootComponent` - `StaticMesh` reference to determine which biome subdirectory the mesh lives in `/Game/Art/Environment/Biome/<BiomeName>`. It's really not too precise though, as there's no clear separation between biomes.
-
-* https://wikily.gg/subnautica-2/maps/ these guys do just that
-
-#### Zones
-
-The zones can be built from `UWEBoxWorldZone` box components. Each one references a `UWEWorldRegionDataAsset` whose `RegionTag` looks like `WorldPopulation.Region.CoralGardens.Plateaus`. It's not too precise as well, just a bunch of rectangles.
 
 #### VirtualTextures
 

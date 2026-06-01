@@ -40,7 +40,7 @@ There is a couple of UE4SS scripts in the scripts directory, install UE4SS, put 
 
 Install ue4ss to peek object ID and to dump usmap. See https://github.com/joric/SupraTools/wiki how to install ue4ss.
 
-Besides the blocked debug console issue, `toggledebugcamera` prints "this command is disabled in the build". After toggling in code the camera appears locked. My debug camera mod still can teleport you to cursor but you can't fly or steer. Noclip mods don't work for some reason too, `PlayerController.Pawn:SetActorEnableCollision(false)` doesn't seem to affect player collisions. 
+Besides the blocked debug console issue, `toggledebugcamera` prints "this command is disabled in the build". After toggling in code the camera appears locked. My debug camera mod still can teleport you to cursor but you can't fly or steer. Noclip mods don't work for some reason too, `PlayerController.Pawn:SetActorEnableCollision(false)` doesn't seem to affect collisions. 
 
 Other than that, all the old issues were fixed and merged. Latest UE4SS doesn't need engine version or FText constructor now.
 

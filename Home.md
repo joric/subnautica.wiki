@@ -103,6 +103,7 @@ I used a map from reddit to draw regions onto a 4096p image and vectorize it (bo
 * https://www.reddit.com/r/subnautica/comments/1tdocnh/unofficial_sn2_map_based_on_map_genie
 * https://github.com/joric/subnautica/blob/main/scripts/make_regions.py
 * https://github.com/joric/subnautica/blob/main/scripts/regions.png
+* https://github.com/joric/subnautica/blob/main/data/regions.json
 
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/regions.png)
 <br>_regions.png, 4096x1920. Indexed palette, no semitones. This file is not in resources, it's a total fiction._

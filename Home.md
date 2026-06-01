@@ -111,7 +111,7 @@ After running `make_regions.py` and loading traced `regions.json` into [mapshape
 
 Then use the selection tool to select each polygon one by one, press "Keep", and export to GeoJSON. Repeat simplify, explode, and keep steps until there are no multi-polygons left in the file. Colors and names are assigned at runtime by hit-testing (or by colormatching). The region markers are fake as well, their placement is arbitrary (currently at weighted centroids).
 
-The result is something like that: https://github.com/joric/subnautica/blob/main/data/regions.json?raw=true
+The result is something like that: https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/data/regions.json
 
 ### Tileset
 

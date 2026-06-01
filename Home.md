@@ -33,8 +33,8 @@ There is a couple of UE4SS scripts in the scripts directory, install UE4SS, put 
 * `SpeedMod.lua` - uses `slomo x` console command. Press X to toggle games speed (1x <-> 8x).
 * `TeleportMod.lua` - teleports where you aim (same as `teleport` but ignores path finding). Press Alt+LMB to teleport.
 * Also adds `XTeleportTo` console command, you cand copy the coordinates from the crosshair icon (`warp` doesn't work).
-* Use "Console Commands" mod to spawn items: https://www.nexusmods.com/subnautica2/mods/41 (`summon` doesn't work).
-* Use "FreeCamera" mod for noclip: https://www.nexusmods.com/subnautica2/mods/26
+* Use Console Commands mod to spawn items: https://www.nexusmods.com/subnautica2/mods/41 (`summon` doesn't work).
+* Use FreeCamera mod for noclip: https://www.nexusmods.com/subnautica2/mods/26
 
 ### UE4SS
 

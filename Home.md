@@ -109,7 +109,7 @@ I used a map from reddit to draw regions onto a 4096p image and vectorize it (bo
 
 After loading traced `regions.json` into https://mapshaper.org simplify to about 10%, then use the following commands (in its own console) to clean it up: `-clean`, `-explode`, then use `-buffer -2` to contract polygons inward for thicker boundaries (maptalks doesn't support inset lines).
 
-Then use selection tool to select polygons one by one, press "keep", then export to GeoJSON. Simplify, explode and keep until you get no multi-polygons in the file. With a better renderer, you could not contract polygons, and use TopoJSON instead of GeoJSON to avoid duplicated geometry.
+Then use selection tool to select polygons one by one, press "keep", then export to GeoJSON. Simplify, explode and keep until you get no multi-polygons in the file. With a better renderer, you could avoid contracting polygons, and use TopoJSON instead of GeoJSON to avoid duplicated geometry.
 Colors and names are assigned in runtime by hit-testing against region markers.
 
 Region markers are fake too. Their placement was chosen arbitrary just so the text looks good.

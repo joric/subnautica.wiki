@@ -100,12 +100,12 @@ If you make a mod it's very simple to walk through all the `UWEBoxWorldZone` typ
 
 I used a map from reddit to draw regions onto a 4096p image and vectorize it (boundaries are competely made up, not real): 
 
+![](https://github.com/joric/subnautica/blob/main/scripts/regions.png)
+<br>_regions.png, 4096x1920. Indexed palette, no semitones. This file is not in resources, it's a total fiction._
+
 * https://www.reddit.com/r/subnautica/comments/1tdocnh/unofficial_sn2_map_based_on_map_genie
 * https://github.com/joric/subnautica/blob/main/scripts/regions.png
 * https://github.com/joric/subnautica/blob/main/scripts/make_regions.py
-
-![](https://github.com/joric/subnautica/blob/main/scripts/regions.png)
-<br>_regions.png, 4096x1920. Indexed palette, no semitones. This file is not in resources, it's a total fiction._
 
 After running `make_regions.py` and loading traced `regions.json` into [mapshaper.org](https://mapshaper.org/), simplify it to about 10%. Then use the following commands in the console to clean it up: `-clean`, `-explode`. Use `-buffer -2` to contract the polygons inward for thicker boundaries (optional). With a better renderer, with inset lines, you could avoid contracting polygons and use TopoJSON instead of GeoJSON, but Maptalks does not support that at the moment.
 

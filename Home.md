@@ -107,9 +107,9 @@ I used a map from reddit to draw regions onto a 4096p image and vectorize it (bo
 ![](https://github.com/joric/subnautica/blob/main/scripts/regions.png)
 <br>_regions.png, 4096x1920. Indexed palette, no semitones. This file is not in resources, it's a total fiction._
 
-After running `make_regions.py` and loading traced `regions.json` into [mapshaper.org](https://mapshaper.org/), simplify it to about 10%. Then use the following commands in the console to clean it up: `-clean`, `-explode`. Use `-buffer -2` to contract the polygons inward for thicker boundaries (optional). With a better renderer, with inset lines, you could avoid contracting polygons and use TopoJSON instead of GeoJSON to prevent duplicated geometry, but Maptalks does not support that at the moment.
+After running `make_regions.py` and loading traced `regions.json` into [mapshaper.org](https://mapshaper.org/), simplify it to about 10%. Then use the following commands in the console to clean it up: `-clean`, `-explode`. Use `-buffer -2` to contract the polygons inward for thicker boundaries (optional). With a better renderer, with inset lines, you could avoid contracting polygons and use TopoJSON instead of GeoJSON, but Maptalks does not support that at the moment.
 
-Then use the selection tool to select each polygon one by one, press "Keep", and export to GeoJSON. Repeat simplify, explode, and keep steps until there are no multi-polygons left in the file. Colors and names are assigned at runtime by hit-testing against region markers (or by colormatching). The region markers are fake as well, their placement is arbitrary (currently at polygon centroids).
+Then use the selection tool to select each polygon one by one, press "Keep", and export to GeoJSON. Repeat simplify, explode, and keep steps until there are no multi-polygons left in the file. Colors and names are assigned at runtime by hit-testing (or by colormatching). The region markers are fake as well, their placement is arbitrary (currently at weighted centroids).
 
 ### Tileset
 

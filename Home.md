@@ -118,7 +118,7 @@ After loading traced `regions.json` into https://mapshaper.org simplify to about
 Then use selection tool to select polygons one by one, press "keep", then export to GeoJSON. Simplify, explode and keep until you get no multi-polygons in the file. With a better renderer, you could not contract polygons, and use TopoJSON instead of GeoJSON to avoid duplicated geometry.
 Colors and names are assigned in runtime by hit-testing against region markers.
 
-Region markers are fake too. Their placement was chosen just so the text looks good.
+Region markers are fake too. Their placement was chosen arbitrary just so the text looks good.
 
 ### Tileset
 

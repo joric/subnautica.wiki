@@ -107,11 +107,9 @@ I used a map from reddit to draw regions onto a 4096p image and vectorize it (bo
 ![](https://github.com/joric/subnautica/blob/main/scripts/regions.png)
 <br>_regions.png, 4096x1920. Indexed palette, no semitones, colors values don't matter. This file is not in resources, it's a total fiction._
 
-After loading traced `regions.json` into https://mapshaper.org simplify to about 10%, then use the following commands (in its own console) to clean it up: `-clean`, `-explode`, then use `-buffer -2` to contract polygons inward for thicker boundaries (maptalks doesn't support inset lines).
+After loading traced `regions.json` into https://mapshaper.org simplify to about 10%, then use the following commands (in its own console) to clean it up: `-clean`, `-explode`, then use `-buffer -2` to contract polygons inward for thicker boundaries (maptalks doesn't support inset lines). With a better renderer, you could avoid contracting polygons, and use TopoJSON instead of GeoJSON to avoid duplicated geometry, but Maptalks doesn't support that at the moment.
 
 Then use selection tool to select polygons one by one, press "keep", then export to GeoJSON. Simplify, explode and keep until you get no multi-polygons in the file. Colors and names are assigned in runtime by hit-testing against region markers. Region markers are fake too. Their placement was chosen arbitrary just so the text looks good.
-
-With a better renderer, you could avoid contracting polygons, and use TopoJSON instead of GeoJSON to avoid duplicated geometry, but Maptalks doesn't support that at the moment.
 
 ### Tileset
 

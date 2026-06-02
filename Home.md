@@ -113,6 +113,11 @@ Then use the selection tool to select each polygon one by one, press "Keep", and
 
 * The result is something like that: https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/data/regions.json
 
+There's also another map, that's kind of less accurate but, just as good as mine https://game8.co/games/Subnautica-2/archives/599258
+
+![](https://assets.game8.jp/uploads/TAy7jfeXHBT5GjhYEc2nVaUkrK2ufT.jpg)
+<br>_Region map from game8.jp, image url: https://assets.game8.jp/uploads/TAy7jfeXHBT5GjhYEc2nVaUkrK2ufT.jpg_
+
 ### Tileset
 
 I used tile capture for Unity games (see https://github.com/joric/windlands/wiki/) but not in UE, so it's still in progress.

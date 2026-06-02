@@ -188,4 +188,4 @@ Mapgenie belongs to IGN / ZiffDaivs Inc and they get games for review so they co
 * https://www.reddit.com/r/subnautica/comments/1tdocnh/unofficial_sn2_map_based_on_map_genie (regions)
 * https://gist.github.com/elliotttate/f10daaa59bd9cdc7f608ccd7a1767b2d Guide to Writing UE4SS Mods for Subnautica 2
 * https://github.com/maptalks/maptalks.js/issues/2510 - Maptalks disable altitude issue (in progress)
-* https://mrchocolateaddict.github.io/Subnautica3DMap/ - Subnautica 3D map in OpenGL, could be used ([reddit](https://www.reddit.com/r/subnautica/comments/1l5o4iy/spoilers_i_finished_my_webbased_3d_subnautica_map/))
+* https://mrchocolateaddict.github.io/Subnautica3DMap/ - Subnautica 3D map in OpenGL ([Source Code](https://github.com/mrchocolateaddict/Subnautica3DMap/)) ([reddit](https://www.reddit.com/r/subnautica/comments/1l5o4iy/spoilers_i_finished_my_webbased_3d_subnautica_map/))

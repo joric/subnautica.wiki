@@ -163,6 +163,14 @@ Also see [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scrip
 * Some chunks lack details but you can snapshot them with different camera height and stitch them into one set.
 * There were aftefacts around the edges in capture v2, how to fix: https://github.com/joric/subnautica2_tileset/wiki/
 
+### Tree
+
+The "Tree" is super-fake, it does nothing, doesn't even have collisions and it's about as large as the rest of the map. It's called "Titan Rockbore". It's not in the middle of the world, Coordinates are (approx.) -134887, 219984. It's a compound object, see `Subnautica2/Content/Art/Environment/Biome/WorldTree`.
+
+From description (`Subnautica2/Content/Data/DatabankEntry/DA_TitanRockbore_DatabankEntry.uasset`):
+
+This enormous colony organism (Lithodont titanicae) resembles a spinal cord protected by a thick crablike shell. It extends beyond scanner range in both directions, growing through fractures in the seabed rock. 1. Hollow interior: The interior of the bore contains at least two large flooded channels—one strikingly radioactive. The ancestral form may be a pyrosome (a sea squirt). 2. Poor health: Most of the zooids in the bore are dead, leaving only a mineral skeleton and a hydrocarbon-polymer shell. The interior channels have clogged. 3. Unknown metabolism: The bore has no apparent food supply. It may have derived chemical energy from minerals, but if so, its bacterial symbiotes have fled. It is starving. 4. Viral activity: The surviving tissue is infected with large RNA virus similar to Earthly giant sea viruses. The bore's anatomy includes receptor sites that encourage viral infection and reproduction. Further analysis required. Assessment: Entirely unknown organism - investigate further, determine origin and ecological niche."
+
 ## References
 
 ### Other Maps

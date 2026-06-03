@@ -112,8 +112,7 @@ After running `make_regions.py` and loading traced `regions.json` into [mapshape
 Then use the selection tool to select each polygon one by one, press "Keep", and export to GeoJSON. Repeat simplify, explode, and keep steps until there are no multi-polygons left in the file. Colors and names are assigned at runtime by hit-testing (or by colormatching). The region markers are fake as well, their placement is arbitrary (currently at weighted centroids).
 
 * The result is something like that: https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/data/regions.json
-
-There's also another region map, that's kind of nice, here https://game8.co/games/Subnautica-2/archives/599258, see https://assets.game8.jp/uploads/TAy7jfeXHBT5GjhYEc2nVaUkrK2ufT.jpg
+* There's also another artificial [region map](https://assets.game8.jp/uploads/TAy7jfeXHBT5GjhYEc2nVaUkrK2ufT.jpg) here https://game8.co/games/Subnautica-2/archives/599258
 
 ### Tileset
 

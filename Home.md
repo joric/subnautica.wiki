@@ -103,7 +103,7 @@ FindFirstOf("ExponentialHeightFogComponent").SetHiddenInGame(bHide, true)
 Also see [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scripts/ue4ss/Mods/SubTools/Scripts/ToggleEffects.lua) (Press Alt+E to toggle). This is where I tried to set time of the day and fix the lighting.
 
 * To disable shadows, use `r.Shadow.Virtual.Enable 0`, `r.Shadow.DistanceScale 0.001` in low settings.
-* Some chunks lack details but you can snapshot them with different camera height and stitch them into one set.
+* Some chunks lack details but you can snap them with different camera height without affecting the rest of the set.
 
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/color.jpg)
 <br>_color.jpg, 4096x1920. Just a resized full map in jpg, used to draw regions. There's also [mask.png](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/mask.png) used to clip edges on a large map._

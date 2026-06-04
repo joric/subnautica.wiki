@@ -178,7 +178,7 @@ In order of stumbling upon/budget/quality/whatever. Maps started popping up at M
 
 1. https://mapgenie.io/subnautica-2/maps/world - uses Mapbox, 64k (8..16), distorted tileset, EPSG3857 CRS. ([reddit](https://redd.it/1te1vx8))
 2. https://wikily.gg/subnautica-2/maps/ - lots of game data and possible opensource later https://github.com/wikily-gg
-3. https://subnautica2.gg/map - uses MapLibre. Mapgenie tileset. Shows directions. Has items database. ([reddit](https://redd.it/1tfp5nu))
+3. https://subnautica2.gg/map - MapLibre. Mapgenie tileset (custom now). Shows directions. Has items database. ([reddit](https://redd.it/1tfp5nu))
 4. https://wand.com/maps/subnautica-2/proteus - uses Mapbox, 32k (0..6) custom tileset. Can rotate. Multilingual. ([reddit](https://redd.it/1te1vx8))
 5. https://metaforge.app/subnautica-2/map/main - original Mapgenie-looking tileset, somehow taken from another angle.
 6. https://game8.co/games/Subnautica-2/archives/599258 - simplified vector-art map image with hand-drawn regions.

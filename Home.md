@@ -108,7 +108,7 @@ Also see [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scrip
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/color.jpg)
 <br>_color.jpg, 4096x1920. A resized full map in jpg, used to draw regions. There's also [mask.png](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/mask.png) used to clip edges off a large map._
 
-* More info on stacking large images here (it's just vips command line): https://github.com/joric/subnautica2_tileset/wiki
+* More info on stacking and tiling large images here (it's just vips CLI): https://github.com/joric/subnautica2_tileset/wiki
 
 ### Regions
 

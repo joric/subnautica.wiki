@@ -108,7 +108,7 @@ I used a map from reddit to draw regions onto a 4096p image and vectorize it (bo
 <br>_regions.png, 4096x1920. Supposed to use indexed palette, no semitones. This file is not in resources, it's a total fiction._
 
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/color.jpg)
-<br>_color.jpg, 4096x1920. Just raw colors in jpg, used as helper. There's also [mask.png](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/mask.png) but it's not visible on white background._
+<br>_color.jpg, 4096x1920. Just raw captured colors in jpg, used as helper. There's also [mask.png](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/mask.png) but it's not visible on white background._
 
 After running `make_regions.py` and loading traced `regions.json` into [mapshaper.org](https://mapshaper.org/), simplify it to about 10%. Then open its internal console and clean it up with `-clean` and `-explode`. Use `-buffer -2` to contract the polygons inward for thicker boundaries (optional). With a better renderer, with inset lines, you could avoid contracting polygons and use TopoJSON instead of GeoJSON, but Maptalks does not support that at the moment.
 

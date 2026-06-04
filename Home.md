@@ -186,6 +186,8 @@ In order of stumbling upon/budget/quality/whatever. Maps started popping up at M
 8. https://gmtreks.com/subnautica-2 - looks like colorgraded wand.com tileset. Has guide and creatures db. ([reddit](https://redd.it/1tgtxj7))
 9. https://interactivemap.app/subnautica-2/maps/proteus - Mapgenie tileset. ([reddit](https://redd.it/1tfztsg))
 
+And there are much, much more. Probably a few dozen now.
+
 Mapgenie belongs to IGN / ZiffDaivs Inc and they get games for review so they could've cooperated with devs. Has nice 64k tileset (8 zoom levels, 87380 Files, 333 MB), similar to metaforge map but taken from another angle. They look really similar, possibly SN2 devs handed out those to IGN long before release, or there's a tool I am unfamiliar with (not UUU). Uses rectangular vector regions, taken from zone boxes but doesn't show them on the map.
 
 * You can find marker source on any 3rd-party map with Ctrl+F "marker title" in Chrome network console.

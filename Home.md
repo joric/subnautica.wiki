@@ -108,7 +108,7 @@ I used a map from reddit to draw regions onto a 4096p image and vectorize it (bo
 <br>_regions.png, 4096x1920. Supposed to use indexed palette, no semitones. This file is not in resources, it's a total fiction._
 
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/color.jpg)
-<br>_color.jpg, 4096x1920. Just raw colors in jpg, used as a helper._
+<br>_color.jpg, 4096x1920. Just raw colors in jpg, used as helper. There's also rgba [mask.png](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/mask.png) but it's not really visible on the white background._
 
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/mask.png)
 <br>_mask.png, 4096x1920. Hand-drawn over the color map. Used to clip edges of the map._

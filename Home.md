@@ -110,10 +110,6 @@ Also see [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scrip
 
 * More info on stacking the images here: https://github.com/joric/subnautica2_tileset/wiki
 
-### Tree
-
-The "Tree" is super-fake, it does nothing, doesn't even have collisions and it's about as large as the rest of the map. It's called "Titan Rockbore". It's not in the middle of the world, Coordinates are (approx.) -134887, 219984. It's a compound object, see `Content/Art/Environment/Biome/WorldTree`. From description (`DA_TitanRockbore_DatabankEntry.uasset`): _This enormous colony organism (Lithodont titanicae) resembles a spinal cord protected by a thick crablike shell. It extends beyond scanner range in both directions, growing through fractures in the seabed rock._
-
 ### Regions
 
 They are defined poorly. The best looking result would be (I guess) to render heatmaps of biome tags and zone markers, then overpaint a 8-32k region map in Photoshop, then autotrace it for TopoJSON, see https://github.com/joric/stalker/wiki#regions
@@ -169,6 +165,10 @@ Then use the selection tool to select each polygon one by one, press "Keep", and
 
 * The result is something like that: https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/data/regions.json
 * There's also another artificial [region map](https://assets.game8.jp/uploads/TAy7jfeXHBT5GjhYEc2nVaUkrK2ufT.jpg) here https://game8.co/games/Subnautica-2/archives/599258
+
+### Tree
+
+The "Tree" is super-fake, it does nothing, doesn't even have collisions and it's about as large as the rest of the map. It's called "Titan Rockbore". It's not in the middle of the world, Coordinates are (approx.) -134887, 219984. It's a compound object, see `Content/Art/Environment/Biome/WorldTree`. From description (`DA_TitanRockbore_DatabankEntry.uasset`): _This enormous colony organism (Lithodont titanicae) resembles a spinal cord protected by a thick crablike shell. It extends beyond scanner range in both directions, growing through fractures in the seabed rock._
 
 ## References
 

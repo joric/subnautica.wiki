@@ -58,62 +58,6 @@ See scripts directory for the toolset: https://github.com/joric/subnautica/tree/
 
 Note that some tilesets need EPSG3857 to load, and LatLng is non-uniform, see [pointFitting.js](https://gist.github.com/joric/58948b4d8ed6ced8cd0c698d4cb77adb).
 
-### Regions
-
-They are defined poorly. The best looking result would be (I guess) to render heatmaps of biome tags and zone markers, then overpaint a 8-32k region map in Photoshop, then autotrace it for TopoJSON, see https://github.com/joric/stalker/wiki#regions
-
-#### Virtual Textures
-
-There are three large streaming textures, similar to stalker 2 UDIM texture, all 1.2gb in DXT5, 16k textures: 
-
-* `SVT_Landscape_Biomes_Color.uasset` (looks like biome mask)
-* `SVT_Landscape_Main_Color.uasset` (just gaussian noise)
-* `SVT_Landscape_SparsePlains.uasset` (just noise with a hole in the middle)
-
-FModel can't open them because of `multiple pixelformats/colortypes in a single virtual image is not supported`.
-Preliminary patch: [rvt.patch](https://gist.github.com/joric/2a4d4ada2317cdd1d60eff8320aa28fa). Or you can simply replace `throw` with `contunue` to skip normals/speculars. The textures don't look like much (they are mostly gaussian noise, if I saved them right), and they all are only 16k (16384x16384 pixels), and the region is tiny so they look really pixelated on a map scale, borderline unusable.
-
-Biomes_Color | Main_Color | Sparse_Plains
----|---|---
-![Biomes_Color_r](https://github.com/user-attachments/assets/a96e5808-6369-4f5b-a5db-3ea82965fd50) | ![Main_Color_r](https://github.com/user-attachments/assets/e9338b0e-68fd-4b46-9cd0-1851b84c8fa4) | ![Sparse_Plains_r](https://github.com/user-attachments/assets/4112c5ea-1f0f-4fe9-803b-908c9590fdf9)
-
-The Biomes Color map could hint at the map size (about 20x20 km with only about 3x1.5 km actually used), but it's too wiggly for a vector map. These textures are an exemplary waste of space, they take about 4Gb of the 17Gb release build.
-
-#### Biomes
-
-Besides the Biome_Color virtual texture, we can extract per-mesh biome classification and use that data for biome bounds. For each `StaticMeshActor` in every `L_Main` cell, follow `RootComponent` - `StaticMesh` reference to determine which biome subdirectory the mesh lives in `/Game/Art/Environment/Biome/<BiomeName>`. It's really not too precise though, as there's no clear boundaries. This one map does just that: https://wikily.gg/subnautica-2/maps/
-
-#### Edge Volumes
-
-Those are `BP_EdgeOfWorldVolume_C` that have associated collider volumes (can be scaled and rotated). They are used in the game as Early Accesss bounds. They are rotated thin strips, just about 100 units (1 meter) thin and 1000 meters tall.
-
-#### Zone Boxes
-
-The zones can be built from `UWEBoxWorldZone` box components. Each one references a `UWEWorldRegionDataAsset` whose `RegionTag` looks like `WorldPopulation.Region.CoralGardens.Plateaus`. It's not too precise as well, just a bunch of rectangles. There are 224 Axis-aligned bounding boxes (AABB) that seem to be the exact way of how the game detects the map region.
-
-If you make a mod it's very simple to walk through all the `UWEBoxWorldZone` types and hit-test the player against them (or, better, hook on overlap or something). Each zone is referenced by multiple boxes that roughly approximate the region.
-
-![](https://github.com/user-attachments/assets/f9ca0da8-232e-4383-8a96-8a0210417346)
-<br>_Edge Volumes (BP_EdgeOfWorldVolume_C) and Zone Boxes (UWEBoxWorldZone) used in the game for region detection._
-
-#### Fake Regions
-
-I used a map from reddit to draw regions onto a 4096p image and vectorize it (boundaries are competely made up, not real): 
-
-* https://www.reddit.com/r/subnautica/comments/1tdocnh/unofficial_sn2_map_based_on_map_genie
-* https://github.com/joric/subnautica/blob/main/scripts/make_regions.py
-* https://github.com/joric/subnautica/blob/main/scripts/regions.png
-
-![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/regions.png)
-<br>_regions.png, 4096x1920. Supposed to use indexed palette, no semitones. This file is not in resources, it's a total fiction._
-
-After running `make_regions.py` and loading traced `regions.json` into [mapshaper.org](https://mapshaper.org/), simplify it to about 10%. Then open its internal console and clean it up with `-clean` and `-explode`. Use `-buffer -2` to contract the polygons inward for thicker boundaries (optional). With a better renderer, with inset lines, you could avoid contracting polygons and use TopoJSON instead of GeoJSON, but Maptalks does not support that at the moment.
-
-Then use the selection tool to select each polygon one by one, press "Keep", and export to GeoJSON. Repeat simplify, explode, and keep steps until there are no multi-polygons left in the file. Colors and names are assigned at runtime by hit-testing (or by colormatching). The region markers are fake as well, their placement is arbitrary (currently at weighted centroids).
-
-* The result is something like that: https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/data/regions.json
-* There's also another artificial [region map](https://assets.game8.jp/uploads/TAy7jfeXHBT5GjhYEc2nVaUkrK2ufT.jpg) here https://game8.co/games/Subnautica-2/archives/599258
-
 ### Tileset
 
 I used tile capture for Unity games (see https://github.com/joric/windlands/wiki/) but not in UE, so it's still in progress.
@@ -169,6 +113,62 @@ Also see [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scrip
 ### Tree
 
 The "Tree" is super-fake, it does nothing, doesn't even have collisions and it's about as large as the rest of the map. It's called "Titan Rockbore". It's not in the middle of the world, Coordinates are (approx.) -134887, 219984. It's a compound object, see `Content/Art/Environment/Biome/WorldTree`. From description (`DA_TitanRockbore_DatabankEntry.uasset`): _This enormous colony organism (Lithodont titanicae) resembles a spinal cord protected by a thick crablike shell. It extends beyond scanner range in both directions, growing through fractures in the seabed rock._
+
+### Regions
+
+They are defined poorly. The best looking result would be (I guess) to render heatmaps of biome tags and zone markers, then overpaint a 8-32k region map in Photoshop, then autotrace it for TopoJSON, see https://github.com/joric/stalker/wiki#regions
+
+#### Virtual Textures
+
+There are three large streaming textures, similar to stalker 2 UDIM texture, all 1.2gb in DXT5, 16k textures: 
+
+* `SVT_Landscape_Biomes_Color.uasset` (looks like biome mask)
+* `SVT_Landscape_Main_Color.uasset` (just gaussian noise)
+* `SVT_Landscape_SparsePlains.uasset` (just noise with a hole in the middle)
+
+FModel can't open them because of `multiple pixelformats/colortypes in a single virtual image is not supported`.
+Preliminary patch: [rvt.patch](https://gist.github.com/joric/2a4d4ada2317cdd1d60eff8320aa28fa). Or you can simply replace `throw` with `contunue` to skip normals/speculars. The textures don't look like much (they are mostly gaussian noise, if I saved them right), and they all are only 16k (16384x16384 pixels), and the region is tiny so they look really pixelated on a map scale, borderline unusable.
+
+Biomes_Color | Main_Color | Sparse_Plains
+---|---|---
+![Biomes_Color_r](https://github.com/user-attachments/assets/a96e5808-6369-4f5b-a5db-3ea82965fd50) | ![Main_Color_r](https://github.com/user-attachments/assets/e9338b0e-68fd-4b46-9cd0-1851b84c8fa4) | ![Sparse_Plains_r](https://github.com/user-attachments/assets/4112c5ea-1f0f-4fe9-803b-908c9590fdf9)
+
+The Biomes Color map could hint at the map size (about 20x20 km with only about 3x1.5 km actually used), but it's too wiggly for a vector map. These textures are an exemplary waste of space, they take about 4Gb of the 17Gb release build.
+
+#### Biomes
+
+Besides the Biome_Color virtual texture, we can extract per-mesh biome classification and use that data for biome bounds. For each `StaticMeshActor` in every `L_Main` cell, follow `RootComponent` - `StaticMesh` reference to determine which biome subdirectory the mesh lives in `/Game/Art/Environment/Biome/<BiomeName>`. It's really not too precise though, as there's no clear boundaries. This one map does just that: https://wikily.gg/subnautica-2/maps/
+
+#### Edge Volumes
+
+Those are `BP_EdgeOfWorldVolume_C` that have associated collider volumes (can be scaled and rotated). They are used in the game as Early Accesss bounds. They are rotated thin strips, just about 100 units (1 meter) thin and 1000 meters tall.
+
+#### Zone Boxes
+
+The zones can be built from `UWEBoxWorldZone` box components. Each one references a `UWEWorldRegionDataAsset` whose `RegionTag` looks like `WorldPopulation.Region.CoralGardens.Plateaus`. It's not too precise as well, just a bunch of rectangles. There are 224 Axis-aligned bounding boxes (AABB) that seem to be the exact way of how the game detects the map region.
+
+If you make a mod it's very simple to walk through all the `UWEBoxWorldZone` types and hit-test the player against them (or, better, hook on overlap or something). Each zone is referenced by multiple boxes that roughly approximate the region.
+
+![](https://github.com/user-attachments/assets/f9ca0da8-232e-4383-8a96-8a0210417346)
+<br>_Edge Volumes (BP_EdgeOfWorldVolume_C) and Zone Boxes (UWEBoxWorldZone) used in the game for region detection._
+
+#### Fake Regions
+
+I used a map from reddit to draw regions onto a 4096p image and vectorize it (boundaries are competely made up, not real): 
+
+* https://www.reddit.com/r/subnautica/comments/1tdocnh/unofficial_sn2_map_based_on_map_genie
+* https://github.com/joric/subnautica/blob/main/scripts/make_regions.py
+* https://github.com/joric/subnautica/blob/main/scripts/regions.png
+
+![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/regions.png)
+<br>_regions.png, 4096x1920. Supposed to use indexed palette, no semitones. This file is not in resources, it's a total fiction._
+
+After running `make_regions.py` and loading traced `regions.json` into [mapshaper.org](https://mapshaper.org/), simplify it to about 10%. Then open its internal console and clean it up with `-clean` and `-explode`. Use `-buffer -2` to contract the polygons inward for thicker boundaries (optional). With a better renderer, with inset lines, you could avoid contracting polygons and use TopoJSON instead of GeoJSON, but Maptalks does not support that at the moment.
+
+Then use the selection tool to select each polygon one by one, press "Keep", and export to GeoJSON. Repeat simplify, explode, and keep steps until there are no multi-polygons left in the file. Colors and names are assigned at runtime by hit-testing (or by colormatching). The region markers are fake as well, their placement is arbitrary (currently at weighted centroids).
+
+* The result is something like that: https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/data/regions.json
+* There's also another artificial [region map](https://assets.game8.jp/uploads/TAy7jfeXHBT5GjhYEc2nVaUkrK2ufT.jpg) here https://game8.co/games/Subnautica-2/archives/599258
 
 ## References
 

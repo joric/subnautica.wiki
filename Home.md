@@ -106,7 +106,7 @@ Also see [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scrip
 * Some chunks lack details but you can snapshot them with different camera height and stitch them into one set.
 
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/color.jpg)
-<br>_color.jpg, 4096x1920. Just a resized full map in jpg, used to draw regions. There's also [mask.png](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/mask.png) used to clip edges with vips composing._
+<br>_color.jpg, 4096x1920. Just a resized full map in jpg, used to draw regions. There's also [mask.png](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/mask.png) used to clip edges on a large map._
 
 * More info on stacking the images here: https://github.com/joric/subnautica2_tileset/wiki
 

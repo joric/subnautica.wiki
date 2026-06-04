@@ -160,7 +160,6 @@ Also see [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scrip
 
 * To disable shadows, use `r.Shadow.Virtual.Enable 0`, `r.Shadow.DistanceScale 0.001` in low settings.
 * Some chunks lack details but you can snapshot them with different camera height and stitch them into one set.
-* There were aftefacts around the edges in capture v2, how to fix: https://github.com/joric/subnautica2_tileset/wiki/
 
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/color.jpg)
 <br>_color.jpg, 4096x1920. Just a resized full map in jpg, used as a helper. There's also [mask.png](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/mask.png) used to clip edges with vips composing._

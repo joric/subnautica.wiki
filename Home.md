@@ -108,11 +108,9 @@ Also see [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scrip
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/color.jpg)
 <br>_color.jpg, 4096x1920. A resized Capture V2 in jpg, used to draw regions. There's also [mask.png](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/mask.png) used to clip the large map._
 
-After you got all the chunks in png, merge them, apply the mask and save tiles like this (alpha gets premultiplied in webp):
+After you got all the chunks in png, merge them with `vips arrayjoin`, apply the mask and export tiles with `vips dzsave`:
 
 ```cmd
-vips arrayjoin "!row_files!" row_%%c.v --across 32
-vips arrayjoin "!all_rows!" merged.v --across 1  --vips-progress
 vips extract_band mask.png a.v 3
 vips resize a.v alpha.v 32 --vips-progress
 vips extract_band merged.v r.v 0 --vips-progress

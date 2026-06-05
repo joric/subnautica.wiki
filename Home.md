@@ -165,7 +165,7 @@ I used a map from reddit to draw regions onto a 4096p image and vectorize it (bo
 * https://github.com/joric/subnautica/blob/main/scripts/make_regions.py
 * https://github.com/joric/subnautica/blob/main/scripts/regions.png
 
-The exact boundaries are kind of fake, but placement and names are close to UWEBoxWorldZone boxes, which are very real.
+The exact boundaries are kind of fake, but the placement and names are based on UWEBoxWorldZone boxes, which are real.
 
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/regions.png)
 <br>_regions.png, 4096x1920. Based on region map by /u/in-need-of-funds. This file is not in the game resources, it's a total fiction._

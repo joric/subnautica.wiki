@@ -117,7 +117,7 @@ vips bandjoin "merged.v alpha.v" masked.v --vips-progress
 vips dzsave masked.v %dstdir% --layout google --tile-size 512 --suffix .webp[Q=75] --centre --vips-progress
 ```
 
-* More on stacking and tiling large images here (it's mostly vips CLI): https://github.com/joric/subnautica2_tileset/wiki
+* More on stacking and tiling large images here: https://github.com/joric/subnautica2_tileset/wiki
 
 ### Regions
 

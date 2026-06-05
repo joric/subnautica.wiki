@@ -111,12 +111,9 @@ Also see [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scrip
 After you got all the chunks in png, merge them with `vips arrayjoin`, apply the mask and export tiles with `vips dzsave`:
 
 ```cmd
-vips extract_band mask.png a.v 3
+vips extract_band mask.png a.v 3 --vips-progress
 vips resize a.v alpha.v 32 --vips-progress
-vips extract_band merged.v r.v 0 --vips-progress
-vips extract_band merged.v g.v 1 --vips-progress
-vips extract_band merged.v b.v 2 --vips-progress
-vips bandjoin "r.v g.v b.v alpha.v" masked.v --vips-progress
+vips bandjoin "merged.v alpha.v" masked.v --vips-progress
 vips dzsave masked.v %dstdir% --layout google --tile-size 512 --suffix .webp[Q=75] --centre --vips-progress
 ```
 

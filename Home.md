@@ -168,7 +168,7 @@ I used a map from reddit to draw regions onto a 4096p image and vectorize it (bo
 The exact boundaries are kind of fake, but the placement and names are based on UWEBoxWorldZone boxes, which are real.
 
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/regions.png)
-<br>_regions.png, 4096x1920. Based on region map by /u/in-need-of-funds. This file is not in the game resources, it's from Reddit._
+<br>_regions.png, 4096x1920. Based on region map by /u/in-need-of-funds. This file is not in the game resources, it's hand-drawn._
 
 After running `make_regions.py` and loading traced `regions.json` into [mapshaper.org](https://mapshaper.org/), simplify it to about 10%. Then open its internal console and clean it up with `-clean` and `-explode`. Use `-buffer -2` to contract the polygons inward for thicker boundaries (optional). With a better renderer, with inset lines, you could avoid contracting polygons and use TopoJSON instead of GeoJSON, but Maptalks does not support that at the moment.
 

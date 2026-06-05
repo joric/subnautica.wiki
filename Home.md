@@ -104,6 +104,10 @@ Also see [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scrip
 
 * To disable shadows, use `r.Shadow.Virtual.Enable 0`, `r.Shadow.DistanceScale 0.001` in low settings.
 * Some chunks lack details but you can snap them with different camera height without affecting the rest of the set.
+
+![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/color.jpg)
+<br>_color.jpg, 4096x1920. A resized Capture V2 in jpg, used to draw regions. There's also [mask.png](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/mask.png) used to clip the large map._
+
 * More on stacking and tiling large images here (it's mostly vips CLI): https://github.com/joric/subnautica2_tileset/wiki
 
 ### Regions
@@ -143,9 +147,6 @@ If you make a mod it's very simple to walk through all the `UWEBoxWorldZone` typ
 
 ![](https://github.com/user-attachments/assets/f9ca0da8-232e-4383-8a96-8a0210417346)
 <br>_Edge Volumes (BP_EdgeOfWorldVolume_C) and Zone Boxes (UWEBoxWorldZone) used in the game for region detection._
-
-![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/color.jpg)
-<br>_color.jpg, 4096x1920. A resized Capture V2 in jpg, used to draw regions. There's also [mask.png](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/mask.png) used to clip the large map._
 
 #### Fake Regions
 

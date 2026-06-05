@@ -159,7 +159,7 @@ If you make a mod it's very simple to walk through all the `UWEBoxWorldZone` typ
 
 #### Fake Regions
 
-I used a map from reddit to draw regions onto a 4096p image and vectorize it (boundaries are competely made up, not real): 
+I used a map from reddit to draw regions onto a 4096p image and vectorize it (boundaries are made up, but they mimic the zones): 
 
 * https://www.reddit.com/r/subnautica/comments/1tdocnh/unofficial_sn2_map_based_on_map_genie
 * https://github.com/joric/subnautica/blob/main/scripts/make_regions.py

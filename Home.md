@@ -108,6 +108,18 @@ Also see [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scrip
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/color.jpg)
 <br>_color.jpg, 4096x1920. A resized Capture V2 in jpg, used to draw regions. There's also [mask.png](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/mask.png) used to clip the large map._
 
+After you get the chunks you compose them with the mask and save tiles like that:
+
+```cmd
+vips extract_band mask.png a.v 3 --vips-progress
+vips resize a.v alpha.v 32 --vips-progress
+vips extract_band merged.v r.v 0 --vips-progress
+vips extract_band merged.v g.v 1 --vips-progress
+vips extract_band merged.v b.v 2 --vips-progress
+vips bandjoin "r.v g.v b.v alpha.v" masked.v --vips-progress
+vips dzsave masked.v %dstdir% --layout google --tile-size 512 --background "0 0 0 0" --suffix .webp[Q=75] --centre --vips-progress
+```
+
 * More on stacking and tiling large images here (it's mostly vips CLI): https://github.com/joric/subnautica2_tileset/wiki
 
 ### Regions

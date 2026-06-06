@@ -148,7 +148,7 @@ Besides the Biome_Color virtual texture, we can extract per-mesh biome classific
 
 Those are `BP_EdgeOfWorldVolume_C` that have associated collider volumes (can be scaled and rotated). They are used in the game as Early Accesss bounds. They are rotated thin strips, just about 100 units (1 meter) thin and 1000 meters tall.
 
-#### Zone Boxes
+#### Zone Volumes
 
 The zones can be built from `UWEBoxWorldZone` box components. Each one references a `UWEWorldRegionDataAsset` whose `RegionTag` looks like `WorldPopulation.Region.CoralGardens.Plateaus`. It's not too precise as well, just a bunch of rectangles. There are 224 Axis-aligned bounding boxes (AABB) that seem to be the exact way of how the game detects the map region.
 
@@ -165,7 +165,7 @@ I used a map from reddit to draw regions onto a 4096p image and vectorize it (bo
 * https://github.com/joric/subnautica/blob/main/scripts/make_regions.py
 * https://github.com/joric/subnautica/blob/main/scripts/regions.png
 
-The exact boundaries are kind of fake, but the placement and names are based on UWEBoxWorldZone boxes, which are real.
+The exact boundaries are kind of fake, but the placement and names are based on UWEBoxWorldZone volumes, which are real.
 
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/regions.png)
 <br>_regions.png, 4096x1920. Based on region map by /u/in-need-of-funds. This file is not in the game resources, it's hand-drawn._

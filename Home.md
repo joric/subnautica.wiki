@@ -178,7 +178,7 @@ Other region maps:
 
 * https://www.reddit.com/r/subnautica/comments/1tdocnh/unofficial_sn2_map_based_on_map_genie - first hand-drawn.
 * https://wikily.gg/subnautica-2/maps/ - datamined regions, made from weighted region boxes (kind of low res still).
-* https://game8.co/games/Subnautica-2/archives/599258 - (schematic map, [3558x3558 jpg image](https://assets.game8.jp/uploads/TAy7jfeXHBT5GjhYEc2nVaUkrK2ufT.jpg)).
+* https://game8.co/games/Subnautica-2/archives/599258 - schematic map, [3558x3558 jpg image](https://assets.game8.jp/uploads/TAy7jfeXHBT5GjhYEc2nVaUkrK2ufT.jpg).
 * https://steamcommunity.com/sharedfiles/filedetails/?id=3731278931 - another hand-drawn region map.
 
 ### Tree

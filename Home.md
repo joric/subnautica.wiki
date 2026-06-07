@@ -82,7 +82,7 @@ lifepod | planetary | turbine
 * Used `r.TonemapperGamma 10` to boost the brightness (may need `r.EyeAdaptationQuality 0`).
 * `wp.Runtime.OverrideRuntimeSpatialHashLoadingRange -grid=0 -range=500000` supposedly forces chunk loading.
 * Try capturing at Epic graphics settings. The picture changes a LOT (remove vignetting with `CaptureSource = 3`).
-* To disable shadows, use `r.Shadow.Virtual.Enable 0`, `r.Shadow.DistanceScale 0.001` in low settings.
+* To disable shadows, use `r.Shadow.Virtual.Enable 0`, `r.Shadow.DistanceScale 0.001` in low settings (maybe there's more).
 * To disable ocean: `FindFirstOf("WaterBodyOceanComponent"):SetHiddenInGame(bHide, true)`.
 * To disable fog: `FindFirstOf("ExponentialHeightFogComponent"):SetHiddenInGame(bHide, true)`.
 * Use `wp.Runtime.ToggleDrawRuntimeHash2D` to show capture sources (first one is player, 2-nd one is capture agent).

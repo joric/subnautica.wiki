@@ -108,7 +108,7 @@ vips dzsave masked.v %dstdir% --layout google --tile-size 512 --suffix .webp[Q=7
 
 * More on stacking and tiling large images here: https://github.com/joric/subnautica2_tileset/wiki
 * UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688
-* If you know know how to load landscape chunks and level geometry reliably, write me at the [issues](https://github.com/joric/subnautica/issues) section.
+* If you have questions or know know how to load landscape chunks and level geometry reliably, write me at the [issues](https://github.com/joric/subnautica/issues) section.
 
 ### Regions
 

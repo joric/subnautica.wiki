@@ -71,6 +71,8 @@ Then you create a `SceneCapture2D` capture class and RT with `CreateRenderTarget
 Then move the actor and call `ExportRenderTarget` to save the tile.
 The problem is that streaming is slow and you have to move the streaming agent and wait to load the chunks.
 
+Some chunks lack details but you can snap them with different camera height without affecting the rest of the set.
+
 lifepod | planetary | turbine
 ---|---|---
 ![lifepod](https://github.com/user-attachments/assets/50caf09e-7441-4cc3-90c9-8221d498f3a7)|![planetary](https://github.com/user-attachments/assets/82d910ee-b20e-4978-953b-7c34c69b16f8)|![turbine](https://github.com/user-attachments/assets/d71a1430-92b1-407f-b93c-b002335d41fe)
@@ -85,16 +87,11 @@ You can watch capture in progress, `wp.Runtime.ToggleDrawRuntimeHash2D` shows 2 
 
 <img width="359" height="354" alt="image" src="https://github.com/user-attachments/assets/96a5ce28-1e16-449b-85d1-f6dc83f7a5eb" />
 
-Disabling effects for capturing in UE4SS:
-
-```lua
-FindFirstOf("WaterBodyOceanComponent").SetHiddenInGame(bHide, true)
-FindFirstOf("ExponentialHeightFogComponent").SetHiddenInGame(bHide, true)
-```
-Also see [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scripts/ue4ss/Mods/SubTools/Scripts/ToggleEffects.lua) (Press Alt+E to toggle). This is where I tried to set time of the day and fix the lighting.
+See [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scripts/ue4ss/Mods/SubTools/Scripts/ToggleEffects.lua) (Press Alt+E to toggle). This is where I tried to set time of the day and fix the lighting.
 
 * To disable shadows, use `r.Shadow.Virtual.Enable 0`, `r.Shadow.DistanceScale 0.001` in low settings.
-* Some chunks lack details but you can snap them with different camera height without affecting the rest of the set.
+* To disable ocean: `FindFirstOf("WaterBodyOceanComponent").SetHiddenInGame(bHide, true)`.
+* To disable fog: `FindFirstOf("ExponentialHeightFogComponent").SetHiddenInGame(bHide, true)`.
 
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/color.jpg)
 <br>_color.jpg, 4096x1920. A resized Capture V2 in jpg, used to draw regions. There's also small [mask.png](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/mask.png) used to clip the large map._

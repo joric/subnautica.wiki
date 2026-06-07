@@ -79,7 +79,7 @@ lifepod | planetary | turbine
 ---|---|---
 ![lifepod](https://github.com/user-attachments/assets/50caf09e-7441-4cc3-90c9-8221d498f3a7)|![planetary](https://github.com/user-attachments/assets/82d910ee-b20e-4978-953b-7c34c69b16f8)|![turbine](https://github.com/user-attachments/assets/d71a1430-92b1-407f-b93c-b002335d41fe)
 
-* Use `r.TonemapperGamma 10` to boost the brightness (may need `r.EyeAdaptationQuality 0`).
+* Used `r.TonemapperGamma 10` to boost the brightness (may need `r.EyeAdaptationQuality 0`).
 * `wp.Runtime.OverrideRuntimeSpatialHashLoadingRange -grid=0 -range=500000` supposedly forces chunk loading.
 * Try capturing at Epic graphics settings. The picture changes a LOT (remove vignetting with `CaptureSource = 3`).
 * To disable shadows, use `r.Shadow.Virtual.Enable 0`, `r.Shadow.DistanceScale 0.001` in low settings.

@@ -67,17 +67,12 @@ There are two ways to capture tileset images in UE5, `HighResShot` from console,
 * Script in question: [TileCaptureRT.lua](https://github.com/joric/subnautica/tree/main/scripts/ue4ss/Mods/SubTools/Scripts/TileCaptureRT.lua) (Ctrl+F to capture, Ctrl+R to reload after editng). There's also [TileCaptureRT_dev.lua](https://github.com/joric/subnautica/tree/main/scripts/ue4ss/Mods/SubTools/Scripts/TileCaptureRT_dev.lua).
 * Also see [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scripts/ue4ss/Mods/SubTools/Scripts/ToggleEffects.lua) (Press Alt+E to toggle). This is where I tried to fix the lighting (unused now).
 
+Speaking of chunks and grids, the base landscape grid size is 12800 units, however, the geometry cells are hierarchical and can be any size, so the grid is mostly irrelevant. You can choose the chunk size arbitrarily, I chose 9375 units because 9,375 x 32 = 300,000 units, which covers the map nicely (I wanted to maximize effective resolution), and with 4k images you get 128k map.
+
 TL;DR: you use `r.Fog 0` to disable fog, `r.Water.WaterMesh.Enabled 0` in console to disable water.
 Then you create a `SceneCapture2D` capture class and RT with `CreateRenderTarget2D`. 
 Then move the actor and call `ExportRenderTarget` to save the tile.
 The problem is that streaming is slow and you have to move the streaming agent and wait to load the chunks.
-
-Some chunks lack details but you can snap them with different camera height without affecting the rest of the set.
-Here are some individual chunks I tried to capture first, note the wrong camera angle.
-
-lifepod | planetary | turbine
----|---|---
-![lifepod](https://github.com/user-attachments/assets/50caf09e-7441-4cc3-90c9-8221d498f3a7)|![planetary](https://github.com/user-attachments/assets/82d910ee-b20e-4978-953b-7c34c69b16f8)|![turbine](https://github.com/user-attachments/assets/d71a1430-92b1-407f-b93c-b002335d41fe)
 
 * Used `r.TonemapperGamma 10` to boost the brightness (may need `r.EyeAdaptationQuality 0`).
 * `wp.Runtime.OverrideRuntimeSpatialHashLoadingRange -grid=0 -range=500000` supposedly forces chunk loading.
@@ -87,10 +82,15 @@ lifepod | planetary | turbine
 * To disable fog: `FindFirstOf("ExponentialHeightFogComponent").SetHiddenInGame(bHide, true)`.
 * Use `wp.Runtime.ToggleDrawRuntimeHash2D` to show capture sources (first one is player, 2-nd one is capture agent).
 
+Some chunks lack details but you can snap them with different camera height without affecting the rest of the set.
+Here are some individual chunks I tried to capture first, note the wrong camera angle.
+
+lifepod | planetary | turbine
+---|---|---
+![lifepod](https://github.com/user-attachments/assets/50caf09e-7441-4cc3-90c9-8221d498f3a7)|![planetary](https://github.com/user-attachments/assets/82d910ee-b20e-4978-953b-7c34c69b16f8)|![turbine](https://github.com/user-attachments/assets/d71a1430-92b1-407f-b93c-b002335d41fe)
+
 ![](https://github.com/user-attachments/assets/96a5ce28-1e16-449b-85d1-f6dc83f7a5eb)
 <br>_`wp.Runtime.ToggleDrawRuntimeHash2D` console command shows active streaming sources._
-
-Speaking of chunks and grids, the base landscape grid size is 12800 units, however, the geometry cells are hierarchical and can be any size, so the grid is mostly irrelevant. You can choose the chunk size arbitrarily, I chose 9375 units because 9,375 x 32 = 300,000 units, which covers the map nicely (I wanted to maximize effective resolution), and with 4k images you get 128k map.
 
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/color.jpg)
 <br>_color.jpg, 4096x1920. All chunks combined in a single picture used to draw regions. There's also [mask.png](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/mask.png) used to clip the map._

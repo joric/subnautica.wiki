@@ -106,7 +106,7 @@ Also see [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scrip
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/color.jpg)
 <br>_color.jpg, 4096x1920. A resized Capture V2 in jpg, used to draw regions. There's also small [mask.png](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/mask.png) used to clip the large map._
 
-Speaking of chunks and grids, there are like two grids, the base grid is 12800 units, and the second one is 25600 units. But the chunks are irregular, so grid doesn't mean too much, chunks may be any size so the visibility criteria does not depend on grid. You can choose chunk size arbitrarily, I chose 9375 units because 9375*32 is 300k units and that covers the entire map.
+Speaking of chunks and grids, there are two grids: one with 12800-unit cells and another with 25600-unit cells. However, the chunks are irregular, so the grid is mostly irrelevant. Chunks can be any size, and visibility does not depend on the grid. You can choose the chunk size arbitrarily; I chose 9375 units because 9,375 x 32 = 300,000 units, which covers the map nicely.
 
 After you got all the chunks in png, merge them with `vips arrayjoin`, apply the mask and export tiles with `vips dzsave`:
 

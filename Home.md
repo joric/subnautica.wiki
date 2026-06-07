@@ -72,6 +72,13 @@ Then you create a `SceneCapture2D` capture class and RT with `CreateRenderTarget
 Then move the actor and call `ExportRenderTarget` to save the tile.
 The problem is that streaming is slow and you have to move the streaming agent and wait to load the chunks.
 
+Some areas lack details at frist but you can snap them with different camera height without affecting the rest of the set.
+Here are some individual chunks I tried to capture first, note the wrong camera angle.
+
+lifepod | planetary | turbine
+---|---|---
+![lifepod](https://github.com/user-attachments/assets/50caf09e-7441-4cc3-90c9-8221d498f3a7)|![planetary](https://github.com/user-attachments/assets/82d910ee-b20e-4978-953b-7c34c69b16f8)|![turbine](https://github.com/user-attachments/assets/d71a1430-92b1-407f-b93c-b002335d41fe)
+
 * Used `r.TonemapperGamma 10` to boost the brightness (may need `r.EyeAdaptationQuality 0`).
 * `wp.Runtime.OverrideRuntimeSpatialHashLoadingRange -grid=0 -range=500000` supposedly forces chunk loading.
 * Try capturing at Epic graphics settings. The picture changes a LOT (remove vignetting with `CaptureSource = 3`).
@@ -82,13 +89,6 @@ The problem is that streaming is slow and you have to move the streaming agent a
 
 ![](https://github.com/user-attachments/assets/96a5ce28-1e16-449b-85d1-f6dc83f7a5eb)
 <br>_`wp.Runtime.ToggleDrawRuntimeHash2D` console command shows active streaming sources._
-
-Some areas lack details at frist but you can snap them with different camera height without affecting the rest of the set.
-Here are some individual chunks I tried to capture first, note the wrong camera angle.
-
-lifepod | planetary | turbine
----|---|---
-![lifepod](https://github.com/user-attachments/assets/50caf09e-7441-4cc3-90c9-8221d498f3a7)|![planetary](https://github.com/user-attachments/assets/82d910ee-b20e-4978-953b-7c34c69b16f8)|![turbine](https://github.com/user-attachments/assets/d71a1430-92b1-407f-b93c-b002335d41fe)
 
 Speaking of chunks and grids, the base landscape grid size is 12800 units, however, the geometry cells are hierarchical and can be any size, so the grid is mostly irrelevant. You can choose the chunk size arbitrarily, I chose 9375 units because 9,375 x 32 = 300,000 units, which covers the map nicely (I wanted to maximize effective resolution), and with 4k images you get 128k map.
 

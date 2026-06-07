@@ -118,7 +118,8 @@ vips dzsave masked.v %dstdir% --layout google --tile-size 512 --suffix .webp[Q=7
 ```
 
 * More on stacking and tiling large images here: https://github.com/joric/subnautica2_tileset/wiki
-* UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688
+
+UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688
 
 ### Regions
 

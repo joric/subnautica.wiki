@@ -71,8 +71,6 @@ Then you create a `SceneCapture2D` capture class and RT with `CreateRenderTarget
 Then move the actor and call `ExportRenderTarget` to save the tile.
 The problem is that streaming is slow and you have to move the streaming agent and wait to load the chunks.
 
-UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688
-
 **Example snapshots**
 
 lifepod | planetary | turbine
@@ -120,6 +118,7 @@ vips dzsave masked.v %dstdir% --layout google --tile-size 512 --suffix .webp[Q=7
 ```
 
 * More on stacking and tiling large images here: https://github.com/joric/subnautica2_tileset/wiki
+* UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688
 
 ### Regions
 

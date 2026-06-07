@@ -85,9 +85,10 @@ See [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scripts/ue
 * To disable shadows, use `r.Shadow.Virtual.Enable 0`, `r.Shadow.DistanceScale 0.001` in low settings.
 * To disable ocean: `FindFirstOf("WaterBodyOceanComponent").SetHiddenInGame(bHide, true)`.
 * To disable fog: `FindFirstOf("ExponentialHeightFogComponent").SetHiddenInGame(bHide, true)`.
+* Use `wp.Runtime.ToggleDrawRuntimeHash2D` to show capture sources (first one is player, 2-nd one is capture agent).
 
 ![](https://github.com/user-attachments/assets/96a5ce28-1e16-449b-85d1-f6dc83f7a5eb)
-<br/>`wp.Runtime.ToggleDrawRuntimeHash2D` shows 2 capture sources (first one is player).
+<br>Use `wp.Runtime.ToggleDrawRuntimeHash2D` to show capture process.
 
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/color.jpg)
 <br>_color.jpg, 4096x1920. A resized Capture V2 in jpg, used to draw regions. There's also small [mask.png](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/mask.png) used to clip the large map._

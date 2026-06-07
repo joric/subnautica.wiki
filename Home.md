@@ -88,7 +88,7 @@ lifepod | planetary | turbine
 * Use `wp.Runtime.ToggleDrawRuntimeHash2D` to show capture sources (first one is player, 2-nd one is capture agent).
 
 ![](https://github.com/user-attachments/assets/96a5ce28-1e16-449b-85d1-f6dc83f7a5eb)
-<br>_Use `wp.Runtime.ToggleDrawRuntimeHash2D` console command to show capture process. Shows all active streaming sources._
+<br>_`wp.Runtime.ToggleDrawRuntimeHash2D` console command shows active streaming sources._
 
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/color.jpg)
 <br>_color.jpg, 4096x1920. A resized Capture V2 in jpg, used to draw regions. There's also small [mask.png](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/mask.png) used to clip the large map._

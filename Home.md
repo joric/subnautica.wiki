@@ -87,9 +87,10 @@ Some chunks lack details but you can snap them with different camera height with
 lifepod | planetary | turbine
 ---|---|---
 ![lifepod](https://github.com/user-attachments/assets/50caf09e-7441-4cc3-90c9-8221d498f3a7)|![planetary](https://github.com/user-attachments/assets/82d910ee-b20e-4978-953b-7c34c69b16f8)|![turbine](https://github.com/user-attachments/assets/d71a1430-92b1-407f-b93c-b002335d41fe)
+<br>_Individual chunks I tried to capture first, note the wrong camera angle._
 
 ![](https://github.com/user-attachments/assets/96a5ce28-1e16-449b-85d1-f6dc83f7a5eb)
-<br>Use `wp.Runtime.ToggleDrawRuntimeHash2D` console command to show capture process.
+<br>_Use `wp.Runtime.ToggleDrawRuntimeHash2D` console command to show capture process._
 
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/color.jpg)
 <br>_color.jpg, 4096x1920. A resized Capture V2 in jpg, used to draw regions. There's also small [mask.png](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/mask.png) used to clip the large map._

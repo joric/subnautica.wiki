@@ -90,7 +90,7 @@ lifepod | planetary | turbine
 ![](https://github.com/user-attachments/assets/96a5ce28-1e16-449b-85d1-f6dc83f7a5eb)
 <br>_`wp.Runtime.ToggleDrawRuntimeHash2D` console command shows active streaming sources._
 
-Speaking of chunks and grids, the base grid size is 12800 units, however, the chunks (or, rather, world partition cells) are hierarchical and can be any size, so the grid is mostly irrelevant. You can choose the chunk size arbitrarily, I chose 9375 units because 9,375 x 32 = 300,000 units, which covers the map nicely. It's 128k with 4k images and could be 256k with 8k images.
+Speaking of chunks and grids, the base landscape grid size is 12800 units, however, the geometry cells are hierarchical and can be any size, so the grid is mostly irrelevant. You can choose the chunk size arbitrarily, I chose 9375 units because 9,375 x 32 = 300,000 units, which covers the map nicely (I wanted to maximize effective resolution). It's 128k map with 4096p images per chunk.
 
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/color.jpg)
 <br>_color.jpg, 4096x1920. All chunks combined in a single picture used to draw regions. There's also [mask.png](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/mask.png) used to clip the map._

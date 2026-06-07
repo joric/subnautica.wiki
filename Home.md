@@ -88,7 +88,7 @@ See [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scripts/ue
 * Use `wp.Runtime.ToggleDrawRuntimeHash2D` to show capture sources (first one is player, 2-nd one is capture agent).
 
 ![](https://github.com/user-attachments/assets/96a5ce28-1e16-449b-85d1-f6dc83f7a5eb)
-<br>Use `wp.Runtime.ToggleDrawRuntimeHash2D` to show capture process.
+<br>Use `wp.Runtime.ToggleDrawRuntimeHash2D` console command to show capture process.
 
 Speaking of chunks and grids, the base grid size is 12800 units, however, the chunks (or, rather, world partition cells) are hierarchical and can be any size, so the grid is mostly irrelevant. You can choose the chunk size arbitrarily, I chose 9375 units because 9,375 x 32 = 300,000 units, which covers the map nicely. It's 128k with 4k images and could be 256k with 8k images.
 

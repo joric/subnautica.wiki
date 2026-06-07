@@ -69,7 +69,7 @@ There are two ways to capture tileset images in UE5, `HighResShot` from console,
 TL;DR: you use `r.Fog 0` to disable fog, `r.Water.WaterMesh.Enabled 0` in console to disable water.
 Then you create a `SceneCapture2D` capture class and RT with `CreateRenderTarget2D`. 
 Then move the actor and call `ExportRenderTarget` to save the tile.
-The problem is that streaming is slow and you have to move the pawn along with the capture class to load chunks.
+The problem is that streaming is slow and you have to move the streaming agent and wait to load the chunks.
 
 * Use `r.TonemapperGamma 10` to boost the brightness (may need `r.EyeAdaptationQuality 0`).
 * `wp.Runtime.OverrideRuntimeSpatialHashLoadingRange -grid=0 -range=500000` supposedly forces chunk loading.

@@ -60,7 +60,7 @@ Note that some tilesets need EPSG3857 to load, and LatLng is non-uniform, see [p
 
 ### Tileset
 
-I used tile capture for Unity games (see https://github.com/joric/windlands/wiki/) but not in UE, so it's still in progress.
+I wrote tile capture for Unity games (see https://github.com/joric/windlands/wiki/) but not in UE, so this is new.
 
 There are two ways to capture tileset images in UE5, `HighResShot` from console, and `ExportRenderTarget` API (better).
 

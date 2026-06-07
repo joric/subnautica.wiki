@@ -91,7 +91,7 @@ lifepod | planetary | turbine
 _Individual chunks I tried to capture first, note the wrong camera angle._
 
 ![](https://github.com/user-attachments/assets/96a5ce28-1e16-449b-85d1-f6dc83f7a5eb)
-<br>_Use `wp.Runtime.ToggleDrawRuntimeHash2D` console command to show capture process._
+<br>_Use `wp.Runtime.ToggleDrawRuntimeHash2D` console command to show capture process. Shows all active streaming sources._
 
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/color.jpg)
 <br>_color.jpg, 4096x1920. A resized Capture V2 in jpg, used to draw regions. There's also small [mask.png](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/mask.png) used to clip the large map._

@@ -64,7 +64,7 @@ I wrote tile capture for Unity games (see https://github.com/joric/windlands/wik
 
 There are two ways to capture tileset images in UE5, `HighResShot` from console, and `ExportRenderTarget` API (better).
 
-* Script: https://github.com/joric/subnautica/tree/main/scripts/ue4ss/Mods/SubTools/Scripts/TileCaptureRT.lua
+* Script in question: [TileCaptureRT.lua](https://github.com/joric/subnautica/tree/main/scripts/ue4ss/Mods/SubTools/Scripts/TileCaptureRT.lua) (Ctrl+F to capture, Ctrl+R to reload after editng).
 * Also see [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scripts/ue4ss/Mods/SubTools/Scripts/ToggleEffects.lua) (Press Alt+E to toggle). This is where I tried to fix the lighting (unused now).
 
 TL;DR: you use `r.Fog 0` to disable fog, `r.Water.WaterMesh.Enabled 0` in console to disable water.

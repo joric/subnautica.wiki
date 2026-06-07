@@ -86,9 +86,8 @@ See [ToggleEffects.lua](https://github.com/joric/subnautica/blob/main/scripts/ue
 * To disable ocean: `FindFirstOf("WaterBodyOceanComponent").SetHiddenInGame(bHide, true)`.
 * To disable fog: `FindFirstOf("ExponentialHeightFogComponent").SetHiddenInGame(bHide, true)`.
 
-You can watch capture in progress, `wp.Runtime.ToggleDrawRuntimeHash2D` shows 2 capture sources (first one is player).
-
-<img width="359" height="354" alt="image" src="https://github.com/user-attachments/assets/96a5ce28-1e16-449b-85d1-f6dc83f7a5eb" />
+![](https://github.com/user-attachments/assets/96a5ce28-1e16-449b-85d1-f6dc83f7a5eb)
+<br/>`wp.Runtime.ToggleDrawRuntimeHash2D` shows 2 capture sources (first one is player).
 
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/color.jpg)
 <br>_color.jpg, 4096x1920. A resized Capture V2 in jpg, used to draw regions. There's also small [mask.png](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/mask.png) used to clip the large map._

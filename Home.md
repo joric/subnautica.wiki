@@ -90,6 +90,8 @@ lifepod | planetary | turbine
 ![](https://github.com/user-attachments/assets/96a5ce28-1e16-449b-85d1-f6dc83f7a5eb)
 <br>_`wp.Runtime.ToggleDrawRuntimeHash2D` console command shows active streaming sources._
 
+it's hard to tell which commands can work from UE4SS script and which you have to enter manually, so check if commands really do something. Different security model, I guess.
+
 Speaking of chunks and grids, the base landscape grid size is 12800 units, however, the geometry cells are hierarchical and can be any size, so the grid is mostly irrelevant. You can choose the chunk size arbitrarily, I chose 9375 units because 9,375 x 32 = 300,000 units, which covers the map nicely (I wanted to maximize effective resolution), and with 4k images you get 128k map.
 
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/color.jpg)

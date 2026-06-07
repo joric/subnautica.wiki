@@ -71,15 +71,17 @@ Then you create a `SceneCapture2D` capture class and RT with `CreateRenderTarget
 Then move the actor and call `ExportRenderTarget` to save the tile.
 The problem is that streaming is slow and you have to move the streaming agent and wait to load the chunks.
 
-* Use `r.TonemapperGamma 10` to boost the brightness (may need `r.EyeAdaptationQuality 0`).
-* `wp.Runtime.OverrideRuntimeSpatialHashLoadingRange -grid=0 -range=500000` supposedly forces chunk loading.
-* `wp.Runtime.ToggleDrawRuntimeHash2D` to debug chunk loading
-
 UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688
+
+**Example snapshots**
 
 lifepod | planetary | turbine
 ---|---|---
 ![lifepod](https://github.com/user-attachments/assets/50caf09e-7441-4cc3-90c9-8221d498f3a7)|![planetary](https://github.com/user-attachments/assets/82d910ee-b20e-4978-953b-7c34c69b16f8)|![turbine](https://github.com/user-attachments/assets/d71a1430-92b1-407f-b93c-b002335d41fe)
+
+* Use `r.TonemapperGamma 10` to boost the brightness (may need `r.EyeAdaptationQuality 0`).
+* `wp.Runtime.OverrideRuntimeSpatialHashLoadingRange -grid=0 -range=500000` supposedly forces chunk loading.
+* `wp.Runtime.ToggleDrawRuntimeHash2D` to debug chunk loading
 
 Also, try capturing at Epic graphics settings. The picture changes a LOT (you can remove vignetting with `CaptureSource = 3`).
 

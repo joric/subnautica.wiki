@@ -165,9 +165,9 @@ The exact boundaries are kind of fake, but the placement and names are based on 
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/regions.png)
 <br>_regions.png, 4096x1920. Based on region map by /u/in-need-of-funds. This file is not in the game resources, it's hand-drawn._
 
-After running `make_regions.py` and loading traced `regions.json` into [mapshaper.org](https://mapshaper.org/), simplify it to about 10%. Then open its internal console and clean it up with `-clean` and `-explode`. Use `-buffer -2` to contract the polygons inward for thicker boundaries (optional, with a better renderer you could draw inset lines but Maptalks does not support that at the moment). 
+After running `make_regions.py` and loading traced `regions.json` into [mapshaper.org](https://mapshaper.org/), simplify it to about 10%. Then open its internal console and clean it up with `-clean` and `-explode`. Use `-buffer -2` to contract the polygons inward for thicker boundaries (optional, you could draw inset lines and use TopoJSON, but Maptalks does not support that at the moment). 
 
-Use the selection tool to select each polygon one by one, press "Keep", and export to GeoJSON. Colors and names are assigned at runtime by hit-testing (or by colormatching). The region markers are fake as well, their placement is arbitrary (e.g. at weighted centroids). TopoJSON could be smaller (it doesn't duplicate edge segments) but it's not currently supported.
+Use the selection tool to select each polygon one by one, press "Keep", and export to GeoJSON. Colors and names are assigned at runtime by hit-testing (or by colormatching). The region markers are fake as well, their placement is arbitrary (e.g. at weighted centroids).
 
 This pipeline is currently fully scripted, use `npm install -g mapshaper` to install CLI tool. Files in question:
 

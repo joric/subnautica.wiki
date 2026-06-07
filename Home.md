@@ -72,7 +72,7 @@ Then you create a `SceneCapture2D` capture class and RT with `CreateRenderTarget
 Then move the actor and call `ExportRenderTarget` to save the tile.
 The problem is that streaming is slow and you have to move the streaming agent and wait to load the chunks.
 
-Some areas lack details at frist but you can snap them with different camera height without affecting the rest of the set.
+Some areas lack details at first but you can snap them with different camera height without affecting the rest of the set.
 Here are some individual chunks I tried to capture first, note the wrong camera angle.
 
 lifepod | planetary | turbine

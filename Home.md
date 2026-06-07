@@ -107,7 +107,9 @@ vips dzsave masked.v %dstdir% --layout google --tile-size 512 --suffix .webp[Q=7
 ```
 
 * More on stacking and tiling large images here: https://github.com/joric/subnautica2_tileset/wiki
-* UE4SS Discord, https://discord.com/channels/1148976194050605066/1148977145171943587/1505041999399489688
+
+Regarding height maps, capture object doesn't seem to capture depth information no matter the mode. Using a custom shader would probably require a BP mod. There are "LandscapeComponent" objects in those _generated_ umaps, and "HeightmapTexture" bitmaps, but FModel doesn't seem to export those along with json.
+
 * If you have questions or know how to load geometry reliably, or how to capture depth, write me at the [issues](https://github.com/joric/subnautica/issues) section.
 
 ### Regions

@@ -73,6 +73,11 @@ Then move the actor and call `ExportRenderTarget` to save the tile.
 The problem is that streaming is slow and you have to move the streaming agent and wait to load the chunks.
 
 Some chunks lack details but you can snap them with different camera height without affecting the rest of the set.
+Here are some individual chunks I tried to capture first, note the wrong camera angle.
+
+lifepod | planetary | turbine
+---|---|---
+![lifepod](https://github.com/user-attachments/assets/50caf09e-7441-4cc3-90c9-8221d498f3a7)|![planetary](https://github.com/user-attachments/assets/82d910ee-b20e-4978-953b-7c34c69b16f8)|![turbine](https://github.com/user-attachments/assets/d71a1430-92b1-407f-b93c-b002335d41fe)
 
 * Use `r.TonemapperGamma 10` to boost the brightness (may need `r.EyeAdaptationQuality 0`).
 * `wp.Runtime.OverrideRuntimeSpatialHashLoadingRange -grid=0 -range=500000` supposedly forces chunk loading.
@@ -81,12 +86,6 @@ Some chunks lack details but you can snap them with different camera height with
 * To disable ocean: `FindFirstOf("WaterBodyOceanComponent").SetHiddenInGame(bHide, true)`.
 * To disable fog: `FindFirstOf("ExponentialHeightFogComponent").SetHiddenInGame(bHide, true)`.
 * Use `wp.Runtime.ToggleDrawRuntimeHash2D` to show capture sources (first one is player, 2-nd one is capture agent).
-
-lifepod | planetary | turbine
----|---|---
-![lifepod](https://github.com/user-attachments/assets/50caf09e-7441-4cc3-90c9-8221d498f3a7)|![planetary](https://github.com/user-attachments/assets/82d910ee-b20e-4978-953b-7c34c69b16f8)|![turbine](https://github.com/user-attachments/assets/d71a1430-92b1-407f-b93c-b002335d41fe)
-
-_Individual chunks I tried to capture first, note the wrong camera angle._
 
 ![](https://github.com/user-attachments/assets/96a5ce28-1e16-449b-85d1-f6dc83f7a5eb)
 <br>_Use `wp.Runtime.ToggleDrawRuntimeHash2D` console command to show capture process. Shows all active streaming sources._

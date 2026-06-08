@@ -36,7 +36,7 @@ There is a couple of UE4SS scripts in the scripts directory, install UE4SS, put 
 * Use Console Commands mod to spawn items: https://www.nexusmods.com/subnautica2/mods/41 (`summon` doesn't work).
 * Use FreeCamera noclip mod: https://www.nexusmods.com/subnautica2/mods/26 (Backspace to fly, Ctrl+F1 to teleport).
 
-Besides the blocked debug console issue, `toggledebugcamera` prints "this command is disabled in the build". After toggling in code the camera appears locked. My debug camera mod still can teleport you to cursor but you can't fly or steer. Old noclip mods don't work for some reason too, `PlayerController.Pawn:SetActorEnableCollision(false)` doesn't seem to affect collisions. 
+Besides the blocked debug console issue, `toggledebugcamera` prints "this command is disabled in the build". After toggling in code the camera appears locked. My debug camera mod can teleport to cursor but you can't fly or steer. Old noclip mods don't work for some reason too, `PlayerController.Pawn:SetActorEnableCollision(false)` doesn't seem to affect collisions. 
 
 ### UE4SS
 

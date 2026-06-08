@@ -174,7 +174,7 @@ The Biomes Color map could hint at the map size (about 20x20 km with only about 
 
 ### Heightmaps
 
-Regarding height maps, capture object doesn't seem to capture depth information no matter the mode, it always captures color. Using a custom shader would probably require a BP mod.
+Regarding height maps, capture object doesn't seem to capture depth information no matter the mode (cap.CaptureSource = 7 supposed to be SceneDepth), it always captures color. Using a custom shader would probably require a BP mod.
 
 There are "LandscapeComponent" objects in `_generated_` umaps, and "HeightmapTexture" bitmaps, FModel can export texture in the context menu, [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki) 0.1.7, also supports them now (use `-f png` flag for umap resources).
 

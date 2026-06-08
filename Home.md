@@ -140,11 +140,10 @@ The exact boundaries are kind of fake, but the placement and names are based on 
 
 After running `make_regions.py`, load raw `regions.json` into [mapshaper.org](https://mapshaper.org/), and simplify it to about 10%. Then open its internal console and clean it up with `-clean` and `-explode`. Use `-buffer -2` to contract the polygons inward for thicker boundaries (optional, you could draw inset lines and use TopoJSON, but Maptalks does not support that at the moment). Use the selection tool to select each polygon one by one, press "Keep", and export to GeoJSON.
 
-This pipeline is currently fully scripted, use `npm install -g mapshaper` to install CLI tool. Files in question:
+This pipeline is currently fully scripted, use `npm install -g mapshaper` to install CLI tool. Scripts in question:
 
 * https://github.com/joric/subnautica/blob/main/scripts/make_regions.cmd
 * https://github.com/joric/subnautica/blob/main/scripts/make_regions.py
-* https://github.com/joric/subnautica/blob/main/scripts/regions.png
 
 The result is something like that: https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/data/regions.json
 

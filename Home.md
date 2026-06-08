@@ -109,36 +109,9 @@ vips dzsave masked.v %dstdir% --layout google --tile-size 512 --suffix .webp[Q=7
 * More on stacking and tiling large images here: https://github.com/joric/subnautica2_tileset/wiki
 * If you have questions or know how to load geometry reliably, or how to capture depth, write me at the [issues](https://github.com/joric/subnautica/issues) section.
 
-#### Heightmaps
-
-Regarding height maps, capture object doesn't seem to capture depth information no matter the mode, it always captures color. Using a custom shader would probably require a BP mod.
-
-There are "LandscapeComponent" objects in `_generated_` umaps, and "HeightmapTexture" bitmaps, FModel can export texture in the context menu, newest [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki), also supports that now (`cue4parse %opt% -p Subnautica2/Content/Maps/Main/L_Main/_Generated_/*.umap -f png`).
-
-Namely, `5HUK19OPVGUW36MF6O7SXPENX.umap` contains has a 1024x1024 `L_Main_MainGrid_L1_X-22_Y34_Z-2T_LandscapeStreamingProxy_40BMEGHX6CNFLQZE2TM1YMD4N_254_1_7_0_BaseColor` texture. There are BaseColor, MRS (Metal-Roughness-Specular), and Normal texture types. You can try stitching them with PIL if you figure out the ordering, but it looks like there are some misses (I got only about 38 different chunks there, 115 images total), probably parser issue.
-
-![](https://github.com/user-attachments/assets/79a60261-49a9-450a-9c72-cfbee2d5d3f8)
-
 ### Regions
 
 They are defined poorly. The best looking result would be (I guess) to render heatmaps of biome tags and zone markers, then overpaint a 8-32k region map in Photoshop, then autotrace it for TopoJSON, see https://github.com/joric/stalker/wiki#regions
-
-#### Virtual Textures
-
-There are three large streaming textures, similar to stalker 2 UDIM texture, all 1.2gb in DXT5, 16k textures: 
-
-* `SVT_Landscape_Biomes_Color.uasset` (looks like biome mask)
-* `SVT_Landscape_Main_Color.uasset` (just gaussian noise)
-* `SVT_Landscape_SparsePlains.uasset` (just noise with a hole in the middle)
-
-FModel can't open them because of `multiple pixelformats/colortypes in a single virtual image is not supported`.
-Preliminary patch: [rvt.patch](https://gist.github.com/joric/2a4d4ada2317cdd1d60eff8320aa28fa). Or you can simply replace `throw` with `contunue` to skip normals/speculars. The textures don't look like much (they are mostly gaussian noise, if I saved them right), and they all are only 16k (16384x16384 pixels), and the region is tiny so they look really pixelated on a map scale, borderline unusable.
-
-Biomes_Color | Main_Color | Sparse_Plains
----|---|---
-![Biomes_Color_r](https://github.com/user-attachments/assets/a96e5808-6369-4f5b-a5db-3ea82965fd50) | ![Main_Color_r](https://github.com/user-attachments/assets/e9338b0e-68fd-4b46-9cd0-1851b84c8fa4) | ![Sparse_Plains_r](https://github.com/user-attachments/assets/4112c5ea-1f0f-4fe9-803b-908c9590fdf9)
-
-The Biomes Color map could hint at the map size (about 20x20 km with only about 3x1.5 km actually used), but it's too wiggly for a vector map. These textures are an exemplary waste of space, they take about 4Gb of the 17Gb release build.
 
 #### Biomes
 
@@ -181,6 +154,35 @@ The result is something like that: https://raw.githubusercontent.com/joric/subna
 * https://wikily.gg/subnautica-2/maps/ - datamined regions, made from weighted region boxes (kind of low res still).
 * https://game8.co/games/Subnautica-2/archives/599258 - schematic map, [3558x3558 jpg image](https://assets.game8.jp/uploads/TAy7jfeXHBT5GjhYEc2nVaUkrK2ufT.jpg).
 * https://steamcommunity.com/sharedfiles/filedetails/?id=3731278931 - another hand-drawn region map.
+
+### Textures
+
+#### Virtual Textures
+
+There are three large streaming textures, similar to stalker 2 UDIM texture, all 1.2gb in DXT5, 16k textures: 
+
+* `SVT_Landscape_Biomes_Color.uasset` (looks like biome mask)
+* `SVT_Landscape_Main_Color.uasset` (just gaussian noise)
+* `SVT_Landscape_SparsePlains.uasset` (just noise with a hole in the middle)
+
+FModel can't open them because of `multiple pixelformats/colortypes in a single virtual image is not supported`.
+Preliminary patch: [rvt.patch](https://gist.github.com/joric/2a4d4ada2317cdd1d60eff8320aa28fa). Or you can simply replace `throw` with `contunue` to skip normals/speculars. The textures don't look like much (they are mostly gaussian noise, if I saved them right), and they all are only 16k (16384x16384 pixels), and the region is tiny so they look really pixelated on a map scale, borderline unusable.
+
+Biomes_Color | Main_Color | Sparse_Plains
+---|---|---
+![Biomes_Color_r](https://github.com/user-attachments/assets/a96e5808-6369-4f5b-a5db-3ea82965fd50) | ![Main_Color_r](https://github.com/user-attachments/assets/e9338b0e-68fd-4b46-9cd0-1851b84c8fa4) | ![Sparse_Plains_r](https://github.com/user-attachments/assets/4112c5ea-1f0f-4fe9-803b-908c9590fdf9)
+
+The Biomes Color map could hint at the map size (about 20x20 km with only about 3x1.5 km actually used), but it's too wiggly for a vector map. These textures are an exemplary waste of space, they take about 4Gb of the 17Gb release build.
+
+#### Heightmaps
+
+Regarding height maps, capture object doesn't seem to capture depth information no matter the mode, it always captures color. Using a custom shader would probably require a BP mod.
+
+There are "LandscapeComponent" objects in `_generated_` umaps, and "HeightmapTexture" bitmaps, FModel can export texture in the context menu, newest [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki), also supports that now (`cue4parse %opt% -p Subnautica2/Content/Maps/Main/L_Main/_Generated_/*.umap -f png`).
+
+Namely, `5HUK19OPVGUW36MF6O7SXPENX.umap` contains has a 1024x1024 `L_Main_MainGrid_L1_X-22_Y34_Z-2T_LandscapeStreamingProxy_40BMEGHX6CNFLQZE2TM1YMD4N_254_1_7_0_BaseColor` texture. There are BaseColor, MRS (Metal-Roughness-Specular), and Normal texture types. You can try stitching them with PIL if you figure out the ordering, but it looks like there are some misses (I got only about 38 different chunks there, 115 images total), probably parser issue.
+
+![](https://github.com/user-attachments/assets/79a60261-49a9-450a-9c72-cfbee2d5d3f8)
 
 ### Tree
 

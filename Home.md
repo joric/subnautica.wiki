@@ -36,7 +36,7 @@ There is a couple of UE4SS scripts in the scripts directory, install UE4SS, put 
 * `TeleportMod.lua` - teleports where you aim (same as `teleport` but ignores path finding). Press Alt+LMB to teleport.
 * Also adds `XTeleportTo` console command, you cand copy the coordinates from the crosshair icon (`warp` doesn't work).
 * Use Console Commands mod to spawn items: https://www.nexusmods.com/subnautica2/mods/41 (`summon` doesn't work).
-* Use FreeCamera noclip: https://www.nexusmods.com/subnautica2/mods/26 (Backspace to fly, Ctrl+F1 to teleport).
+* Use FreeCamera noclip mod: https://www.nexusmods.com/subnautica2/mods/26 (Backspace to fly, Ctrl+F1 to teleport).
 
 ### UE4SS
 

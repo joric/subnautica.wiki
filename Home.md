@@ -28,6 +28,8 @@ Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to b
 
 ## Cheats
 
+Besides the blocked debug console issue, `toggledebugcamera` prints "this command is disabled in the build". After toggling in code the camera appears locked. My debug camera mod still can teleport you to cursor but you can't fly or steer. Noclip mods don't work for some reason too, `PlayerController.Pawn:SetActorEnableCollision(false)` doesn't seem to affect collisions. 
+
 There is a couple of UE4SS scripts in the scripts directory, install UE4SS, put scripts there.
 
 * `SpeedMod.lua` - uses `slomo x` console command. Press X to toggle games speed (1x <-> 8x).
@@ -40,9 +42,7 @@ There is a couple of UE4SS scripts in the scripts directory, install UE4SS, put 
 
 Install ue4ss to peek object ID and to dump usmap. See https://github.com/joric/SupraTools/wiki how to install ue4ss.
 
-Besides the blocked debug console issue, `toggledebugcamera` prints "this command is disabled in the build". After toggling in code the camera appears locked. My debug camera mod still can teleport you to cursor but you can't fly or steer. Noclip mods don't work for some reason too, `PlayerController.Pawn:SetActorEnableCollision(false)` doesn't seem to affect collisions. 
-
-At the moment, most issues were fixed and merged. Latest UE4SS doesn't need engine version or FText constructor now.
+At the moment, most old issues were fixed and merged. Latest UE4SS doesn't need engine version or FText constructor now.
 
 * FText support is now in the core: https://github.com/UE4SS-RE/RE-UE4SS/pull/1139
 * Version detection for 5.6 was merged: https://github.com/UE4SS-RE/RE-UE4SS/pull/1253

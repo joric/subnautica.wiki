@@ -171,7 +171,7 @@ Biomes_Color | Main_Color | Sparse_Plains
 
 The textures don't look like much (they are mostly gaussian noise, if I saved them right), and they all are only 16k (16384x16384 pixels), and the region is tiny so they look really pixelated on a map scale, borderline unusable.
 
-The Biomes Color map could hint at the map size (about 20x20 km with only about 3x1.5 km actually used), but it's too patchy for a vector map. These textures are an exemplary waste of space, they take about 4Gb of the 17Gb release build.
+The Biomes Color map could hint at the map size (about 20x20 km with only about 3x1.5 km actually used), but it's too grainy for the vector map. These textures are an exemplary waste of space, they take about 4Gb of the 17Gb release build.
 
 ### Heightmaps
 

@@ -155,9 +155,7 @@ The result is something like that: https://raw.githubusercontent.com/joric/subna
 * https://game8.co/games/Subnautica-2/archives/599258 - schematic map, [3558x3558 jpg image](https://assets.game8.jp/uploads/TAy7jfeXHBT5GjhYEc2nVaUkrK2ufT.jpg).
 * https://steamcommunity.com/sharedfiles/filedetails/?id=3731278931 - another hand-drawn region map.
 
-### Textures
-
-#### Virtual Textures
+### Virtual Textures
 
 There are three large streaming textures, similar to stalker 2 UDIM texture, all 1.2gb in DXT5, 16k textures: 
 
@@ -174,7 +172,7 @@ Biomes_Color | Main_Color | Sparse_Plains
 
 The Biomes Color map could hint at the map size (about 20x20 km with only about 3x1.5 km actually used), but it's too wiggly for a vector map. These textures are an exemplary waste of space, they take about 4Gb of the 17Gb release build.
 
-#### Heightmaps
+### Heightmaps
 
 Regarding height maps, capture object doesn't seem to capture depth information no matter the mode, it always captures color. Using a custom shader would probably require a BP mod.
 

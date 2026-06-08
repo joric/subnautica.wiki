@@ -109,7 +109,7 @@ vips dzsave masked.v %dstdir% --layout google --tile-size 512 --suffix .webp[Q=7
 * More on stacking and tiling large images here: https://github.com/joric/subnautica2_tileset/wiki
 * If you have questions or know how to load geometry reliably, or how to capture depth, write me at the [issues](https://github.com/joric/subnautica/issues) section.
 
-Regarding height maps, capture object doesn't seem to capture depth information no matter the mode, it always captures color. Using a custom shader would probably require a BP mod. Also there are "LandscapeComponent" objects in those `_generated_` umaps, and "HeightmapTexture" bitmaps, but FModel doesn't seem to export those along with json (you can use export texture in the context menu, I didn't implement that in [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki), but there are bitmaps in those umap files too).
+Regarding height maps, capture object doesn't seem to capture depth information no matter the mode, it always captures color. Using a custom shader would probably require a BP mod. Also there are "LandscapeComponent" objects in those `_generated_` umaps, and "HeightmapTexture" bitmaps, FModel can export texture in the context menu, newest [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki), also supports that now (`cue4parse %opt% -p Subnautica2/Content/Maps/Main/L_Main/_Generated_/*.umap -f png`).
 
 ### Regions
 

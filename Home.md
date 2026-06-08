@@ -28,8 +28,6 @@ Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to b
 
 ## Cheats
 
-Besides the blocked debug console issue, `toggledebugcamera` prints "this command is disabled in the build". After toggling in code the camera appears locked. My debug camera mod still can teleport you to cursor but you can't fly or steer. Noclip mods don't work for some reason too, `PlayerController.Pawn:SetActorEnableCollision(false)` doesn't seem to affect collisions. 
-
 There is a couple of UE4SS scripts in the scripts directory, install UE4SS, put scripts there.
 
 * `SpeedMod.lua` - uses `slomo x` console command. Press X to toggle games speed (1x <-> 8x).
@@ -37,6 +35,8 @@ There is a couple of UE4SS scripts in the scripts directory, install UE4SS, put 
 * Also adds `XTeleportTo` console command, you cand copy the coordinates from the crosshair icon (`warp` doesn't work).
 * Use Console Commands mod to spawn items: https://www.nexusmods.com/subnautica2/mods/41 (`summon` doesn't work).
 * Use FreeCamera noclip mod: https://www.nexusmods.com/subnautica2/mods/26 (Backspace to fly, Ctrl+F1 to teleport).
+
+Besides the blocked debug console issue, `toggledebugcamera` prints "this command is disabled in the build". After toggling in code the camera appears locked. My debug camera mod still can teleport you to cursor but you can't fly or steer. Noclip mods don't work for some reason too, `PlayerController.Pawn:SetActorEnableCollision(false)` doesn't seem to affect collisions. 
 
 ### UE4SS
 

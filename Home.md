@@ -115,7 +115,7 @@ Regarding height maps, capture object doesn't seem to capture depth information 
 
 There are "LandscapeComponent" objects in `_generated_` umaps, and "HeightmapTexture" bitmaps, FModel can export texture in the context menu, newest [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki), also supports that now (`cue4parse %opt% -p Subnautica2/Content/Maps/Main/L_Main/_Generated_/*.umap -f png`).
 
-Namely, `5HUK19OPVGUW36MF6O7SXPENX.umap` contains has a 1024x1024 `L_Main_MainGrid_L1_X-22_Y34_Z-2T_LandscapeStreamingProxy_40BMEGHX6CNFLQZE2TM1YMD4N_254_1_7_0_BaseColor` texture. You can try stitching them with PIL if you figure out the ordering, but it looks like there are some misses, probably CUE4Parse issue.
+Namely, `5HUK19OPVGUW36MF6O7SXPENX.umap` contains has a 1024x1024 `L_Main_MainGrid_L1_X-22_Y34_Z-2T_LandscapeStreamingProxy_40BMEGHX6CNFLQZE2TM1YMD4N_254_1_7_0_BaseColor` texture. You can try stitching them with PIL if you figure out the ordering, but it looks like there are some misses, probably parser issue.
 
 ![](https://github.com/user-attachments/assets/79a60261-49a9-450a-9c72-cfbee2d5d3f8)
 

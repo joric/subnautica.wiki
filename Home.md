@@ -107,7 +107,7 @@ vips dzsave masked.v %dstdir% --layout google --tile-size 512 --suffix .webp[Q=7
 ```
 
 * More on stacking and tiling large images here: https://github.com/joric/subnautica2_tileset/wiki
-* If you have questions or know how to load geometry reliably, or how to capture depth, write me at the [issues](https://github.com/joric/subnautica/issues) section.
+* If you know how to load geometry reliably, or how to capture depth, or have questions - write me at the [issues](https://github.com/joric/subnautica/issues) section.
 
 ### Regions
 

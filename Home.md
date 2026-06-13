@@ -87,7 +87,8 @@ it's hard to tell which commands can work from UE4SS script and which you have t
 * To disable shadows, use `r.Shadow.Virtual.Enable 0`, `r.Shadow.DistanceScale 0.001` in low settings (maybe there's more).
 * To disable ocean: `FindFirstOf("WaterBodyOceanComponent"):SetHiddenInGame(bHide, true)`.
 * To disable fog: `FindFirstOf("ExponentialHeightFogComponent"):SetHiddenInGame(bHide, true)`.
-* Use `wp.Runtime.ToggleDrawRuntimeHash2D` to show capture sources (first one is player, 2-nd one is capture agent).
+
+Used `wp.Runtime.ToggleDrawRuntimeHash2D` to show capture sources (first one is player, 2-nd one is capture agent):
 
 ![](https://github.com/user-attachments/assets/96a5ce28-1e16-449b-85d1-f6dc83f7a5eb)
 <br>_`wp.Runtime.ToggleDrawRuntimeHash2D` console command shows active streaming sources._

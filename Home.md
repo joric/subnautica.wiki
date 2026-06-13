@@ -85,8 +85,8 @@ it's hard to tell which commands can work from UE4SS script and which you have t
 * `wp.Runtime.OverrideRuntimeSpatialHashLoadingRange -grid=0 -range=500000` supposedly forces chunk loading.
 * Try capturing at Epic graphics settings. The picture changes a LOT (remove vignetting with `CaptureSource = 3`).
 * To disable shadows, use `r.Shadow.Virtual.Enable 0`, `r.Shadow.DistanceScale 0.001` in low settings (maybe there's more).
-* To disable ocean: `FindFirstOf("WaterBodyOceanComponent"):SetHiddenInGame(bHide, true)`.
-* To disable fog: `FindFirstOf("ExponentialHeightFogComponent"):SetHiddenInGame(bHide, true)`.
+* To disable ocean in lua: `FindFirstOf("WaterBodyOceanComponent"):SetHiddenInGame(bHide, true)`.
+* To disable fog in lua: `FindFirstOf("ExponentialHeightFogComponent"):SetHiddenInGame(bHide, true)`.
 
 Used `wp.Runtime.ToggleDrawRuntimeHash2D` to show capture sources (first one is player, 2-nd one is capture agent):
 

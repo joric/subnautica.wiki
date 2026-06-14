@@ -150,7 +150,7 @@ The result is something like that: https://raw.githubusercontent.com/joric/subna
 ### Region names
 
 I use original English names from zone boxes. There may be localization issues, 
-because some of them are autotranslated (they are not in the game) but English ids are original, see:
+because some of them are autotranslated (they are not in the game) but the English ids are original, see:
 
 * https://github.com/joric/subnautica/blob/main/scripts/make_regions.py
 * https://github.com/joric/subnautica/blob/main/data/strings.json

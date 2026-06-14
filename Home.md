@@ -147,7 +147,15 @@ This pipeline is currently fully scripted, use `npm install -g mapshaper` to ins
 
 The result is something like that: https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/data/regions.json
 
-**Other region maps**
+### Region names
+
+I use original English names from zone boxes. There may be localization issues, 
+because some of them are autotranslated (they are not in the game) but English ids are original, see:
+
+* https://github.com/joric/subnautica/blob/main/scripts/make_regions.py
+* https://github.com/joric/subnautica/blob/main/data/strings.json
+
+### Region maps
 
 * https://wikily.gg/subnautica-2/maps/ - datamined regions, made from weighted region boxes (kind of low res still).
 * https://game8.co/games/Subnautica-2/archives/599258 - schematic map, [3558x3558 jpg image](https://assets.game8.jp/uploads/TAy7jfeXHBT5GjhYEc2nVaUkrK2ufT.jpg).

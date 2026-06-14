@@ -186,7 +186,7 @@ The Biomes Color map could hint at the map size (about 20x20 km with only about 
 
 Regarding height maps, capture object doesn't seem to capture depth information no matter the mode (cap.CaptureSource = 7 supposed to be SceneDepth), it always captures color. Using a custom shader would probably require a BP mod.
 
-Figures *.umap object actually contain textures! There are `LandscapeComponent` objects in `_Generated_` umaps, and small 64-128p `HeightmapTexture` bitmaps, FModel can export texture in the context menu, [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki) 0.1.7, also supports them now (use `-f png` flag for umap resources).
+Figures *.umap objects actually contain heightmap textures inside! There are `LandscapeComponent` objects in `_Generated_` umaps, and small 64-128p `HeightmapTexture` bitmaps, FModel can export texture in the context menu, [CUE4Parse.CLI](https://github.com/joric/CUE4Parse.CLI/wiki) 0.1.7, also supports them now (use `-f png` flag for umap resources).
 
 Also, there are proxy textures, namely `5HUK19OPVGUW36MF6O7SXPENX.umap` contains `MaterialInstanceConstant` with 1024p `L_Main_MainGrid_L1_X-22_Y34_Z-2T_LandscapeStreamingProxy_40BMEGHX6CNFLQZE2TM1YMD4N_254_1_7_0_BaseColor` texture. There are BaseColor, MRS (Metal-Roughness-Specular), and Normal texture types. You can try stitching them with PIL if you figure out the ordering, but it looks like there are some misses (I got only about 38 different chunks there, 115 images total).
 

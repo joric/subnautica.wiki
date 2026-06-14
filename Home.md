@@ -155,7 +155,7 @@ because some of them are autotranslated (they are not in the game) but English i
 * https://github.com/joric/subnautica/blob/main/scripts/make_regions.py
 * https://github.com/joric/subnautica/blob/main/data/strings.json
 
-Write me to the issues section if you want to change translations.
+Write me to the issues section if you want to change translation.
 
 ### Region maps
 

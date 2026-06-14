@@ -136,7 +136,7 @@ I used a map from reddit to draw /regions onto a 4096p image and vectorize it (b
 The exact boundaries are kind of fake, but the placement and names are based on UWEBoxWorldZone volumes, which are real.
 
 ![](https://raw.githubusercontent.com/joric/subnautica/refs/heads/main/scripts/regions.png)
-<br>_regions.png, 4096x1920. Based on region map by /u/in-need-of-funds. This file is not in the game resources, it's hand-drawn._
+<br>_regions.png, 4096x1920. Based on [region map by /u/in-need-of-funds](https://www.reddit.com/r/subnautica/comments/1tdocnh/unofficial_sn2_map_based_on_map_genie/). This file is not in the game resources, it's hand-drawn._
 
 After running `make_regions.py`, load raw `regions.json` into [mapshaper.org](https://mapshaper.org/), and simplify it to about 10%. Then open its internal console and clean it up with `-clean` and `-explode`. Use `-buffer -2` to contract the polygons inward for thicker boundaries (optional, you could draw inset lines and use TopoJSON, but Maptalks does not support that at the moment). Use the selection tool to select each polygon one by one, press "Keep", and export to GeoJSON.
 

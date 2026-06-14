@@ -192,8 +192,6 @@ Also, there are proxy textures, namely `5HUK19OPVGUW36MF6O7SXPENX.umap` contains
 
 **Upd**. There's an exporter issue in 0.1.8, same umap may reuse texture name, e.g. `Heightmap_0.png` at diferent index. Will fix.
 
-![](https://github.com/user-attachments/assets/79a60261-49a9-450a-9c72-cfbee2d5d3f8)
-
 ### Tree
 
 The "Tree" is super-fake, it does nothing, doesn't even have collisions and it's about as large as the rest of the map. It's called "Titan Rockbore". It's not in the middle of the world, Coordinates are (approx.) -134887, 219984. It's a compound object, see `Content/Art/Environment/Biome/WorldTree`. From description (`DA_TitanRockbore_DatabankEntry.uasset`): _This enormous colony organism (Lithodont titanicae) resembles a spinal cord protected by a thick crablike shell. It extends beyond scanner range in both directions, growing through fractures in the seabed rock._

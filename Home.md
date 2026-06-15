@@ -190,7 +190,7 @@ Figures *.umap objects actually contain heightmap textures inside! There are `La
 
 Also, there are proxy textures, namely `5HUK19OPVGUW36MF6O7SXPENX.umap` contains `MaterialInstanceConstant` with 1024p `L_Main_MainGrid_L1_X-22_Y34_Z-2T_LandscapeStreamingProxy_40BMEGHX6CNFLQZE2TM1YMD4N_254_1_7_0_BaseColor` texture. There are BaseColor, MRS (Metal-Roughness-Specular), and Normal texture types. You can try stitching them with PIL if you figure out the ordering, but it looks like there are some misses (I got only about 38 different chunks there, 115 images total).
 
-**Upd**. There's an exporter issue in 0.1.8, same umap may reuse texture name, e.g. `Heightmap_0.png` at diferent index. Will fix.
+**Upd**. There's an exporter issue in 0.1.8, same umap may reuse texture name, e.g. `Heightmap_0.png` at diferent index. See https://github.com/joric/CUE4Parse-Python, it doesn't have this issue.
 
 ### Tree
 

@@ -1,4 +1,4 @@
-Welcome to the subnautica wiki! Also see [Stalker 2](https://github.com/joric/stalker/wiki/), [Supraworld](https://github.com/joric/supraworld/wiki/), and [SupraTools](https://github.com/joric/SupraTools/wiki) wikis.
+Welcome to the subnautica wiki! Also see [Stalker 2](https://github.com/joric/stalker/wiki/), [Supraworld](https://github.com/joric/supraworld/wiki/), [SupraTools](https://github.com/joric/SupraTools/wiki) and [CUE4Parse-Python](https://github.com/joric/CUE4Parse-Python/wiki) wikis.
 
 Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to be identical (map data is the same).
 

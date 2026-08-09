@@ -200,7 +200,7 @@ The "Tree" is super-fake, it does nothing, doesn't even have collisions and it's
 
 ### Other Maps
 
-In order of stumbling upon/budget/quality/whatever. Maps started popping up at May 14 2026 after the official release date. Looks like some of them (mapgenie?) were made before the release (112084 build from 2026-05-02 has the same data).
+In order of stumbling upon/budget/quality/whatever. Maps started popping up at May 14 2026 after the official release date. Looks like some of them (IGN?) were prepped before the release (112084 build from 2026-05-02 has the same data).
 
 1. https://mapgenie.io/subnautica-2/maps/world - uses Mapbox, 64k (8..16), distorted tileset, EPSG3857 CRS. ([reddit](https://redd.it/1te1vx8))
 2. https://wikily.gg/subnautica-2/maps/ - lots of game data and possible opensource later https://github.com/wikily-gg

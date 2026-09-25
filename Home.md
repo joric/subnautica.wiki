@@ -49,9 +49,6 @@ At the moment, most old issues were fixed and merged. Latest UE4SS doesn't need 
 
 See scripts directory for the toolset: https://github.com/joric/subnautica/tree/main/scripts
 
-![](https://github.com/user-attachments/assets/91ff3471-7a3d-43df-aeed-bdceb3e7a348)
-<br>_Subnatica 2 map, courtesy of /u/DurgeDidNothingWrong ([reddit](https://www.reddit.com/r/subnautica/comments/1tdocnh/unofficial_sn2_map_based_on_map_genie/oly40uc/))_
-
 ### Markers
 
 * Use [FModelReader.js](https://github.com/joric/subnautica/blob/main/js/FModelReader.js) to write markers and cue4parse to export data https://github.com/joric/CUE4Parse.CLI/wiki
@@ -218,6 +215,9 @@ Mapgenie belongs to IGN / ZiffDaivs Inc and they get games for review so they co
 
 * You can find marker source on any 3rd-party map with Ctrl+F "marker title" in Chrome network console.
 * Maps used to have data in a separate json, now it's mostly embedded into html. You can type something like `copy(mapData)` in console to have all data in clipboard in properly formatted json. 
+
+![](https://github.com/user-attachments/assets/91ff3471-7a3d-43df-aeed-bdceb3e7a348)
+<br>_Subnatica 2 map, courtesy of /u/DurgeDidNothingWrong ([reddit](https://www.reddit.com/r/subnautica/comments/1tdocnh/unofficial_sn2_map_based_on_map_genie/oly40uc/))_
 
 ### Misc
 

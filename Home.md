@@ -7,9 +7,6 @@ Game updated to 113109 (2026-05-14). Markers from 112084 (2026-05-02) ought to b
 * Tileset: https://github.com/joric/subnautica2_tileset/
 * Reddit: https://www.reddit.com/r/subnautica/comments/1tqt0uz/subnautica_2_map_in_full_128k_resolution/
 
-![](https://github.com/user-attachments/assets/91ff3471-7a3d-43df-aeed-bdceb3e7a348)
-<br>_Subnatica 2 map, courtesy of /u/DurgeDidNothingWrong ([reddit](https://www.reddit.com/r/subnautica/comments/1tdocnh/unofficial_sn2_map_based_on_map_genie/oly40uc/))_
-
 ## Usage
 
 * You can rotate the map with RMB. Press R (or click on the compass) twice to reset bearing and switch between 2D and 3D.
@@ -51,6 +48,9 @@ At the moment, most old issues were fixed and merged. Latest UE4SS doesn't need 
 ## Development
 
 See scripts directory for the toolset: https://github.com/joric/subnautica/tree/main/scripts
+
+![](https://github.com/user-attachments/assets/91ff3471-7a3d-43df-aeed-bdceb3e7a348)
+<br>_Subnatica 2 map, courtesy of /u/DurgeDidNothingWrong ([reddit](https://www.reddit.com/r/subnautica/comments/1tdocnh/unofficial_sn2_map_based_on_map_genie/oly40uc/))_
 
 ### Markers
 
